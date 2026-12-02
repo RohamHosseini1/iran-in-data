@@ -1,4 +1,4 @@
-import Link from "next/link";
+import Link from "@/components/link";
 
 import { getDictionary } from "@/lib/i18n/dictionaries";
 import type { Locale } from "@/lib/i18n/config";

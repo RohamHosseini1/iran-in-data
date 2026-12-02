@@ -1,0 +1,15 @@
+{
+  // Workers static assets. Pages uses the dashboard build settings instead
+  // and reads the same `out/` directory, `_redirects`, and `_headers`.
+  "name": "iran-in-data",
+  "compatibility_date": "2026-12-02",
+  "assets": {
+    "directory": "./out",
+    // `page.html` is served at `/page`. `/page/` redirects to `/page`.
+    // `_redirects` forces that redirect to 308, matching production.
+    "html_handling": "auto-trailing-slash",
+    // Unknown URLs serve Next's 404.html with status 404. Not a single-page
+    // fallback: a 200 for missing URLs would hide real 404s from crawlers.
+    "not_found_handling": "404-page"
+  }
+}
