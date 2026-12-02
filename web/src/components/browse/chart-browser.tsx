@@ -1,7 +1,7 @@
 "use client";
 
 import * as React from "react";
-import Link from "next/link";
+import Link from "@/components/link";
 
 import { toPersianDigits } from "@/lib/calendar";
 import { normalizeSearchText } from "@/lib/i18n/normalize";

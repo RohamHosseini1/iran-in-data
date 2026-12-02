@@ -1,0 +1,22 @@
+# Replaces the headers in web/vercel.json.
+# Applies to the static files the export writes for these URLs.
+
+/api/catalog
+  Content-Type: application/json; charset=utf-8
+  Cache-Control: public, max-age=3600, s-maxage=31536000
+
+/api/search-index
+  Content-Type: application/json; charset=utf-8
+  Cache-Control: public, max-age=3600, s-maxage=31536000
+
+/api/charts/*/csv
+  Content-Type: text/csv; charset=utf-8
+  Cache-Control: public, max-age=3600, s-maxage=31536000
+
+/llms.txt
+  Content-Type: text/plain; charset=utf-8
+  Cache-Control: public, max-age=3600, s-maxage=31536000
+
+/llms-full.txt
+  Content-Type: text/plain; charset=utf-8
+  Cache-Control: public, max-age=3600, s-maxage=31536000
