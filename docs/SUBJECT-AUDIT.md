@@ -1,96 +1,133 @@
 # Subject grouping audit
 
-Every live page was checked. A page may hold several measures of one subject (apples: production, area, yield). It may not hold two subjects (apples and agricultural land, or sugar and cotton).
+Every one of the 1,604 live pages was checked. 767 had more than one variant. 837 had one.
 
-- Pages checked: 1707 (every live page).
-- Pages with more than one variant: 749. Single-variant pages: 958.
-- Pages that mixed subjects and were split or copied: 19.
-- Series moved, copied, or removed as a duplicate: 60.
-- New or existing destination pages: 55.
-- Ambiguous pages left unchanged: 13.
+A page keeps several measures of one subject (apples: production, area, yield; agricultural land: square kilometres and share of land area). It does not keep two subjects.
 
-Unit variants of one indicator (current and constant dollars, a level and that same level as a share, male and female of one rate) were treated as one subject and were not split.
+## Totals
 
-## Regrouped or split
+- Pages checked: 1604
+- Multi-variant pages: 767
+- Single-variant pages: 837
+- Pages that mixed subjects and were split or copied: see parents below
+- New subject pages created: 103
 
-| Old URL | New URL | Series | Rows | What happened | Reason |
-|---|---|---|---:|---|---|
-| `/en/charts/pahlavi__exports_by_commodity_value_1956_59` | `/en/charts/pahlavi__exports_by_commodity_value_1956_59__raw_cotton_export_value` | `raw_cotton_export_value` | 3 | copy (exists) | Different good (Raw cotton, Export Value) on a merchandise-by-commodity page. Combined page kept. |
-| `/en/charts/pahlavi__exports_by_commodity_value_1956_59` | `/en/charts/pahlavi__exports_by_commodity_value_1956_59__carpets_export_value` | `carpets_export_value` | 3 | copy (exists) | Different good (Carpets, Export Value) on a merchandise-by-commodity page. Combined page kept. |
-| `/en/charts/pahlavi__exports_by_commodity_value_1956_59` | `/en/charts/pahlavi__exports_by_commodity_value_1956_59__fruits_export_value` | `fruits_export_value` | 3 | copy (exists) | Different good (Fruits, Export Value) on a merchandise-by-commodity page. Combined page kept. |
-| `/en/charts/pahlavi__exports_by_commodity_value_1956_59` | `/en/charts/pahlavi__exports_by_commodity_value_1956_59__wool_export_value` | `wool_export_value` | 3 | copy (exists) | Different good (Wool, Export Value) on a merchandise-by-commodity page. Combined page kept. |
-| `/en/charts/pahlavi__exports_by_commodity_value_1956_59` | `/en/charts/pahlavi__exports_by_commodity_value_1956_59__hides_and_skins_export_value` | `hides_and_skins_export_value` | 3 | copy (exists) | Different good (Hides and skins, Export Value) on a merchandise-by-commodity page. Combined page kept. |
-| `/en/charts/pahlavi__exports_by_commodity_value_1956_59` | `/en/charts/pahlavi__exports_by_commodity_value_1956_59__rice_export_value` | `rice_export_value` | 3 | copy (exists) | Different good (Rice, Export Value) on a merchandise-by-commodity page. Combined page kept. |
-| `/en/charts/pahlavi__exports_by_commodity_value_1956_59` | `/en/charts/pahlavi__exports_by_commodity_value_1956_59__gums_export_value` | `gums_export_value` | 3 | copy (exists) | Different good (Gums, Export Value) on a merchandise-by-commodity page. Combined page kept. |
-| `/en/charts/pahlavi__exports_by_commodity_value_1956_59` | `/en/charts/pahlavi__exports_by_commodity_value_1956_59__hair_export_value` | `hair_export_value` | 3 | copy (exists) | Different good (Hair, Export Value) on a merchandise-by-commodity page. Combined page kept. |
-| `/en/charts/pahlavi__exports_by_commodity_value_1956_59` | `/en/charts/pahlavi__exports_by_commodity_value_1956_59__animal_casings_export_value` | `animal_casings_export_value` | 3 | copy (exists) | Different good (Animal casings, Export Value) on a merchandise-by-commodity page. Combined page kept. |
-| `/en/charts/pahlavi__exports_by_commodity_value_1956_59` | `/en/charts/pahlavi__exports_by_commodity_value_1956_59__minerals_export_value` | `minerals_export_value` | 3 | copy (exists) | Different good (Minerals, Export Value) on a merchandise-by-commodity page. Combined page kept. |
-| `/en/charts/pahlavi__exports_by_commodity_value_1956_59` | `/en/charts/pahlavi__exports_by_commodity_value_1956_59__cumin_seeds_export_value` | `cumin_seeds_export_value` | 3 | copy (exists) | Different good (Cumin seeds, Export Value) on a merchandise-by-commodity page. Combined page kept. |
-| `/en/charts/pahlavi__exports_by_commodity_value_1956_59` | `/en/charts/pahlavi__exports_by_commodity_value_1956_59__oilseeds_export_value` | `oilseeds_export_value` | 3 | copy (exists) | Different good (Oilseeds, Export Value) on a merchandise-by-commodity page. Combined page kept. |
-| `/en/charts/pahlavi__exports_by_commodity_value_1956_59` | `/en/charts/pahlavi__exports_by_commodity_value_1956_59__timber_export_value` | `timber_export_value` | 3 | copy (exists) | Different good (Timber, Export Value) on a merchandise-by-commodity page. Combined page kept. |
-| `/en/charts/pahlavi__exports_by_commodity_value_1956_59` | `/en/charts/pahlavi__exports_by_commodity_value_1956_59__other_export_value` | `other_export_value` | 3 | copy (exists) | Different good (Other, Export Value) on a merchandise-by-commodity page. Combined page kept. |
-| `/en/charts/pahlavi__exports_by_commodity_value_1956_59` | `/en/charts/pahlavi__exports_by_commodity_value_1956_59__total_export_value` | `total_export_value` | 3 | copy (exists) | Different good (Total, Export Value) on a merchandise-by-commodity page. Combined page kept. |
-| `/en/charts/pahlavi__imports_by_commodity_value_1956_59` | `/en/charts/pahlavi__imports_by_commodity_value_1956_59__sugar_import_value` | `sugar_import_value` | 3 | copy (exists) | Different good (Sugar, Import Value) on a merchandise-by-commodity page. Combined page kept. |
-| `/en/charts/pahlavi__imports_by_commodity_value_1956_59` | `/en/charts/pahlavi__imports_by_commodity_value_1956_59__cotton_textiles_import_value` | `cotton_textiles_import_value` | 3 | copy (exists) | Different good (Cotton textiles, Import Value) on a merchandise-by-commodity page. Combined page kept. |
-| `/en/charts/pahlavi__imports_by_commodity_value_1956_59` | `/en/charts/pahlavi__imports_by_commodity_value_1956_59__silk_textiles_import_value` | `silk_textiles_import_value` | 3 | copy (exists) | Different good (Silk textiles, Import Value) on a merchandise-by-commodity page. Combined page kept. |
-| `/en/charts/pahlavi__imports_by_commodity_value_1956_59` | `/en/charts/pahlavi__imports_by_commodity_value_1956_59__woolen_textiles_import_value` | `woolen_textiles_import_value` | 3 | copy (exists) | Different good (Woolen textiles, Import Value) on a merchandise-by-commodity page. Combined page kept. |
-| `/en/charts/pahlavi__imports_by_commodity_value_1956_59` | `/en/charts/pahlavi__imports_by_commodity_value_1956_59__tires_and_tubes_import_value` | `tires_and_tubes_import_value` | 3 | copy (exists) | Different good (Tires and tubes, Import Value) on a merchandise-by-commodity page. Combined page kept. |
-| `/en/charts/pahlavi__imports_by_commodity_value_1956_59` | `/en/charts/pahlavi__imports_by_commodity_value_1956_59__machinery_import_value` | `machinery_import_value` | 3 | copy (exists) | Different good (Machinery, Import Value) on a merchandise-by-commodity page. Combined page kept. |
-| `/en/charts/pahlavi__imports_by_commodity_value_1956_59` | `/en/charts/pahlavi__imports_by_commodity_value_1956_59__chemicals_and_drugs_import_value` | `chemicals_and_drugs_import_value` | 3 | copy (exists) | Different good (Chemicals and drugs, Import Value) on a merchandise-by-commodity page. Combined page kept. |
-| `/en/charts/pahlavi__imports_by_commodity_value_1956_59` | `/en/charts/pahlavi__imports_by_commodity_value_1956_59__iron_and_steel_import_value` | `iron_and_steel_import_value` | 3 | copy (exists) | Different good (Iron and steel, Import Value) on a merchandise-by-commodity page. Combined page kept. |
-| `/en/charts/pahlavi__imports_by_commodity_value_1956_59` | `/en/charts/pahlavi__imports_by_commodity_value_1956_59__tea_import_value` | `tea_import_value` | 3 | copy (exists) | Different good (Tea, Import Value) on a merchandise-by-commodity page. Combined page kept. |
-| `/en/charts/pahlavi__imports_by_commodity_value_1956_59` | `/en/charts/pahlavi__imports_by_commodity_value_1956_59__edible_oils_and_fats_import_value` | `edible_oils_and_fats_import_value` | 3 | copy (exists) | Different good (Edible oils and fats, Import Value) on a merchandise-by-commodity page. Combined page kept. |
-| `/en/charts/pahlavi__imports_by_commodity_value_1956_59` | `/en/charts/pahlavi__imports_by_commodity_value_1956_59__paper_products_import_value` | `paper_products_import_value` | 3 | copy (exists) | Different good (Paper products, Import Value) on a merchandise-by-commodity page. Combined page kept. |
-| `/en/charts/pahlavi__imports_by_commodity_value_1956_59` | `/en/charts/pahlavi__imports_by_commodity_value_1956_59__automotive_and_spare_parts_import_value` | `automotive_and_spare_parts_import_value` | 3 | copy (exists) | Different good (Automotive and spare parts, Import Value) on a merchandise-by-commodity page. Combined page kept. |
-| `/en/charts/pahlavi__imports_by_commodity_value_1956_59` | `/en/charts/pahlavi__imports_by_commodity_value_1956_59__dyes_import_value` | `dyes_import_value` | 3 | copy (exists) | Different good (Dyes, Import Value) on a merchandise-by-commodity page. Combined page kept. |
-| `/en/charts/pahlavi__imports_by_commodity_value_1956_59` | `/en/charts/pahlavi__imports_by_commodity_value_1956_59__glassware_import_value` | `glassware_import_value` | 3 | copy (exists) | Different good (Glassware, Import Value) on a merchandise-by-commodity page. Combined page kept. |
-| `/en/charts/pahlavi__imports_by_commodity_value_1956_59` | `/en/charts/pahlavi__imports_by_commodity_value_1956_59__leather_goods_import_value` | `leather_goods_import_value` | 3 | copy (exists) | Different good (Leather goods, Import Value) on a merchandise-by-commodity page. Combined page kept. |
-| `/en/charts/pahlavi__imports_by_commodity_value_1956_59` | `/en/charts/pahlavi__imports_by_commodity_value_1956_59__lubricants_import_value` | `lubricants_import_value` | 3 | copy (exists) | Different good (Lubricants, Import Value) on a merchandise-by-commodity page. Combined page kept. |
-| `/en/charts/pahlavi__imports_by_commodity_value_1956_59` | `/en/charts/pahlavi__imports_by_commodity_value_1956_59__hats_umbrellas_and_shoes_import_value` | `hats_umbrellas_and_shoes_import_value` | 3 | copy (exists) | Different good (Hats, umbrellas and shoes, Import Value) on a merchandise-by-commodity page. Combined page kept. |
-| `/en/charts/pahlavi__imports_by_commodity_value_1956_59` | `/en/charts/pahlavi__imports_by_commodity_value_1956_59__radios_import_value` | `radios_import_value` | 3 | copy (exists) | Different good (Radios, Import Value) on a merchandise-by-commodity page. Combined page kept. |
-| `/en/charts/pahlavi__imports_by_commodity_value_1956_59` | `/en/charts/pahlavi__imports_by_commodity_value_1956_59__other_import_value` | `other_import_value` | 3 | copy (exists) | Different good (Other, Import Value) on a merchandise-by-commodity page. Combined page kept. |
-| `/en/charts/pahlavi__imports_by_commodity_value_1956_59` | `/en/charts/pahlavi__imports_by_commodity_value_1956_59__total_import_value` | `total_import_value` | 3 | copy (exists) | Different good (Total, Import Value) on a merchandise-by-commodity page. Combined page kept. |
-| `/en/charts/wdi__IT.NET` | `/en/charts/wdi__IT.NET.BBND` | `IT.NET.BBND` | 258 | move (appended) | Moved onto the existing wdi__IT.NET.BBND page, which is this indicator. Removed from wdi__IT.NET. |
-| `/en/charts/wdi__IT.NET.BBND` | `/en/charts/wdi__IT.NET.BBND` | `IT.NET.BBND` | 258 | drop-duplicate (removed-from-parent) | Same indicator already lives on wdi__IT.NET.BBND. Removed the copy from wdi__IT.NET.BBND. |
-| `/en/charts/wdi__SE.LPV.PRIM` | `/en/charts/wdi__SE.LPV.PRIM.LD` | `SE.LPV.PRIM.LD` | 35 | move (appended) | Moved onto the existing wdi__SE.LPV.PRIM.LD page, which is this indicator. Removed from wdi__SE.LPV.PRIM. |
-| `/en/charts/wdi__SE.LPV.PRIM` | `/en/charts/wdi__SE.LPV.PRIM.SD` | `SE.LPV.PRIM.SD` | 35 | move (appended) | Moved onto the existing wdi__SE.LPV.PRIM.SD page, which is this indicator. Removed from wdi__SE.LPV.PRIM. |
-| `/en/charts/wdi__SE.PRE` | `/en/charts/wdi__SE.PRE.ENRR` | `SE.PRE.ENRR` | 410 | move (appended) | Moved onto the existing wdi__SE.PRE.ENRR page, which is this indicator. Removed from wdi__SE.PRE. |
-| `/en/charts/wdi__SE.PRM` | `/en/charts/wdi__SE.PRM.ENRR` | `SE.PRM.ENRR` | 403 | move (appended) | Moved onto the existing wdi__SE.PRM.ENRR page, which is this indicator. Removed from wdi__SE.PRM. |
-| `/en/charts/wdi__SE.PRM` | `/en/charts/wdi__SE.PRM.TENR` | `SE.PRM.TENR` | 258 | move (appended) | Moved onto the existing wdi__SE.PRM.TENR page, which is this indicator. Removed from wdi__SE.PRM. |
-| `/en/charts/wdi__SE.PRM` | `/en/charts/wdi__SE.PRM.UNER` | `SE.PRM.UNER` | 251 | move (appended) | Moved onto the existing wdi__SE.PRM.UNER page, which is this indicator. Removed from wdi__SE.PRM. |
-| `/en/charts/wdi__SE.PRM` | `/en/charts/wdi__SE.PRM.NENR` | `SE.PRM.NENR` | 286 | move (appended) | Moved onto the existing wdi__SE.PRM.NENR page, which is this indicator. Removed from wdi__SE.PRM. |
-| `/en/charts/wdi__SE.SEC` | `/en/charts/wdi__SE.SEC.NENR` | `SE.SEC.NENR` | 202 | move (appended) | Moved onto the existing wdi__SE.SEC.NENR page, which is this indicator. Removed from wdi__SE.SEC. |
-| `/en/charts/wdi__SE.SEC` | `/en/charts/wdi__SE.SEC.ENRR` | `SE.SEC.ENRR` | 368 | move (appended) | Moved onto the existing wdi__SE.SEC.ENRR page, which is this indicator. Removed from wdi__SE.SEC. |
-| `/en/charts/wdi__SE.SEC` | `/en/charts/wdi__SE.SEC.TCHR` | `SE.SEC.TCHR` | 303 | move (appended) | Moved onto the existing wdi__SE.SEC.TCHR page, which is this indicator. Removed from wdi__SE.SEC. |
-| `/en/charts/wdi__SH.MMR` | `/en/charts/wdi__SH.MMR.RISK` | `SH.MMR.RISK` | 429 | move (appended) | Moved onto the existing wdi__SH.MMR.RISK page, which is this indicator. Removed from wdi__SH.MMR. |
-| `/en/charts/wdi__SH.STA` | `/en/charts/wdi__SH.STA.MMRT` | `SH.STA.MMRT` | 429 | move (appended) | Moved onto the existing wdi__SH.STA.MMRT page, which is this indicator. Removed from wdi__SH.STA. |
-| `/en/charts/wdi__SH.STA.MMRT` | `/en/charts/wdi__SH.STA.MMRT` | `SH.STA.MMRT` | 429 | drop-duplicate (removed-from-parent) | Same indicator already lives on wdi__SH.STA.MMRT. Removed the copy from wdi__SH.STA.MMRT. |
-| `/en/charts/wdi__SH_UHC` | `/en/charts/wdi__SH_UHC_FH40` | `SH_UHC_FH40` | 94 | move (appended) | Moved onto the existing wdi__SH_UHC_FH40 page, which is this indicator. Removed from wdi__SH_UHC. |
-| `/en/charts/wdi__SH_UHC_FH40` | `/en/charts/wdi__SH_UHC_FH40` | `SH_UHC_FH40` | 94 | drop-duplicate (removed-from-parent) | Same indicator already lives on wdi__SH_UHC_FH40. Removed the copy from wdi__SH_UHC_FH40. |
-| `/en/charts/wdi__SI.POV` | `/en/charts/wdi__SI.POV.UMIC` | `SI.POV.UMIC` | 268 | move (appended) | Moved onto the existing wdi__SI.POV.UMIC page, which is this indicator. Removed from wdi__SI.POV. |
-| `/en/charts/wdi__SI.POV` | `/en/charts/wdi__SI.POV.LMIC` | `SI.POV.LMIC` | 268 | move (appended) | Moved onto the existing wdi__SI.POV.LMIC page, which is this indicator. Removed from wdi__SI.POV. |
-| `/en/charts/wdi__SI.POV.LMIC` | `/en/charts/wdi__SI.POV.LMIC` | `SI.POV.LMIC` | 268 | drop-duplicate (removed-from-parent) | Same indicator already lives on wdi__SI.POV.LMIC. Removed the copy from wdi__SI.POV.LMIC. |
-| `/en/charts/wdi__SI.POV.UMIC` | `/en/charts/wdi__SI.POV.UMIC` | `SI.POV.UMIC` | 268 | drop-duplicate (removed-from-parent) | Same indicator already lives on wdi__SI.POV.UMIC. Removed the copy from wdi__SI.POV.UMIC. |
-| `/en/charts/wdi__SI.SPR` | `/en/charts/wdi__SI.SPR.PC40` | `SI.SPR.PC40` | 18 | move (appended) | Moved onto the existing wdi__SI.SPR.PC40 page, which is this indicator. Removed from wdi__SI.SPR. |
-| `/en/charts/wdi__SI.SPR` | `/en/charts/wdi__SI.SPR.PCAP` | `SI.SPR.PCAP` | 18 | move (appended) | Moved onto the existing wdi__SI.SPR.PCAP page, which is this indicator. Removed from wdi__SI.SPR. |
-| `/en/charts/wdi__SM.POP` | `/en/charts/wdi__SM.POP.TOTL` | `SM.POP.TOTL` | 88 | move (appended) | Moved onto the existing wdi__SM.POP.TOTL page, which is this indicator. Removed from wdi__SM.POP. |
-| `/en/charts/wdi__SP.POP` | `/en/charts/wdi__SP.POP.DPND` | `SP.POP.DPND` | 726 | move (appended) | Moved onto the existing wdi__SP.POP.DPND page, which is this indicator. Removed from wdi__SP.POP. |
+## Every new page
 
-Persian titles on brand-new pages are still the English source label. That is a gap, listed with the questions.
+| Old URL | New URL | Reason |
+|---|---|---|
+| `/en/charts/pahlavi__exports_by_commodity_value_1956_59` | `/en/charts/pahlavi__exports_by_commodity_value_1956_59__animal_casings_export_value` | Commodity split from pahlavi__exports_by_commodity_value_1956_59. The combined page is unchanged. |
+| `/en/charts/pahlavi__exports_by_commodity_value_1956_59` | `/en/charts/pahlavi__exports_by_commodity_value_1956_59__carpets_export_value` | Commodity split from pahlavi__exports_by_commodity_value_1956_59. The combined page is unchanged. |
+| `/en/charts/pahlavi__exports_by_commodity_value_1956_59` | `/en/charts/pahlavi__exports_by_commodity_value_1956_59__cumin_seeds_export_value` | Commodity split from pahlavi__exports_by_commodity_value_1956_59. The combined page is unchanged. |
+| `/en/charts/pahlavi__exports_by_commodity_value_1956_59` | `/en/charts/pahlavi__exports_by_commodity_value_1956_59__fruits_export_value` | Commodity split from pahlavi__exports_by_commodity_value_1956_59. The combined page is unchanged. |
+| `/en/charts/pahlavi__exports_by_commodity_value_1956_59` | `/en/charts/pahlavi__exports_by_commodity_value_1956_59__gums_export_value` | Commodity split from pahlavi__exports_by_commodity_value_1956_59. The combined page is unchanged. |
+| `/en/charts/pahlavi__exports_by_commodity_value_1956_59` | `/en/charts/pahlavi__exports_by_commodity_value_1956_59__hair_export_value` | Commodity split from pahlavi__exports_by_commodity_value_1956_59. The combined page is unchanged. |
+| `/en/charts/pahlavi__exports_by_commodity_value_1956_59` | `/en/charts/pahlavi__exports_by_commodity_value_1956_59__hides_and_skins_export_value` | Commodity split from pahlavi__exports_by_commodity_value_1956_59. The combined page is unchanged. |
+| `/en/charts/pahlavi__exports_by_commodity_value_1956_59` | `/en/charts/pahlavi__exports_by_commodity_value_1956_59__minerals_export_value` | Commodity split from pahlavi__exports_by_commodity_value_1956_59. The combined page is unchanged. |
+| `/en/charts/pahlavi__exports_by_commodity_value_1956_59` | `/en/charts/pahlavi__exports_by_commodity_value_1956_59__oilseeds_export_value` | Commodity split from pahlavi__exports_by_commodity_value_1956_59. The combined page is unchanged. |
+| `/en/charts/pahlavi__exports_by_commodity_value_1956_59` | `/en/charts/pahlavi__exports_by_commodity_value_1956_59__other_export_value` | Commodity split from pahlavi__exports_by_commodity_value_1956_59. The combined page is unchanged. |
+| `/en/charts/pahlavi__exports_by_commodity_value_1956_59` | `/en/charts/pahlavi__exports_by_commodity_value_1956_59__raw_cotton_export_value` | Commodity split from pahlavi__exports_by_commodity_value_1956_59. The combined page is unchanged. |
+| `/en/charts/pahlavi__exports_by_commodity_value_1956_59` | `/en/charts/pahlavi__exports_by_commodity_value_1956_59__rice_export_value` | Commodity split from pahlavi__exports_by_commodity_value_1956_59. The combined page is unchanged. |
+| `/en/charts/pahlavi__exports_by_commodity_value_1956_59` | `/en/charts/pahlavi__exports_by_commodity_value_1956_59__timber_export_value` | Commodity split from pahlavi__exports_by_commodity_value_1956_59. The combined page is unchanged. |
+| `/en/charts/pahlavi__exports_by_commodity_value_1956_59` | `/en/charts/pahlavi__exports_by_commodity_value_1956_59__total_export_value` | Commodity split from pahlavi__exports_by_commodity_value_1956_59. The combined page is unchanged. |
+| `/en/charts/pahlavi__exports_by_commodity_value_1956_59` | `/en/charts/pahlavi__exports_by_commodity_value_1956_59__wool_export_value` | Commodity split from pahlavi__exports_by_commodity_value_1956_59. The combined page is unchanged. |
+| `/en/charts/pahlavi__imports_by_commodity_value_1956_59` | `/en/charts/pahlavi__imports_by_commodity_value_1956_59__automotive_and_spare_parts_import_value` | Commodity split from pahlavi__imports_by_commodity_value_1956_59. The combined page is unchanged. |
+| `/en/charts/pahlavi__imports_by_commodity_value_1956_59` | `/en/charts/pahlavi__imports_by_commodity_value_1956_59__chemicals_and_drugs_import_value` | Commodity split from pahlavi__imports_by_commodity_value_1956_59. The combined page is unchanged. |
+| `/en/charts/pahlavi__imports_by_commodity_value_1956_59` | `/en/charts/pahlavi__imports_by_commodity_value_1956_59__cotton_textiles_import_value` | Commodity split from pahlavi__imports_by_commodity_value_1956_59. The combined page is unchanged. |
+| `/en/charts/pahlavi__imports_by_commodity_value_1956_59` | `/en/charts/pahlavi__imports_by_commodity_value_1956_59__dyes_import_value` | Commodity split from pahlavi__imports_by_commodity_value_1956_59. The combined page is unchanged. |
+| `/en/charts/pahlavi__imports_by_commodity_value_1956_59` | `/en/charts/pahlavi__imports_by_commodity_value_1956_59__edible_oils_and_fats_import_value` | Commodity split from pahlavi__imports_by_commodity_value_1956_59. The combined page is unchanged. |
+| `/en/charts/pahlavi__imports_by_commodity_value_1956_59` | `/en/charts/pahlavi__imports_by_commodity_value_1956_59__glassware_import_value` | Commodity split from pahlavi__imports_by_commodity_value_1956_59. The combined page is unchanged. |
+| `/en/charts/pahlavi__imports_by_commodity_value_1956_59` | `/en/charts/pahlavi__imports_by_commodity_value_1956_59__hats_umbrellas_and_shoes_import_value` | Commodity split from pahlavi__imports_by_commodity_value_1956_59. The combined page is unchanged. |
+| `/en/charts/pahlavi__imports_by_commodity_value_1956_59` | `/en/charts/pahlavi__imports_by_commodity_value_1956_59__iron_and_steel_import_value` | Commodity split from pahlavi__imports_by_commodity_value_1956_59. The combined page is unchanged. |
+| `/en/charts/pahlavi__imports_by_commodity_value_1956_59` | `/en/charts/pahlavi__imports_by_commodity_value_1956_59__leather_goods_import_value` | Commodity split from pahlavi__imports_by_commodity_value_1956_59. The combined page is unchanged. |
+| `/en/charts/pahlavi__imports_by_commodity_value_1956_59` | `/en/charts/pahlavi__imports_by_commodity_value_1956_59__lubricants_import_value` | Commodity split from pahlavi__imports_by_commodity_value_1956_59. The combined page is unchanged. |
+| `/en/charts/pahlavi__imports_by_commodity_value_1956_59` | `/en/charts/pahlavi__imports_by_commodity_value_1956_59__machinery_import_value` | Commodity split from pahlavi__imports_by_commodity_value_1956_59. The combined page is unchanged. |
+| `/en/charts/pahlavi__imports_by_commodity_value_1956_59` | `/en/charts/pahlavi__imports_by_commodity_value_1956_59__other_import_value` | Commodity split from pahlavi__imports_by_commodity_value_1956_59. The combined page is unchanged. |
+| `/en/charts/pahlavi__imports_by_commodity_value_1956_59` | `/en/charts/pahlavi__imports_by_commodity_value_1956_59__paper_products_import_value` | Commodity split from pahlavi__imports_by_commodity_value_1956_59. The combined page is unchanged. |
+| `/en/charts/pahlavi__imports_by_commodity_value_1956_59` | `/en/charts/pahlavi__imports_by_commodity_value_1956_59__radios_import_value` | Commodity split from pahlavi__imports_by_commodity_value_1956_59. The combined page is unchanged. |
+| `/en/charts/pahlavi__imports_by_commodity_value_1956_59` | `/en/charts/pahlavi__imports_by_commodity_value_1956_59__silk_textiles_import_value` | Commodity split from pahlavi__imports_by_commodity_value_1956_59. The combined page is unchanged. |
+| `/en/charts/pahlavi__imports_by_commodity_value_1956_59` | `/en/charts/pahlavi__imports_by_commodity_value_1956_59__sugar_import_value` | Commodity split from pahlavi__imports_by_commodity_value_1956_59. The combined page is unchanged. |
+| `/en/charts/pahlavi__imports_by_commodity_value_1956_59` | `/en/charts/pahlavi__imports_by_commodity_value_1956_59__tea_import_value` | Commodity split from pahlavi__imports_by_commodity_value_1956_59. The combined page is unchanged. |
+| `/en/charts/pahlavi__imports_by_commodity_value_1956_59` | `/en/charts/pahlavi__imports_by_commodity_value_1956_59__tires_and_tubes_import_value` | Commodity split from pahlavi__imports_by_commodity_value_1956_59. The combined page is unchanged. |
+| `/en/charts/pahlavi__imports_by_commodity_value_1956_59` | `/en/charts/pahlavi__imports_by_commodity_value_1956_59__total_import_value` | Commodity split from pahlavi__imports_by_commodity_value_1956_59. The combined page is unchanged. |
+| `/en/charts/pahlavi__imports_by_commodity_value_1956_59` | `/en/charts/pahlavi__imports_by_commodity_value_1956_59__woolen_textiles_import_value` | Commodity split from pahlavi__imports_by_commodity_value_1956_59. The combined page is unchanged. |
+| `/en/charts/pahlavi_hh__dairy_consumption_by_type_1972_1977` | `/en/charts/pahlavi_hh__dairy_consumption_by_type_1972_1977__consumption_total_total_fat_equivalent_tons` | Moved off pahlavi_hh__dairy_consumption_by_type_1972_1977: a different good. |
+| `/en/charts/pahlavi_hh__dairy_consumption_by_type_1972_1977` | `/en/charts/pahlavi_hh__dairy_consumption_by_type_1972_1977__high_value_consumption_cream_fat_equivalent_tons` | Moved off pahlavi_hh__dairy_consumption_by_type_1972_1977: a different good. |
+| `/en/charts/pahlavi_hh__dairy_consumption_by_type_1972_1977` | `/en/charts/pahlavi_hh__dairy_consumption_by_type_1972_1977__high_value_consumption_powdered_milk_fat_equivalent_tons` | Moved off pahlavi_hh__dairy_consumption_by_type_1972_1977: a different good. |
+| `/en/charts/pahlavi_hh__dairy_consumption_by_type_1972_1977` | `/en/charts/pahlavi_hh__dairy_consumption_by_type_1972_1977__high_value_consumption_yogurt_urban_fat_equivalent_tons` | Moved off pahlavi_hh__dairy_consumption_by_type_1972_1977: a different good. |
+| `/en/charts/pahlavi_hh__dairy_consumption_by_type_1972_1977` | `/en/charts/pahlavi_hh__dairy_consumption_by_type_1972_1977__low_value_consumption_butter_fat_equivalent_tons` | Moved off pahlavi_hh__dairy_consumption_by_type_1972_1977: a different good. |
+| `/en/charts/pahlavi_hh__dairy_consumption_by_type_1972_1977` | `/en/charts/pahlavi_hh__dairy_consumption_by_type_1972_1977__low_value_consumption_butter_oil_fat_equivalent_tons` | Moved off pahlavi_hh__dairy_consumption_by_type_1972_1977: a different good. |
+| `/en/charts/pahlavi_hh__dairy_consumption_by_type_1972_1977` | `/en/charts/pahlavi_hh__dairy_consumption_by_type_1972_1977__low_value_consumption_cheese_fat_equivalent_tons` | Moved off pahlavi_hh__dairy_consumption_by_type_1972_1977: a different good. |
+| `/en/charts/pahlavi_hh__dairy_consumption_by_type_1972_1977` | `/en/charts/pahlavi_hh__dairy_consumption_by_type_1972_1977__low_value_consumption_yogurt_rural_fat_equivalent_tons` | Moved off pahlavi_hh__dairy_consumption_by_type_1972_1977: a different good. |
+| `/en/charts/pahlavi_hh__milk_supply_by_source_1972_1977` | `/en/charts/pahlavi_hh__milk_supply_by_source_1972_1977__high_cost_milk_supply_cross_bred_cows_fat_equivalent_tons` | Moved off pahlavi_hh__milk_supply_by_source_1972_1977: a different good. |
+| `/en/charts/pahlavi_hh__milk_supply_by_source_1972_1977` | `/en/charts/pahlavi_hh__milk_supply_by_source_1972_1977__low_cost_milk_supply_buffaloes_fat_equivalent_tons` | Moved off pahlavi_hh__milk_supply_by_source_1972_1977: a different good. |
+| `/en/charts/pahlavi_hh__milk_supply_by_source_1972_1977` | `/en/charts/pahlavi_hh__milk_supply_by_source_1972_1977__low_cost_milk_supply_goats_fat_equivalent_tons` | Moved off pahlavi_hh__milk_supply_by_source_1972_1977: a different good. |
+| `/en/charts/pahlavi_hh__milk_supply_by_source_1972_1977` | `/en/charts/pahlavi_hh__milk_supply_by_source_1972_1977__low_cost_milk_supply_local_cows_fat_equivalent_tons` | Moved off pahlavi_hh__milk_supply_by_source_1972_1977: a different good. |
+| `/en/charts/pahlavi_hh__milk_supply_by_source_1972_1977` | `/en/charts/pahlavi_hh__milk_supply_by_source_1972_1977__low_cost_milk_supply_sheep_fat_equivalent_tons` | Moved off pahlavi_hh__milk_supply_by_source_1972_1977: a different good. |
+| `/en/charts/pahlavi_hh__milk_supply_by_source_1972_1977` | `/en/charts/pahlavi_hh__milk_supply_by_source_1972_1977__supply_total_total_head_000_fat_equivalent_tons` | Moved off pahlavi_hh__milk_supply_by_source_1972_1977: a different good. |
+| `/en/charts/pahlavi_hh__nonfood_consumption_index_1955_1958` | `/en/charts/pahlavi_hh__nonfood_consumption_index_1955_1958__cement` | Moved off pahlavi_hh__nonfood_consumption_index_1955_1958: a different good. |
+| `/en/charts/pahlavi_hh__nonfood_consumption_index_1955_1958` | `/en/charts/pahlavi_hh__nonfood_consumption_index_1955_1958__electricity` | Moved off pahlavi_hh__nonfood_consumption_index_1955_1958: a different good. |
+| `/en/charts/pahlavi_hh__nonfood_consumption_index_1955_1958` | `/en/charts/pahlavi_hh__nonfood_consumption_index_1955_1958__kerosene` | Moved off pahlavi_hh__nonfood_consumption_index_1955_1958: a different good. |
+| `/en/charts/pahlavi_hh__nonfood_consumption_index_1955_1958` | `/en/charts/pahlavi_hh__nonfood_consumption_index_1955_1958__textiles` | Moved off pahlavi_hh__nonfood_consumption_index_1955_1958: a different good. |
+| `/en/charts/pahlavi_hh__nonfood_consumption_index_1955_1958` | `/en/charts/pahlavi_hh__nonfood_consumption_index_1955_1958__tobacco` | Moved off pahlavi_hh__nonfood_consumption_index_1955_1958: a different good. |
+| `/en/charts/wdi__EN.URB` | `/en/charts/wdi__EN.URB.MCTY` | Split from wdi__EN.URB: a different indicator (EN.URB.MCTY). |
+| `/en/charts/wdi__FR.INR` | `/en/charts/wdi__FR.INR.DPST` | Split from wdi__FR.INR: a different indicator (FR.INR.DPST). |
+| `/en/charts/wdi__FR.INR` | `/en/charts/wdi__FR.INR.LEND` | Split from wdi__FR.INR: a different indicator (FR.INR.LEND). |
+| `/en/charts/wdi__FR.INR` | `/en/charts/wdi__FR.INR.LNDP` | Split from wdi__FR.INR: a different indicator (FR.INR.LNDP). |
+| `/en/charts/wdi__GD_WBL_OVL` | `/en/charts/wdi__GD_WBL_OVL_ENF` | Split from wdi__GD_WBL_OVL: a different indicator (GD_WBL_OVL_ENF). |
+| `/en/charts/wdi__GD_WBL_OVL` | `/en/charts/wdi__GD_WBL_OVL_SFR` | Split from wdi__GD_WBL_OVL: a different indicator (GD_WBL_OVL_SFR). |
+| `/en/charts/wdi__GOV_WGI_CC` | `/en/charts/wdi__GOV_WGI_CC_EST` | Split from wdi__GOV_WGI_CC: a different indicator (GOV_WGI_CC_EST). |
+| `/en/charts/wdi__GOV_WGI_GE` | `/en/charts/wdi__GOV_WGI_GE_EST` | Split from wdi__GOV_WGI_GE: a different indicator (GOV_WGI_GE_EST). |
+| `/en/charts/wdi__GOV_WGI_PV` | `/en/charts/wdi__GOV_WGI_PV_EST` | Split from wdi__GOV_WGI_PV: a different indicator (GOV_WGI_PV_EST). |
+| `/en/charts/wdi__GOV_WGI_RL` | `/en/charts/wdi__GOV_WGI_RL_EST` | Split from wdi__GOV_WGI_RL: a different indicator (GOV_WGI_RL_EST). |
+| `/en/charts/wdi__GOV_WGI_RQ` | `/en/charts/wdi__GOV_WGI_RQ_EST` | Split from wdi__GOV_WGI_RQ: a different indicator (GOV_WGI_RQ_EST). |
+| `/en/charts/wdi__GOV_WGI_VA` | `/en/charts/wdi__GOV_WGI_VA_EST` | Split from wdi__GOV_WGI_VA: a different indicator (GOV_WGI_VA_EST). |
+| `/en/charts/wdi__HD_HCIP_EDUC` | `/en/charts/wdi__HD_HCIP_EDUC_FE` | Split from wdi__HD_HCIP_EDUC: a different indicator (HD_HCIP_EDUC_FE). |
+| `/en/charts/wdi__HD_HCIP_EDUC` | `/en/charts/wdi__HD_HCIP_EDUC_TO` | Split from wdi__HD_HCIP_EDUC: a different indicator (HD_HCIP_EDUC_TO). |
+| `/en/charts/wdi__HD_HCIP_HLTH` | `/en/charts/wdi__HD_HCIP_HLTH_FE` | Split from wdi__HD_HCIP_HLTH: a different indicator (HD_HCIP_HLTH_FE). |
+| `/en/charts/wdi__HD_HCIP_HLTH` | `/en/charts/wdi__HD_HCIP_HLTH_TO` | Split from wdi__HD_HCIP_HLTH: a different indicator (HD_HCIP_HLTH_TO). |
+| `/en/charts/wdi__HD_HCIP_OTJL` | `/en/charts/wdi__HD_HCIP_OTJL_FE` | Split from wdi__HD_HCIP_OTJL: a different indicator (HD_HCIP_OTJL_FE). |
+| `/en/charts/wdi__HD_HCIP_OTJL` | `/en/charts/wdi__HD_HCIP_OTJL_TO` | Split from wdi__HD_HCIP_OTJL: a different indicator (HD_HCIP_OTJL_TO). |
+| `/en/charts/wdi__HD_HCIP_OVRL` | `/en/charts/wdi__HD_HCIP_OVRL_MA` | Split from wdi__HD_HCIP_OVRL: a different indicator (HD_HCIP_OVRL_MA). |
+| `/en/charts/wdi__HD_HCIP_OVRL` | `/en/charts/wdi__HD_HCIP_OVRL_TO` | Split from wdi__HD_HCIP_OVRL: a different indicator (HD_HCIP_OVRL_TO). |
+| `/en/charts/wdi__IS.AIR` | `/en/charts/wdi__IS.AIR.DPRT` | Split from wdi__IS.AIR: a different indicator (IS.AIR.DPRT). |
+| `/en/charts/wdi__PA.NUS` | `/en/charts/wdi__PA.NUS.FCRF` | Split from wdi__PA.NUS: a different indicator (PA.NUS.FCRF). |
+| `/en/charts/wdi__PA.NUS` | `/en/charts/wdi__PA.NUS.PPP` | Split from wdi__PA.NUS: a different indicator (PA.NUS.PPP). |
+| `/en/charts/wdi__PA.NUS.PRVT` | `/en/charts/wdi__PA.NUS.PRVT.PP` | Split from wdi__PA.NUS.PRVT: a different indicator (PA.NUS.PRVT.PP). |
+| `/en/charts/wdi__SE.PRM` | `/en/charts/wdi__SE.PRM.AGES` | Split from wdi__SE.PRM: a different indicator (SE.PRM.AGES). |
+| `/en/charts/wdi__SE.PRM` | `/en/charts/wdi__SE.PRM.DURS` | Split from wdi__SE.PRM: a different indicator (SE.PRM.DURS). |
+| `/en/charts/wdi__SE.PRM` | `/en/charts/wdi__SE.PRM.TCHR` | Split from wdi__SE.PRM: a different indicator (SE.PRM.TCHR). |
+| `/en/charts/wdi__SE.SEC` | `/en/charts/wdi__SE.SEC.AGES` | Split from wdi__SE.SEC: a different indicator (SE.SEC.AGES). |
+| `/en/charts/wdi__SE.SEC` | `/en/charts/wdi__SE.SEC.DURS` | Split from wdi__SE.SEC: a different indicator (SE.SEC.DURS). |
+| `/en/charts/wdi__SE.SEC.ENRL` | `/en/charts/wdi__SE.SEC.ENRL.VO` | Split from wdi__SE.SEC.ENRL: a different indicator (SE.SEC.ENRL.VO). |
+| `/en/charts/wdi__SH.IMM` | `/en/charts/wdi__SH.IMM.IDPT` | Split from wdi__SH.IMM: a different indicator (SH.IMM.IDPT). |
+| `/en/charts/wdi__SH.IMM` | `/en/charts/wdi__SH.IMM.MEAS` | Split from wdi__SH.IMM: a different indicator (SH.IMM.MEAS). |
+| `/en/charts/wdi__SH_UHC_FH40` | `/en/charts/wdi__SH_UHC_FH40_FURTHER` | Split from wdi__SH_UHC_FH40: a different indicator (SH_UHC_FH40_FURTHER). |
+| `/en/charts/wdi__SH_UHC_FH40` | `/en/charts/wdi__SH_UHC_FH40_IMPOV` | Split from wdi__SH_UHC_FH40: a different indicator (SH_UHC_FH40_IMPOV). |
+| `/en/charts/wdi__SH_UHC_FH40` | `/en/charts/wdi__SH_UHC_FH40_PUSHED` | Split from wdi__SH_UHC_FH40: a different indicator (SH_UHC_FH40_PUSHED). |
+| `/en/charts/wdi__SH_UHC_SCI` | `/en/charts/wdi__SH_UHC_SCI_CAPACITY` | Split from wdi__SH_UHC_SCI: a different indicator (SH_UHC_SCI_CAPACITY). |
+| `/en/charts/wdi__SH_UHC_SCI` | `/en/charts/wdi__SH_UHC_SCI_NCD` | Split from wdi__SH_UHC_SCI: a different indicator (SH_UHC_SCI_NCD). |
+| `/en/charts/wdi__SH_UHC_SCI` | `/en/charts/wdi__SH_UHC_SCI_RMNCH` | Split from wdi__SH_UHC_SCI: a different indicator (SH_UHC_SCI_RMNCH). |
+| `/en/charts/wdi__SI.DST.FRST` | `/en/charts/wdi__SI.DST.FRST.20` | Split from wdi__SI.DST.FRST: a different indicator (SI.DST.FRST.20). |
+| `/en/charts/wdi__SI.POV` | `/en/charts/wdi__SI.POV.DDAY` | Split from wdi__SI.POV: a different indicator (SI.POV.DDAY). |
+| `/en/charts/wdi__SI.POV` | `/en/charts/wdi__SI.POV.GAPS` | Split from wdi__SI.POV: a different indicator (SI.POV.GAPS). |
+| `/en/charts/wdi__SI.POV` | `/en/charts/wdi__SI.POV.MPWB` | Split from wdi__SI.POV: a different indicator (SI.POV.MPWB). |
+| `/en/charts/wdi__SI.POV` | `/en/charts/wdi__SI.POV.SOPO` | Split from wdi__SI.POV: a different indicator (SI.POV.SOPO). |
+| `/en/charts/wdi__SM.POP.ASYS` | `/en/charts/wdi__SM.POP.ASYS.EO` | Split from wdi__SM.POP.ASYS: a different indicator (SM.POP.ASYS.EO). |
+| `/en/charts/wdi__SM.POP` | `/en/charts/wdi__SM.POP.FDIP` | Split from wdi__SM.POP: a different indicator (SM.POP.FDIP). |
+| `/en/charts/wdi__SM.POP.RHCR` | `/en/charts/wdi__SM.POP.RHCR.EO` | Split from wdi__SM.POP.RHCR: a different indicator (SM.POP.RHCR.EO). |
+| `/en/charts/wdi__SP.POP` | `/en/charts/wdi__SP.POP.GROW` | Split from wdi__SP.POP: a different indicator (SP.POP.GROW). |
+| `/en/charts/wdi__SP.URB` | `/en/charts/wdi__SP.URB.GROW` | Split from wdi__SP.URB: a different indicator (SP.URB.GROW). |
+| `/en/charts/wdi__ST.INT` | `/en/charts/wdi__ST.INT.DPRT` | Split from wdi__ST.INT: a different indicator (ST.INT.DPRT). |
 
-## Questions (not changed, or a grafted series left in place)
+Parent pages touched: 35.
 
-- `iran_census__household_size_by_province_2011` (Average Household Size by Province (2011 Census)): Slices of one measure (province, sector, age, class, or price group). Not split.
-- `iran_census__sex_ratio_by_province_2011` (Sex Ratio (Males per 100 Females) by Province (2011 Census)): Slices of one measure (province, sector, age, class, or price group). Not split.
-- `iran_data_portal__employment_by_sector_1956_2011` (Employment by Sector, 14-Sector Breakdown, Absolute Headcounts (1956-2011)): Slices of one measure (province, sector, age, class, or price group). Not split.
-- `iran_insurance__earned_premium_by_class_1383_1389` (Insurance Earned Premium by Class): Slices of one measure (province, sector, age, class, or price group). Not split.
-- `iran_insurance__incurred_loss_by_class_1383_1389` (Insurance Incurred Loss by Class): Slices of one measure (province, sector, age, class, or price group). Not split.
-- `iran_sci1399__cpi_by_coicop_group_1390_1399` (Consumer Price Index by COICOP Group (1395=100, SH1390-1399)): Slices of one measure (province, sector, age, class, or price group). Not split.
-- `iran_sci1399__gdp_value_added_by_sector_1390_1397` (GDP Value Added by 18 Economic-Activity Sectors, Current & Constant Prices (SH1390-1397)): Slices of one measure (province, sector, age, class, or price group). Not split.
-- `proposed__external_debt_net_flows_by_creditor_type` (External debt net flows, by creditor type): Several series, one measure broken into slices (place, age, agency, class, or sector). Not split.
-- `proposed__net_official_flows_un_agencies` (Net official flows from UN agencies, by agency): Several series, one measure broken into slices (place, age, agency, class, or sector). Not split.
-- `proposed__population_by_age_group_sex` (Population by age group and sex (% of group population)): Slices of one measure (province, sector, age, class, or price group). Not split.
-- `wdi__SH.DTH` (Number of infant deaths): Several series, one measure broken into slices (place, age, agency, class, or sector). Not split.
-- `wdi__SH.DYN` (Mortality rate, under-5): Several series, one measure broken into slices (place, age, agency, class, or sector). Not split.
-- `wdi__SP.POP.DPND` (Age dependency ratio, old (% of working-age population)): Several series, one measure broken into slices (place, age, agency, class, or sector). Not split.
+Pahlavi merchandise import and export pages were copied. The combined URL still has every commodity. Other moves removed the series from the parent only after the same rows existed on the new page.
 
+## Questions, not changed
+
+- Province, sector, COICOP group, age-band, insurance-class, UN-agency, and creditor-type pages. These are slices of one measure. Splitting them would invent a subject boundary.
+- Narrative bundles (a Tehran page that mixes population, fertility, and migration; the tobacco-monopoly chronology). The series are related as a document, not as one indicator. Left in place.
+- Copper mine, smelter, and refined output on one page. Stages of one metal. Left in place.
+- New split pages use the English source label as the Persian title. They need a translation pass.
+- Male and female of one rate stayed on one page. That is one indicator, two sexes.
