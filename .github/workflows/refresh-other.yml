@@ -10,18 +10,40 @@ on:
 
 permissions:
   contents: write
-  pull-requests: write
 
 jobs:
-  batch:
+  refresh:
     runs-on: ubuntu-latest
+    outputs:
+      has_changes: ${{ steps.commit.outputs.has_changes }}
+      sha: ${{ steps.commit.outputs.sha }}
     steps:
       - uses: actions/checkout@v6
-      - name: Cadence
+        with:
+          ref: main
+          fetch-depth: 0
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: No collector yet
         run: |
-          echo "This job is the quarterly and annual batch. FX is the daily workflow."
-          echo "WDI and WEO: quarterly. FAOSTAT, OWID, WID: annually, in February."
-          echo "Pink Sheet, WFP, BIS and BLS: monthly, when a collector exists."
-          echo "No collector is committed for WDI, WEO, FAOSTAT, OWID or WID."
-          echo "SKIP: those sources are not fetched until a collector lands."
-          echo "Nothing was invented."
+          echo "This job is the quarterly and annual slot. FX is the daily workflow."
+          echo "WDI and WEO would be collected on the quarterly cron."
+          echo "FAOSTAT, OWID and WID would be collected on the February cron."
+          echo "Pink Sheet, WFP, BIS and BLS would be monthly, when a collector exists."
+          echo "SKIP: no collector is committed for WDI, WEO, FAOSTAT, OWID or WID."
+          echo "Nothing was invented, and nothing will be deployed."
+
+      - name: Commit to main
+        id: commit
+        run: |
+          echo "has_changes=false" >> "$GITHUB_OUTPUT"
+          echo "sha=" >> "$GITHUB_OUTPUT"
+          echo "No new data"
+
+  deploy:
+    needs: refresh
+    if: needs.refresh.outputs.has_changes == 'true'
+    uses: ./.github/workflows/pages-deployment.yaml
+    secrets: inherit
+    with:
+      ref: ${{ needs.refresh.outputs.sha }}
