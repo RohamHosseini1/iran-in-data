@@ -3,7 +3,7 @@
   "title": "Buffalo fat, unrendered, Production",
   "category": "Agriculture Production",
   "sources": "faostat-qcl",
-  "n_rows": 520,
+  "n_rows": 257,
   "year_range": [
     "1961",
     "2024"
@@ -27,7 +27,7 @@
   "category_fa": "تولید کشاورزی",
   "title_fa": "تولید چربی خام گاومیش",
   "last_updated": "2024",
-  "data_sha256": "2ba0b86c977c2cb6535dc56a74ab3280cc982daf759e24f01e145a5b6db142f6",
+  "data_sha256": "b4fefc01ea5202dd43f45a4ef5f3590c14878bcc9fbfff62d9dd1ba59e7df996",
   "update_cadence": "annually",
   "source": "faostat-qcl",
   "method": "Nominal figures are the source figures. Constant 2015 US$ (World Bank) is local prices converted at the 2015 exchange rate. US$ adjusted with US CPI-U, base 2015, multiplies a nominal dollar amount by (CPI-U 2015 / CPI-U of that year); CPI-U is the BLS annual average of FRED CPIAUCSL, rebased to 2015=100. Rial and toman series for Iran, when a real series is offered, use the Iranian CPI in data/processed/deflators_annual.json, base 2015. A real series is not a substitute for the nominal series.",

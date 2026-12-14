@@ -3,7 +3,7 @@
   "title": "Edible offal of goat, fresh, chilled or frozen, Production",
   "category": "Agriculture Production",
   "sources": "faostat-qcl",
-  "n_rows": 1270,
+  "n_rows": 627,
   "year_range": [
     "1961",
     "2024"
@@ -32,7 +32,7 @@
   "category_fa": "تولید کشاورزی",
   "title_fa": "تولید احشای خوراکی بز، تازه، سردکرده یا منجمد",
   "last_updated": "2024",
-  "data_sha256": "4e134546fc91844411efb168bf4f9b40bb7b0d982a3c67a46890ac949ba5db61",
+  "data_sha256": "82075ec0fb11e6dffb9b193f794c548af422e0ebf576b68cff9bfad15ec7f053",
   "update_cadence": "annually",
   "source": "faostat-qcl",
   "method": "Nominal figures are the source figures. Constant 2015 US$ (World Bank) is local prices converted at the 2015 exchange rate. US$ adjusted with US CPI-U, base 2015, multiplies a nominal dollar amount by (CPI-U 2015 / CPI-U of that year); CPI-U is the BLS annual average of FRED CPIAUCSL, rebased to 2015=100. Rial and toman series for Iran, when a real series is offered, use the Iranian CPI in data/processed/deflators_annual.json, base 2015. A real series is not a substitute for the nominal series.",

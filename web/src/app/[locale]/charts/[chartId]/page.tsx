@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Link from "@/components/link";
 import { notFound } from "next/navigation";
 
-import { getCatalog, getChartData, getChartEntry } from "@/lib/data/catalog";
+import { getCatalog, getChartData, getChartEntry, getChartMeta } from "@/lib/data/catalog";
 import { getChartEvents } from "@/lib/data/events";
 import { getChartLaws } from "@/lib/data/annotations";
 import { friendlyVariantLabel, pickDefaultVariant } from "@/lib/charts/variant-labels";
@@ -176,11 +176,28 @@ export default async function ChartDetailPage({ params }: PageProps) {
     .slice(0, 6);
 
   const pageUrl = `https://iranindata.org/${locale}/charts/${encodeURIComponent(entry.chart_id)}`;
+  let dateModified: string | undefined;
+  try {
+    const meta = getChartMeta(chartId) as { last_updated?: string; source?: string };
+    const raw = meta.last_updated ?? "";
+    const year = raw.match(/^((?:19|20)\d{2})/);
+    if (year) {
+      dateModified = /^\d{4}-\d{2}-\d{2}/.test(raw)
+        ? raw.slice(0, 10)
+        : /^\d{4}\/\d{2}\/\d{2}$/.test(raw)
+          ? raw.replace(/\//g, "-")
+          : `${year[1]}-07-01`;
+    }
+  } catch {
+    dateModified = undefined;
+  }
   const jsonLd = {
     "@context": "https://schema.org",
     "@type": "Dataset",
-    name: entry.title,
+    name: fa ? entry.title_fa || entry.title : entry.title,
+    alternateName: fa ? entry.title : entry.title_fa || undefined,
     description: entry.description || entry.title,
+    dateModified,
     url: pageUrl,
     creator: [
       { "@type": "Person", name: "Roham Hosseini", url: "https://rohamhosseini.com" },

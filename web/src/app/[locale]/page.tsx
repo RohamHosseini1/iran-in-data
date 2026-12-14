@@ -44,7 +44,7 @@ const FEATURED_IDS = [
   "wdi__FP.CPI.TOTL",
   "wdi__SP.POP",
   "weo__ppp_share_world_gdp",
-  "iran_fx__usd_irr_parallel_rate_daily_2011_2026",
+  "iran_fx__gold_coin_emami_price_daily_2010_2026",
 ];
 
 export default async function HomePage({

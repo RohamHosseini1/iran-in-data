@@ -2,8 +2,10 @@ name: Refresh other series
 
 on:
   schedule:
-    # Weekly batch. Sources publish on their own calendar; this opens one PR.
-    - cron: "0 6 * * 1"
+    # WDI and WEO publish quarterly.
+    - cron: "0 6 1 1,4,7,10 *"
+    # FAOSTAT, OWID and WID publish annually. February, after the year closes.
+    - cron: "0 6 1 2 *"
   workflow_dispatch:
 
 permissions:
@@ -17,9 +19,9 @@ jobs:
       - uses: actions/checkout@v6
       - name: Cadence
         run: |
-          echo "WDI and WEO: quarterly. FAOSTAT, OWID, WID: annually."
-          echo "Pink Sheet, WFP, BIS, BLS: monthly when a collector exists."
-          echo "FX is the daily workflow, not this one."
-          echo "No collector is committed for WDI, WEO, FAOSTAT, OWID, or WID."
+          echo "This job is the quarterly and annual batch. FX is the daily workflow."
+          echo "WDI and WEO: quarterly. FAOSTAT, OWID, WID: annually, in February."
+          echo "Pink Sheet, WFP, BIS and BLS: monthly, when a collector exists."
+          echo "No collector is committed for WDI, WEO, FAOSTAT, OWID or WID."
           echo "SKIP: those sources are not fetched until a collector lands."
           echo "Nothing was invented."

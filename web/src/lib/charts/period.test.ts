@@ -2,8 +2,9 @@ import assert from "node:assert/strict";
 import test from "node:test";
 
 import { cropYear, closeOfPeriod } from "./period.ts";
-import { deflate } from "../data/deflate.ts";
+import { deflate, moneyKind } from "../data/deflate.ts";
 import { pickPrimaryCode } from "./modality.ts";
+import { sliceLabel } from "./slice-labels.ts";
 
 test("crop year 2010/11 is 2010, not November", () => {
   assert.equal(cropYear("2010/11"), 2010);
@@ -29,6 +30,23 @@ test("production pages open on production and gold on the close", () => {
     { code: "coin_close", label: "Emami close", unit: "rial" },
   ];
   assert.equal(pickPrimaryCode(gold, "Emami gold coin"), "coin_close");
+});
+
+test("a dollar amount and a rial amount are deflatable; an exchange rate is not", () => {
+  assert.equal(moneyKind("current US$", "GDP (current US$)", "NY.GDP.MKTP.CD"), "usd_nominal");
+  assert.equal(moneyKind("billion rials", "Money supply", "m2"), "lcu_nominal");
+  assert.equal(moneyKind("rials per US$", "Parallel rate", "parallel"), null);
+});
+
+test("a province breakdown names the place, the measure and the unit", () => {
+  assert.equal(
+    sliceLabel("Gdp per capita excl oil thousand rial, گیلان", "fa"),
+    "گیلان، تولید ناخالص داخلی سرانه بدون نفت (هزار ریال)"
+  );
+  assert.equal(
+    sliceLabel("Average household size, Tehran", "en"),
+    "Tehran, average household size (persons)"
+  );
 });
 
 test("monthly close keeps the last point in the month", () => {

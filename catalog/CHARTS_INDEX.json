@@ -1813,7 +1813,7 @@
     "title_fa": "صادرات و واردات سایر فرآورده‌های آبزی",
     "category": "Agriculture Trade",
     "category_fa": "تجارت کشاورزی",
-    "description": "FAO publishes this commodity's food-balance elements in two domains with different methodologies (historic 1961-2013 vs current 2010-2023); they disagree materially where they overlap, so both are kept as separate labelled series rather than spliced.",
+    "description": "Duplicate of faostat__Aquatic Plants__trade.",
     "year_range": [
       "1961",
       "2023"
@@ -1848,8 +1848,8 @@
     ],
     "data_path": "data/charts/faostat__Aquatic Products, Other__trade/data.csv",
     "row_count": 938,
-    "status": "new",
-    "merged_into": null,
+    "status": "merged",
+    "merged_into": "faostat__Aquatic Plants__trade",
     "materialized": true
   },
   {
@@ -4036,7 +4036,7 @@
       }
     ],
     "data_path": "data/charts/faostat__Buffalo fat, unrendered__production/data.csv",
-    "row_count": 520,
+    "row_count": 257,
     "status": "new",
     "merged_into": null,
     "materialized": true
@@ -5305,7 +5305,7 @@
       }
     ],
     "data_path": "data/charts/faostat__Cattle fat, unrendered__production/data.csv",
-    "row_count": 1332,
+    "row_count": 659,
     "status": "new",
     "merged_into": null,
     "materialized": true
@@ -9087,7 +9087,7 @@
       }
     ],
     "data_path": "data/charts/faostat__Edible offal of buffalo, fresh, chilled or frozen__production/data.csv",
-    "row_count": 520,
+    "row_count": 257,
     "status": "new",
     "merged_into": null,
     "materialized": true
@@ -9193,7 +9193,7 @@
       }
     ],
     "data_path": "data/charts/faostat__Edible offal of cattle, fresh, chilled or frozen__production/data.csv",
-    "row_count": 1332,
+    "row_count": 659,
     "status": "new",
     "merged_into": null,
     "materialized": true
@@ -9310,7 +9310,7 @@
       }
     ],
     "data_path": "data/charts/faostat__Edible offal of goat, fresh, chilled or frozen__production/data.csv",
-    "row_count": 1270,
+    "row_count": 627,
     "status": "new",
     "merged_into": null,
     "materialized": true
@@ -9425,7 +9425,7 @@
       }
     ],
     "data_path": "data/charts/faostat__Edible offal of pigs, fresh, chilled or frozen__production/data.csv",
-    "row_count": 999,
+    "row_count": 479,
     "status": "new",
     "merged_into": null,
     "materialized": true
@@ -9538,7 +9538,7 @@
       }
     ],
     "data_path": "data/charts/faostat__Edible offal of sheep, fresh, chilled or frozen__production/data.csv",
-    "row_count": 1332,
+    "row_count": 659,
     "status": "new",
     "merged_into": null,
     "materialized": true
@@ -9649,7 +9649,7 @@
       }
     ],
     "data_path": "data/charts/faostat__Edible offals of camels and other camelids, fresh, chilled or frozen__production/data.csv",
-    "row_count": 551,
+    "row_count": 274,
     "status": "new",
     "merged_into": null,
     "materialized": true
@@ -10267,7 +10267,7 @@
       }
     ],
     "data_path": "data/charts/faostat__Fat of camels__production/data.csv",
-    "row_count": 551,
+    "row_count": 274,
     "status": "new",
     "merged_into": null,
     "materialized": true
@@ -10370,7 +10370,7 @@
       }
     ],
     "data_path": "data/charts/faostat__Fat of pigs__production/data.csv",
-    "row_count": 999,
+    "row_count": 479,
     "status": "new",
     "merged_into": null,
     "materialized": true
@@ -20176,7 +20176,7 @@
     "title_fa": "صادرات و واردات احشا",
     "category": "Agriculture Trade",
     "category_fa": "تجارت کشاورزی",
-    "description": "FAO publishes this commodity's food-balance elements in two domains with different methodologies (historic 1961-2013 vs current 2010-2023); they disagree materially where they overlap, so both are kept as separate labelled series rather than spliced.",
+    "description": "Duplicate of faostat__Offals, Edible__trade.",
     "year_range": [
       "1961",
       "2023"
@@ -20211,8 +20211,8 @@
     ],
     "data_path": "data/charts/faostat__Offals__trade/data.csv",
     "row_count": 942,
-    "status": "new",
-    "merged_into": null,
+    "status": "merged",
+    "merged_into": "faostat__Offals, Edible__trade",
     "materialized": true
   },
   {
@@ -24612,7 +24612,7 @@
     "title_fa": "سطح زیر کشت نخود فرنگی، خشک (هکتار)",
     "category": "Agriculture Production",
     "category_fa": "تولید کشاورزی",
-    "description": "Split from faostat__Peas, dry__production by 2026-07-14 quality audit",
+    "description": "Duplicate of faostat__Peas, dry__production.",
     "year_range": [
       "1961",
       "2024"
@@ -24640,7 +24640,7 @@
     "data_path": "data/charts/faostat__Peas, dry__production__area_harvested/data.csv",
     "row_count": 485,
     "status": "merged",
-    "merged_into": null,
+    "merged_into": "faostat__Peas, dry__production",
     "materialized": true
   },
   {
@@ -24649,7 +24649,7 @@
     "title_fa": "تولید نخود فرنگی، خشک (تن)",
     "category": "Agriculture Production",
     "category_fa": "تولید کشاورزی",
-    "description": "Split from faostat__Peas, dry__production by 2026-07-14 quality audit",
+    "description": "Duplicate of faostat__Peas, dry__production.",
     "year_range": [
       "1961",
       "2024"
@@ -24677,7 +24677,7 @@
     "data_path": "data/charts/faostat__Peas, dry__production__production/data.csv",
     "row_count": 485,
     "status": "merged",
-    "merged_into": null,
+    "merged_into": "faostat__Peas, dry__production",
     "materialized": true
   },
   {
@@ -24686,7 +24686,7 @@
     "title_fa": "عملکرد نخود فرنگی، خشک (کیلوگرم بر هکتار)",
     "category": "Agriculture Production",
     "category_fa": "تولید کشاورزی",
-    "description": "Split from faostat__Peas, dry__production by 2026-07-14 quality audit",
+    "description": "Duplicate of faostat__Peas, dry__production.",
     "year_range": [
       "1961",
       "2024"
@@ -24713,7 +24713,7 @@
     "data_path": "data/charts/faostat__Peas, dry__production__yield/data.csv",
     "row_count": 479,
     "status": "merged",
-    "merged_into": null,
+    "merged_into": "faostat__Peas, dry__production",
     "materialized": true
   },
   {
@@ -27937,7 +27937,7 @@
       }
     ],
     "data_path": "data/charts/faostat__Raw hides and skins of buffaloes__production/data.csv",
-    "row_count": 776,
+    "row_count": 513,
     "status": "new",
     "merged_into": null,
     "materialized": true
@@ -28076,7 +28076,7 @@
       }
     ],
     "data_path": "data/charts/faostat__Raw hides and skins of cattle__production/data.csv",
-    "row_count": 1991,
+    "row_count": 1318,
     "status": "new",
     "merged_into": null,
     "materialized": true
@@ -28232,7 +28232,7 @@
       }
     ],
     "data_path": "data/charts/faostat__Raw hides and skins of goats or kids__production/data.csv",
-    "row_count": 1897,
+    "row_count": 1254,
     "status": "new",
     "merged_into": null,
     "materialized": true
@@ -28388,7 +28388,7 @@
       }
     ],
     "data_path": "data/charts/faostat__Raw hides and skins of sheep or lambs__production/data.csv",
-    "row_count": 1991,
+    "row_count": 1318,
     "status": "new",
     "merged_into": null,
     "materialized": true
@@ -31229,7 +31229,7 @@
       }
     ],
     "data_path": "data/charts/faostat__Sheep fat, unrendered__production/data.csv",
-    "row_count": 1332,
+    "row_count": 659,
     "status": "new",
     "merged_into": null,
     "materialized": true
@@ -35617,7 +35617,7 @@
     "title_fa": "صادرات و واردات آجیل درختی",
     "category": "Agriculture Trade",
     "category_fa": "تجارت کشاورزی",
-    "description": "FAO publishes this commodity's food-balance elements in two domains with different methodologies (historic 1961-2013 vs current 2010-2023); they disagree materially where they overlap, so both are kept as separate labelled series rather than spliced.",
+    "description": "Duplicate of faostat__Nuts and products__trade.",
     "year_range": [
       "1961",
       "2023"
@@ -35652,8 +35652,8 @@
     ],
     "data_path": "data/charts/faostat__Treenuts__trade/data.csv",
     "row_count": 954,
-    "status": "new",
-    "merged_into": null,
+    "status": "merged",
+    "merged_into": "faostat__Nuts and products__trade",
     "materialized": true
   },
   {
@@ -40601,8 +40601,8 @@
     "category_fa": "بخش مالی / بیمه",
     "description": "Same GFDD.DI.09 (life) / GFDD.DI.10 (non-life) insurance-premium-to-GDP comparator series as the earned-premium chart above, attached separately to this direct-premium-written chart since it is a distinct Iran chart_id (shorter window, 1379-1384/2000-2005, gross direct premium rather than earned premium).",
     "year_range": [
-      "1980",
-      "2020"
+      "2000",
+      "2005"
     ],
     "countries": [
       "ARG",
@@ -40626,7 +40626,7 @@
       }
     ],
     "data_path": "data/charts/iran_insurance__market_direct_premium_1379_1384/data.csv",
-    "row_count": 792,
+    "row_count": 12,
     "status": "new",
     "merged_into": null,
     "materialized": true
@@ -43879,7 +43879,7 @@
   {
     "chart_id": "pahlavi__exports_by_commodity_value_1956_59__animal_casings_export_value",
     "title": "Animal casings, Export Value",
-    "title_fa": "Animal casings, Export Value",
+    "title_fa": "صادرات روده، ارزش به دلار آمریکا",
     "category": "Trade (Exports)",
     "category_fa": "تجارت (صادرات)",
     "description": "Commodity split from pahlavi__exports_by_commodity_value_1956_59.",
@@ -43909,7 +43909,7 @@
   {
     "chart_id": "pahlavi__exports_by_commodity_value_1956_59__carpets_export_value",
     "title": "Carpets, Export Value",
-    "title_fa": "Carpets, Export Value",
+    "title_fa": "صادرات فرش، ارزش به دلار آمریکا",
     "category": "Trade (Exports)",
     "category_fa": "تجارت (صادرات)",
     "description": "Commodity split from pahlavi__exports_by_commodity_value_1956_59.",
@@ -43939,7 +43939,7 @@
   {
     "chart_id": "pahlavi__exports_by_commodity_value_1956_59__cumin_seeds_export_value",
     "title": "Cumin seeds, Export Value",
-    "title_fa": "Cumin seeds, Export Value",
+    "title_fa": "صادرات زیره، ارزش به دلار آمریکا",
     "category": "Trade (Exports)",
     "category_fa": "تجارت (صادرات)",
     "description": "Commodity split from pahlavi__exports_by_commodity_value_1956_59.",
@@ -43969,7 +43969,7 @@
   {
     "chart_id": "pahlavi__exports_by_commodity_value_1956_59__fruits_export_value",
     "title": "Fruits, Export Value",
-    "title_fa": "Fruits, Export Value",
+    "title_fa": "صادرات میوه، ارزش به دلار آمریکا",
     "category": "Trade (Exports)",
     "category_fa": "تجارت (صادرات)",
     "description": "Commodity split from pahlavi__exports_by_commodity_value_1956_59.",
@@ -43999,7 +43999,7 @@
   {
     "chart_id": "pahlavi__exports_by_commodity_value_1956_59__gums_export_value",
     "title": "Gums, Export Value",
-    "title_fa": "Gums, Export Value",
+    "title_fa": "صادرات صمغ، ارزش به دلار آمریکا",
     "category": "Trade (Exports)",
     "category_fa": "تجارت (صادرات)",
     "description": "Commodity split from pahlavi__exports_by_commodity_value_1956_59.",
@@ -44029,7 +44029,7 @@
   {
     "chart_id": "pahlavi__exports_by_commodity_value_1956_59__hair_export_value",
     "title": "Hair, Export Value",
-    "title_fa": "Hair, Export Value",
+    "title_fa": "صادرات مو، ارزش به دلار آمریکا",
     "category": "Trade (Exports)",
     "category_fa": "تجارت (صادرات)",
     "description": "Commodity split from pahlavi__exports_by_commodity_value_1956_59.",
@@ -44059,7 +44059,7 @@
   {
     "chart_id": "pahlavi__exports_by_commodity_value_1956_59__hides_and_skins_export_value",
     "title": "Hides and skins, Export Value",
-    "title_fa": "Hides and skins, Export Value",
+    "title_fa": "صادرات پوست و چرم خام، ارزش به دلار آمریکا",
     "category": "Trade (Exports)",
     "category_fa": "تجارت (صادرات)",
     "description": "Commodity split from pahlavi__exports_by_commodity_value_1956_59.",
@@ -44089,7 +44089,7 @@
   {
     "chart_id": "pahlavi__exports_by_commodity_value_1956_59__minerals_export_value",
     "title": "Minerals, Export Value",
-    "title_fa": "Minerals, Export Value",
+    "title_fa": "صادرات مواد معدنی، ارزش به دلار آمریکا",
     "category": "Trade (Exports)",
     "category_fa": "تجارت (صادرات)",
     "description": "Commodity split from pahlavi__exports_by_commodity_value_1956_59.",
@@ -44119,7 +44119,7 @@
   {
     "chart_id": "pahlavi__exports_by_commodity_value_1956_59__oilseeds_export_value",
     "title": "Oilseeds, Export Value",
-    "title_fa": "Oilseeds, Export Value",
+    "title_fa": "صادرات دانه‌های روغنی، ارزش به دلار آمریکا",
     "category": "Trade (Exports)",
     "category_fa": "تجارت (صادرات)",
     "description": "Commodity split from pahlavi__exports_by_commodity_value_1956_59.",
@@ -44149,7 +44149,7 @@
   {
     "chart_id": "pahlavi__exports_by_commodity_value_1956_59__other_export_value",
     "title": "Other, Export Value",
-    "title_fa": "Other, Export Value",
+    "title_fa": "صادرات سایر کالاها، ارزش به دلار آمریکا",
     "category": "Trade (Exports)",
     "category_fa": "تجارت (صادرات)",
     "description": "Commodity split from pahlavi__exports_by_commodity_value_1956_59.",
@@ -44179,7 +44179,7 @@
   {
     "chart_id": "pahlavi__exports_by_commodity_value_1956_59__raw_cotton_export_value",
     "title": "Raw cotton, Export Value",
-    "title_fa": "Raw cotton, Export Value",
+    "title_fa": "صادرات پنبه خام، ارزش به دلار آمریکا",
     "category": "Trade (Exports)",
     "category_fa": "تجارت (صادرات)",
     "description": "Commodity split from pahlavi__exports_by_commodity_value_1956_59.",
@@ -44209,7 +44209,7 @@
   {
     "chart_id": "pahlavi__exports_by_commodity_value_1956_59__rice_export_value",
     "title": "Rice, Export Value",
-    "title_fa": "Rice, Export Value",
+    "title_fa": "صادرات برنج، ارزش به دلار آمریکا",
     "category": "Trade (Exports)",
     "category_fa": "تجارت (صادرات)",
     "description": "Commodity split from pahlavi__exports_by_commodity_value_1956_59.",
@@ -44239,7 +44239,7 @@
   {
     "chart_id": "pahlavi__exports_by_commodity_value_1956_59__timber_export_value",
     "title": "Timber, Export Value",
-    "title_fa": "Timber, Export Value",
+    "title_fa": "صادرات چوب، ارزش به دلار آمریکا",
     "category": "Trade (Exports)",
     "category_fa": "تجارت (صادرات)",
     "description": "Commodity split from pahlavi__exports_by_commodity_value_1956_59.",
@@ -44269,7 +44269,7 @@
   {
     "chart_id": "pahlavi__exports_by_commodity_value_1956_59__total_export_value",
     "title": "Total, Export Value",
-    "title_fa": "Total, Export Value",
+    "title_fa": "صادرات کالا، جمع ارزش به دلار آمریکا",
     "category": "Trade (Exports)",
     "category_fa": "تجارت (صادرات)",
     "description": "Commodity split from pahlavi__exports_by_commodity_value_1956_59.",
@@ -44299,7 +44299,7 @@
   {
     "chart_id": "pahlavi__exports_by_commodity_value_1956_59__wool_export_value",
     "title": "Wool, Export Value",
-    "title_fa": "Wool, Export Value",
+    "title_fa": "صادرات پشم، ارزش به دلار آمریکا",
     "category": "Trade (Exports)",
     "category_fa": "تجارت (صادرات)",
     "description": "Commodity split from pahlavi__exports_by_commodity_value_1956_59.",
@@ -44458,7 +44458,7 @@
   {
     "chart_id": "pahlavi__imports_by_commodity_value_1956_59__automotive_and_spare_parts_import_value",
     "title": "Automotive and spare parts, Import Value",
-    "title_fa": "Automotive and spare parts, Import Value",
+    "title_fa": "واردات خودرو و قطعات، ارزش به دلار آمریکا",
     "category": "Trade (Imports)",
     "category_fa": "تجارت (واردات)",
     "description": "Commodity split from pahlavi__imports_by_commodity_value_1956_59.",
@@ -44488,7 +44488,7 @@
   {
     "chart_id": "pahlavi__imports_by_commodity_value_1956_59__chemicals_and_drugs_import_value",
     "title": "Chemicals and drugs, Import Value",
-    "title_fa": "Chemicals and drugs, Import Value",
+    "title_fa": "واردات مواد شیمیایی و دارو، ارزش به دلار آمریکا",
     "category": "Trade (Imports)",
     "category_fa": "تجارت (واردات)",
     "description": "Commodity split from pahlavi__imports_by_commodity_value_1956_59.",
@@ -44518,7 +44518,7 @@
   {
     "chart_id": "pahlavi__imports_by_commodity_value_1956_59__cotton_textiles_import_value",
     "title": "Cotton textiles, Import Value",
-    "title_fa": "Cotton textiles, Import Value",
+    "title_fa": "واردات منسوجات پنبه‌ای، ارزش به دلار آمریکا",
     "category": "Trade (Imports)",
     "category_fa": "تجارت (واردات)",
     "description": "Commodity split from pahlavi__imports_by_commodity_value_1956_59.",
@@ -44548,7 +44548,7 @@
   {
     "chart_id": "pahlavi__imports_by_commodity_value_1956_59__dyes_import_value",
     "title": "Dyes, Import Value",
-    "title_fa": "Dyes, Import Value",
+    "title_fa": "واردات رنگ، ارزش به دلار آمریکا",
     "category": "Trade (Imports)",
     "category_fa": "تجارت (واردات)",
     "description": "Commodity split from pahlavi__imports_by_commodity_value_1956_59.",
@@ -44578,7 +44578,7 @@
   {
     "chart_id": "pahlavi__imports_by_commodity_value_1956_59__edible_oils_and_fats_import_value",
     "title": "Edible oils and fats, Import Value",
-    "title_fa": "Edible oils and fats, Import Value",
+    "title_fa": "واردات روغن و چربی خوراکی، ارزش به دلار آمریکا",
     "category": "Trade (Imports)",
     "category_fa": "تجارت (واردات)",
     "description": "Commodity split from pahlavi__imports_by_commodity_value_1956_59.",
@@ -44608,7 +44608,7 @@
   {
     "chart_id": "pahlavi__imports_by_commodity_value_1956_59__glassware_import_value",
     "title": "Glassware, Import Value",
-    "title_fa": "Glassware, Import Value",
+    "title_fa": "واردات شیشه، ارزش به دلار آمریکا",
     "category": "Trade (Imports)",
     "category_fa": "تجارت (واردات)",
     "description": "Commodity split from pahlavi__imports_by_commodity_value_1956_59.",
@@ -44638,7 +44638,7 @@
   {
     "chart_id": "pahlavi__imports_by_commodity_value_1956_59__hats_umbrellas_and_shoes_import_value",
     "title": "Hats, umbrellas and shoes, Import Value",
-    "title_fa": "Hats, umbrellas and shoes, Import Value",
+    "title_fa": "واردات کلاه، چتر و کفش، ارزش به دلار آمریکا",
     "category": "Trade (Imports)",
     "category_fa": "تجارت (واردات)",
     "description": "Commodity split from pahlavi__imports_by_commodity_value_1956_59.",
@@ -44668,7 +44668,7 @@
   {
     "chart_id": "pahlavi__imports_by_commodity_value_1956_59__iron_and_steel_import_value",
     "title": "Iron and steel, Import Value",
-    "title_fa": "Iron and steel, Import Value",
+    "title_fa": "واردات آهن و فولاد، ارزش به دلار آمریکا",
     "category": "Trade (Imports)",
     "category_fa": "تجارت (واردات)",
     "description": "Commodity split from pahlavi__imports_by_commodity_value_1956_59.",
@@ -44698,7 +44698,7 @@
   {
     "chart_id": "pahlavi__imports_by_commodity_value_1956_59__leather_goods_import_value",
     "title": "Leather goods, Import Value",
-    "title_fa": "Leather goods, Import Value",
+    "title_fa": "واردات چرم، ارزش به دلار آمریکا",
     "category": "Trade (Imports)",
     "category_fa": "تجارت (واردات)",
     "description": "Commodity split from pahlavi__imports_by_commodity_value_1956_59.",
@@ -44728,7 +44728,7 @@
   {
     "chart_id": "pahlavi__imports_by_commodity_value_1956_59__lubricants_import_value",
     "title": "Lubricants, Import Value",
-    "title_fa": "Lubricants, Import Value",
+    "title_fa": "واردات روغن صنعتی، ارزش به دلار آمریکا",
     "category": "Trade (Imports)",
     "category_fa": "تجارت (واردات)",
     "description": "Commodity split from pahlavi__imports_by_commodity_value_1956_59.",
@@ -44758,7 +44758,7 @@
   {
     "chart_id": "pahlavi__imports_by_commodity_value_1956_59__machinery_import_value",
     "title": "Machinery, Import Value",
-    "title_fa": "Machinery, Import Value",
+    "title_fa": "واردات ماشین‌آلات، ارزش به دلار آمریکا",
     "category": "Trade (Imports)",
     "category_fa": "تجارت (واردات)",
     "description": "Commodity split from pahlavi__imports_by_commodity_value_1956_59.",
@@ -44788,7 +44788,7 @@
   {
     "chart_id": "pahlavi__imports_by_commodity_value_1956_59__other_import_value",
     "title": "Other, Import Value",
-    "title_fa": "Other, Import Value",
+    "title_fa": "واردات سایر کالاها، ارزش به دلار آمریکا",
     "category": "Trade (Imports)",
     "category_fa": "تجارت (واردات)",
     "description": "Commodity split from pahlavi__imports_by_commodity_value_1956_59.",
@@ -44818,7 +44818,7 @@
   {
     "chart_id": "pahlavi__imports_by_commodity_value_1956_59__paper_products_import_value",
     "title": "Paper products, Import Value",
-    "title_fa": "Paper products, Import Value",
+    "title_fa": "واردات کاغذ، ارزش به دلار آمریکا",
     "category": "Trade (Imports)",
     "category_fa": "تجارت (واردات)",
     "description": "Commodity split from pahlavi__imports_by_commodity_value_1956_59.",
@@ -44848,7 +44848,7 @@
   {
     "chart_id": "pahlavi__imports_by_commodity_value_1956_59__radios_import_value",
     "title": "Radios, Import Value",
-    "title_fa": "Radios, Import Value",
+    "title_fa": "واردات رادیو، ارزش به دلار آمریکا",
     "category": "Trade (Imports)",
     "category_fa": "تجارت (واردات)",
     "description": "Commodity split from pahlavi__imports_by_commodity_value_1956_59.",
@@ -44878,7 +44878,7 @@
   {
     "chart_id": "pahlavi__imports_by_commodity_value_1956_59__silk_textiles_import_value",
     "title": "Silk textiles, Import Value",
-    "title_fa": "Silk textiles, Import Value",
+    "title_fa": "واردات منسوجات ابریشمی، ارزش به دلار آمریکا",
     "category": "Trade (Imports)",
     "category_fa": "تجارت (واردات)",
     "description": "Commodity split from pahlavi__imports_by_commodity_value_1956_59.",
@@ -44908,7 +44908,7 @@
   {
     "chart_id": "pahlavi__imports_by_commodity_value_1956_59__sugar_import_value",
     "title": "Sugar, Import Value",
-    "title_fa": "Sugar, Import Value",
+    "title_fa": "واردات شکر، ارزش به دلار آمریکا",
     "category": "Trade (Imports)",
     "category_fa": "تجارت (واردات)",
     "description": "Commodity split from pahlavi__imports_by_commodity_value_1956_59.",
@@ -44938,7 +44938,7 @@
   {
     "chart_id": "pahlavi__imports_by_commodity_value_1956_59__tea_import_value",
     "title": "Tea, Import Value",
-    "title_fa": "Tea, Import Value",
+    "title_fa": "واردات چای، ارزش به دلار آمریکا",
     "category": "Trade (Imports)",
     "category_fa": "تجارت (واردات)",
     "description": "Commodity split from pahlavi__imports_by_commodity_value_1956_59.",
@@ -44968,7 +44968,7 @@
   {
     "chart_id": "pahlavi__imports_by_commodity_value_1956_59__tires_and_tubes_import_value",
     "title": "Tires and tubes, Import Value",
-    "title_fa": "Tires and tubes, Import Value",
+    "title_fa": "واردات تایر و تیوب، ارزش به دلار آمریکا",
     "category": "Trade (Imports)",
     "category_fa": "تجارت (واردات)",
     "description": "Commodity split from pahlavi__imports_by_commodity_value_1956_59.",
@@ -44998,7 +44998,7 @@
   {
     "chart_id": "pahlavi__imports_by_commodity_value_1956_59__total_import_value",
     "title": "Total, Import Value",
-    "title_fa": "Total, Import Value",
+    "title_fa": "واردات کالا، جمع ارزش به دلار آمریکا",
     "category": "Trade (Imports)",
     "category_fa": "تجارت (واردات)",
     "description": "Commodity split from pahlavi__imports_by_commodity_value_1956_59.",
@@ -45028,7 +45028,7 @@
   {
     "chart_id": "pahlavi__imports_by_commodity_value_1956_59__woolen_textiles_import_value",
     "title": "Woolen textiles, Import Value",
-    "title_fa": "Woolen textiles, Import Value",
+    "title_fa": "واردات منسوجات پشمی، ارزش به دلار آمریکا",
     "category": "Trade (Imports)",
     "category_fa": "تجارت (واردات)",
     "description": "Commodity split from pahlavi__imports_by_commodity_value_1956_59.",
@@ -45598,7 +45598,7 @@
   {
     "chart_id": "pahlavi_hh__dairy_consumption_by_type_1972_1977__consumption_total_total_fat_equivalent_tons",
     "title": "Consumption total, total, Fat equivalent tons",
-    "title_fa": "Consumption total, total, Fat equivalent tons",
+    "title_fa": "مصرف کل لبنیات، معادل چربی",
     "category": "Household Consumption & Expenditure",
     "category_fa": "مصرف و هزینه خانوار",
     "description": "Moved off pahlavi_hh__dairy_consumption_by_type_1972_1977: a different good.",
@@ -45628,7 +45628,7 @@
   {
     "chart_id": "pahlavi_hh__dairy_consumption_by_type_1972_1977__high_value_consumption_cream_fat_equivalent_tons",
     "title": "High value consumption, cream, Fat equivalent tons",
-    "title_fa": "High value consumption, cream, Fat equivalent tons",
+    "title_fa": "مصرف خامه، معادل چربی",
     "category": "Household Consumption & Expenditure",
     "category_fa": "مصرف و هزینه خانوار",
     "description": "Moved off pahlavi_hh__dairy_consumption_by_type_1972_1977: a different good.",
@@ -45658,7 +45658,7 @@
   {
     "chart_id": "pahlavi_hh__dairy_consumption_by_type_1972_1977__high_value_consumption_powdered_milk_fat_equivalent_tons",
     "title": "High value consumption, Powdered milk, Fat equivalent tons",
-    "title_fa": "High value consumption, Powdered milk, Fat equivalent tons",
+    "title_fa": "مصرف شیر خشک، معادل چربی",
     "category": "Household Consumption & Expenditure",
     "category_fa": "مصرف و هزینه خانوار",
     "description": "Moved off pahlavi_hh__dairy_consumption_by_type_1972_1977: a different good.",
@@ -45688,7 +45688,7 @@
   {
     "chart_id": "pahlavi_hh__dairy_consumption_by_type_1972_1977__high_value_consumption_yogurt_urban_fat_equivalent_tons",
     "title": "High value consumption, Yogurt urban, Fat equivalent tons",
-    "title_fa": "High value consumption, Yogurt urban, Fat equivalent tons",
+    "title_fa": "مصرف ماست شهری، معادل چربی",
     "category": "Household Consumption & Expenditure",
     "category_fa": "مصرف و هزینه خانوار",
     "description": "Moved off pahlavi_hh__dairy_consumption_by_type_1972_1977: a different good.",
@@ -45718,7 +45718,7 @@
   {
     "chart_id": "pahlavi_hh__dairy_consumption_by_type_1972_1977__low_value_consumption_butter_fat_equivalent_tons",
     "title": "Low value consumption, butter, Fat equivalent tons",
-    "title_fa": "Low value consumption, butter, Fat equivalent tons",
+    "title_fa": "مصرف کره، معادل چربی",
     "category": "Household Consumption & Expenditure",
     "category_fa": "مصرف و هزینه خانوار",
     "description": "Moved off pahlavi_hh__dairy_consumption_by_type_1972_1977: a different good.",
@@ -45748,7 +45748,7 @@
   {
     "chart_id": "pahlavi_hh__dairy_consumption_by_type_1972_1977__low_value_consumption_butter_oil_fat_equivalent_tons",
     "title": "Low value consumption, Butter oil, Fat equivalent tons",
-    "title_fa": "Low value consumption, Butter oil, Fat equivalent tons",
+    "title_fa": "مصرف روغن کره، معادل چربی",
     "category": "Household Consumption & Expenditure",
     "category_fa": "مصرف و هزینه خانوار",
     "description": "Moved off pahlavi_hh__dairy_consumption_by_type_1972_1977: a different good.",
@@ -45778,7 +45778,7 @@
   {
     "chart_id": "pahlavi_hh__dairy_consumption_by_type_1972_1977__low_value_consumption_cheese_fat_equivalent_tons",
     "title": "Low value consumption, cheese, Fat equivalent tons",
-    "title_fa": "Low value consumption, cheese, Fat equivalent tons",
+    "title_fa": "مصرف پنیر، معادل چربی",
     "category": "Household Consumption & Expenditure",
     "category_fa": "مصرف و هزینه خانوار",
     "description": "Moved off pahlavi_hh__dairy_consumption_by_type_1972_1977: a different good.",
@@ -45808,7 +45808,7 @@
   {
     "chart_id": "pahlavi_hh__dairy_consumption_by_type_1972_1977__low_value_consumption_yogurt_rural_fat_equivalent_tons",
     "title": "Low value consumption, Yogurt rural, Fat equivalent tons",
-    "title_fa": "Low value consumption, Yogurt rural, Fat equivalent tons",
+    "title_fa": "مصرف ماست روستایی، معادل چربی",
     "category": "Household Consumption & Expenditure",
     "category_fa": "مصرف و هزینه خانوار",
     "description": "Moved off pahlavi_hh__dairy_consumption_by_type_1972_1977: a different good.",
@@ -46018,7 +46018,7 @@
   {
     "chart_id": "pahlavi_hh__milk_supply_by_source_1972_1977__high_cost_milk_supply_cross_bred_cows_fat_equivalent_tons",
     "title": "High cost milk supply, Cross bred cows, Fat equivalent tons",
-    "title_fa": "High cost milk supply, Cross bred cows, Fat equivalent tons",
+    "title_fa": "عرضه شیر گاو دورگه، معادل چربی",
     "category": "Household Consumption & Expenditure",
     "category_fa": "مصرف و هزینه خانوار",
     "description": "Moved off pahlavi_hh__milk_supply_by_source_1972_1977: a different good.",
@@ -46048,7 +46048,7 @@
   {
     "chart_id": "pahlavi_hh__milk_supply_by_source_1972_1977__low_cost_milk_supply_buffaloes_fat_equivalent_tons",
     "title": "Low cost milk supply, buffaloes, Fat equivalent tons",
-    "title_fa": "Low cost milk supply, buffaloes, Fat equivalent tons",
+    "title_fa": "عرضه شیر گاومیش، معادل چربی",
     "category": "Household Consumption & Expenditure",
     "category_fa": "مصرف و هزینه خانوار",
     "description": "Moved off pahlavi_hh__milk_supply_by_source_1972_1977: a different good.",
@@ -46078,7 +46078,7 @@
   {
     "chart_id": "pahlavi_hh__milk_supply_by_source_1972_1977__low_cost_milk_supply_goats_fat_equivalent_tons",
     "title": "Low cost milk supply, goats, Fat equivalent tons",
-    "title_fa": "Low cost milk supply, goats, Fat equivalent tons",
+    "title_fa": "عرضه شیر بز، معادل چربی",
     "category": "Household Consumption & Expenditure",
     "category_fa": "مصرف و هزینه خانوار",
     "description": "Moved off pahlavi_hh__milk_supply_by_source_1972_1977: a different good.",
@@ -46108,7 +46108,7 @@
   {
     "chart_id": "pahlavi_hh__milk_supply_by_source_1972_1977__low_cost_milk_supply_local_cows_fat_equivalent_tons",
     "title": "Low cost milk supply, Local cows, Fat equivalent tons",
-    "title_fa": "Low cost milk supply, Local cows, Fat equivalent tons",
+    "title_fa": "عرضه شیر گاو بومی، معادل چربی",
     "category": "Household Consumption & Expenditure",
     "category_fa": "مصرف و هزینه خانوار",
     "description": "Moved off pahlavi_hh__milk_supply_by_source_1972_1977: a different good.",
@@ -46138,7 +46138,7 @@
   {
     "chart_id": "pahlavi_hh__milk_supply_by_source_1972_1977__low_cost_milk_supply_sheep_fat_equivalent_tons",
     "title": "Low cost milk supply, sheep, Fat equivalent tons",
-    "title_fa": "Low cost milk supply, sheep, Fat equivalent tons",
+    "title_fa": "عرضه شیر گوسفند، معادل چربی",
     "category": "Household Consumption & Expenditure",
     "category_fa": "مصرف و هزینه خانوار",
     "description": "Moved off pahlavi_hh__milk_supply_by_source_1972_1977: a different good.",
@@ -46168,7 +46168,7 @@
   {
     "chart_id": "pahlavi_hh__milk_supply_by_source_1972_1977__supply_total_total_head_000_fat_equivalent_tons",
     "title": "Supply total, Total head 000, Fat equivalent tons",
-    "title_fa": "Supply total, Total head 000, Fat equivalent tons",
+    "title_fa": "عرضه کل شیر، معادل چربی",
     "category": "Household Consumption & Expenditure",
     "category_fa": "مصرف و هزینه خانوار",
     "description": "Moved off pahlavi_hh__milk_supply_by_source_1972_1977: a different good.",
@@ -46228,7 +46228,7 @@
   {
     "chart_id": "pahlavi_hh__nonfood_consumption_index_1955_1958__cement",
     "title": "Cement",
-    "title_fa": "Cement",
+    "title_fa": "شاخص مصرف سیمان",
     "category": "Household Consumption & Expenditure",
     "category_fa": "مصرف و هزینه خانوار",
     "description": "Moved off pahlavi_hh__nonfood_consumption_index_1955_1958: a different good.",
@@ -46258,7 +46258,7 @@
   {
     "chart_id": "pahlavi_hh__nonfood_consumption_index_1955_1958__electricity",
     "title": "Electricity",
-    "title_fa": "Electricity",
+    "title_fa": "شاخص مصرف برق",
     "category": "Household Consumption & Expenditure",
     "category_fa": "مصرف و هزینه خانوار",
     "description": "Moved off pahlavi_hh__nonfood_consumption_index_1955_1958: a different good.",
@@ -46288,7 +46288,7 @@
   {
     "chart_id": "pahlavi_hh__nonfood_consumption_index_1955_1958__kerosene",
     "title": "Kerosene",
-    "title_fa": "Kerosene",
+    "title_fa": "شاخص مصرف نفت سفید",
     "category": "Household Consumption & Expenditure",
     "category_fa": "مصرف و هزینه خانوار",
     "description": "Moved off pahlavi_hh__nonfood_consumption_index_1955_1958: a different good.",
@@ -46318,7 +46318,7 @@
   {
     "chart_id": "pahlavi_hh__nonfood_consumption_index_1955_1958__textiles",
     "title": "Textiles",
-    "title_fa": "Textiles",
+    "title_fa": "شاخص مصرف منسوجات",
     "category": "Household Consumption & Expenditure",
     "category_fa": "مصرف و هزینه خانوار",
     "description": "Moved off pahlavi_hh__nonfood_consumption_index_1955_1958: a different good.",
@@ -46348,7 +46348,7 @@
   {
     "chart_id": "pahlavi_hh__nonfood_consumption_index_1955_1958__tobacco",
     "title": "Tobacco",
-    "title_fa": "Tobacco",
+    "title_fa": "شاخص مصرف تنباکو",
     "category": "Household Consumption & Expenditure",
     "category_fa": "مصرف و هزینه خانوار",
     "description": "Moved off pahlavi_hh__nonfood_consumption_index_1955_1958: a different good.",
@@ -56678,7 +56678,7 @@
   {
     "chart_id": "wdi__EN.URB.MCTY",
     "title": "Population in urban agglomerations of more than 1 million",
-    "title_fa": "Population in urban agglomerations of more than 1 million",
+    "title_fa": "جمعیت شهرهای بالای یک میلیون نفر",
     "category": "Environment",
     "category_fa": "محیط‌زیست",
     "description": "Split from wdi__EN.URB: a different indicator (EN.URB.MCTY).",
@@ -57942,7 +57942,7 @@
   {
     "chart_id": "wdi__FR.INR.DPST",
     "title": "Deposit interest rate (%)",
-    "title_fa": "Deposit interest rate (%)",
+    "title_fa": "نرخ بهره سپرده (درصد)",
     "category": "Financial Sector (Interest Rates)",
     "category_fa": "بخش مالی (نرخ بهره)",
     "description": "Split from wdi__FR.INR: a different indicator (FR.INR.DPST).",
@@ -57977,7 +57977,7 @@
   {
     "chart_id": "wdi__FR.INR.LEND",
     "title": "Lending interest rate (%)",
-    "title_fa": "Lending interest rate (%)",
+    "title_fa": "نرخ بهره وام (درصد)",
     "category": "Financial Sector (Interest Rates)",
     "category_fa": "بخش مالی (نرخ بهره)",
     "description": "Split from wdi__FR.INR: a different indicator (FR.INR.LEND).",
@@ -58013,7 +58013,7 @@
   {
     "chart_id": "wdi__FR.INR.LNDP",
     "title": "Interest rate spread (lending rate minus deposit rate, %)",
-    "title_fa": "Interest rate spread (lending rate minus deposit rate, %)",
+    "title_fa": "شکاف نرخ بهره وام و سپرده (درصد)",
     "category": "Financial Sector (Interest Rates)",
     "category_fa": "بخش مالی (نرخ بهره)",
     "description": "Split from wdi__FR.INR: a different indicator (FR.INR.LNDP).",
@@ -59801,7 +59801,7 @@
   {
     "chart_id": "wdi__GD_WBL_OVL_ENF",
     "title": "WBL: Enforcement Perceptions Index (scale 0-100)",
-    "title_fa": "WBL: Enforcement Perceptions Index (scale 0-100)",
+    "title_fa": "شاخص ادراک اجرا، زنان و کسب‌وکار و قانون",
     "category": "Gender / Legal Rights",
     "category_fa": "جنسیت / حقوق قانونی",
     "description": "Split from wdi__GD_WBL_OVL: a different indicator (GD_WBL_OVL_ENF).",
@@ -59839,7 +59839,7 @@
   {
     "chart_id": "wdi__GD_WBL_OVL_SFR",
     "title": "WBL: Supportive Framework Index (scale 0-100)",
-    "title_fa": "WBL: Supportive Framework Index (scale 0-100)",
+    "title_fa": "شاخص چارچوب حمایتی، زنان و کسب‌وکار و قانون",
     "category": "Gender / Legal Rights",
     "category_fa": "جنسیت / حقوق قانونی",
     "description": "Split from wdi__GD_WBL_OVL: a different indicator (GD_WBL_OVL_SFR).",
@@ -59917,7 +59917,7 @@
   {
     "chart_id": "wdi__GOV_WGI_CC_EST",
     "title": "Control of Corruption - Governance estimate (approx. -2.5 to +2.5)",
-    "title_fa": "Control of Corruption - Governance estimate (approx. -2.5 to +2.5)",
+    "title_fa": "مهار فساد، برآورد حکمرانی",
     "category": "Governance (WGI)",
     "category_fa": "حکمرانی (شاخص‌های حکمرانی جهانی)",
     "description": "Split from wdi__GOV_WGI_CC: a different indicator (GOV_WGI_CC_EST).",
@@ -59995,7 +59995,7 @@
   {
     "chart_id": "wdi__GOV_WGI_GE_EST",
     "title": "Government Effectiveness - Governance estimate (approx. -2.5 to +2.5)",
-    "title_fa": "Government Effectiveness - Governance estimate (approx. -2.5 to +2.5)",
+    "title_fa": "کارآمدی دولت، برآورد حکمرانی",
     "category": "Governance (WGI)",
     "category_fa": "حکمرانی (شاخص‌های حکمرانی جهانی)",
     "description": "Split from wdi__GOV_WGI_GE: a different indicator (GOV_WGI_GE_EST).",
@@ -60073,7 +60073,7 @@
   {
     "chart_id": "wdi__GOV_WGI_PV_EST",
     "title": "Political Stability - Governance estimate (approx. -2.5 to +2.5)",
-    "title_fa": "Political Stability - Governance estimate (approx. -2.5 to +2.5)",
+    "title_fa": "ثبات سیاسی، برآورد حکمرانی",
     "category": "Governance (WGI)",
     "category_fa": "حکمرانی (شاخص‌های حکمرانی جهانی)",
     "description": "Split from wdi__GOV_WGI_PV: a different indicator (GOV_WGI_PV_EST).",
@@ -60151,7 +60151,7 @@
   {
     "chart_id": "wdi__GOV_WGI_RL_EST",
     "title": "Rule of Law - Governance estimate (approx. -2.5 to +2.5)",
-    "title_fa": "Rule of Law - Governance estimate (approx. -2.5 to +2.5)",
+    "title_fa": "حاکمیت قانون، برآورد حکمرانی",
     "category": "Governance (WGI)",
     "category_fa": "حکمرانی (شاخص‌های حکمرانی جهانی)",
     "description": "Split from wdi__GOV_WGI_RL: a different indicator (GOV_WGI_RL_EST).",
@@ -60229,7 +60229,7 @@
   {
     "chart_id": "wdi__GOV_WGI_RQ_EST",
     "title": "Regulatory Quality - Governance estimate (approx. -2.5 to +2.5)",
-    "title_fa": "Regulatory Quality - Governance estimate (approx. -2.5 to +2.5)",
+    "title_fa": "کیفیت مقررات، برآورد حکمرانی",
     "category": "Governance (WGI)",
     "category_fa": "حکمرانی (شاخص‌های حکمرانی جهانی)",
     "description": "Split from wdi__GOV_WGI_RQ: a different indicator (GOV_WGI_RQ_EST).",
@@ -60307,7 +60307,7 @@
   {
     "chart_id": "wdi__GOV_WGI_VA_EST",
     "title": "Voice and Accountability - Governance estimate (approx. -2.5 to +2.5)",
-    "title_fa": "Voice and Accountability - Governance estimate (approx. -2.5 to +2.5)",
+    "title_fa": "حق اظهارنظر و پاسخگویی، برآورد حکمرانی",
     "category": "Governance (WGI)",
     "category_fa": "حکمرانی (شاخص‌های حکمرانی جهانی)",
     "description": "Split from wdi__GOV_WGI_VA: a different indicator (GOV_WGI_VA_EST).",
@@ -60385,7 +60385,7 @@
   {
     "chart_id": "wdi__HD_HCIP_EDUC_FE",
     "title": "Human capital index plus (HCI+): education pillar score, female (scale 0, 188)",
-    "title_fa": "Human capital index plus (HCI+): education pillar score, female (scale 0, 188)",
+    "title_fa": "شاخص سرمایه انسانی، رکن آموزش، زنان",
     "category": "Human Capital",
     "category_fa": "سرمایه انسانی",
     "description": "Split from wdi__HD_HCIP_EDUC: a different indicator (HD_HCIP_EDUC_FE).",
@@ -60424,7 +60424,7 @@
   {
     "chart_id": "wdi__HD_HCIP_EDUC_TO",
     "title": "Human capital index plus (HCI+): education pillar score, total (scale 0, 188)",
-    "title_fa": "Human capital index plus (HCI+): education pillar score, total (scale 0, 188)",
+    "title_fa": "شاخص سرمایه انسانی، رکن آموزش",
     "category": "Human Capital",
     "category_fa": "سرمایه انسانی",
     "description": "Split from wdi__HD_HCIP_EDUC: a different indicator (HD_HCIP_EDUC_TO).",
@@ -60502,7 +60502,7 @@
   {
     "chart_id": "wdi__HD_HCIP_HLTH_FE",
     "title": "Human capital index plus (HCI+): health pillar score, female (scale 0, 50)",
-    "title_fa": "Human capital index plus (HCI+): health pillar score, female (scale 0, 50)",
+    "title_fa": "شاخص سرمایه انسانی، رکن سلامت، زنان",
     "category": "Human Capital",
     "category_fa": "سرمایه انسانی",
     "description": "Split from wdi__HD_HCIP_HLTH: a different indicator (HD_HCIP_HLTH_FE).",
@@ -60541,7 +60541,7 @@
   {
     "chart_id": "wdi__HD_HCIP_HLTH_TO",
     "title": "Human capital index plus (HCI+): health pillar score, total (scale 0, 50)",
-    "title_fa": "Human capital index plus (HCI+): health pillar score, total (scale 0, 50)",
+    "title_fa": "شاخص سرمایه انسانی، رکن سلامت",
     "category": "Human Capital",
     "category_fa": "سرمایه انسانی",
     "description": "Split from wdi__HD_HCIP_HLTH: a different indicator (HD_HCIP_HLTH_TO).",
@@ -60619,7 +60619,7 @@
   {
     "chart_id": "wdi__HD_HCIP_OTJL_FE",
     "title": "Human capital index plus (HCI+): on-the-job learning pillar score, female (scale -30, 87)",
-    "title_fa": "Human capital index plus (HCI+): on-the-job learning pillar score, female (scale -30, 87)",
+    "title_fa": "شاخص سرمایه انسانی، یادگیری حین کار، زنان",
     "category": "Human Capital",
     "category_fa": "سرمایه انسانی",
     "description": "Split from wdi__HD_HCIP_OTJL: a different indicator (HD_HCIP_OTJL_FE).",
@@ -60658,7 +60658,7 @@
   {
     "chart_id": "wdi__HD_HCIP_OTJL_TO",
     "title": "Human capital index plus (HCI+): on-the-job learning pillar score, total (scale -30, 87)",
-    "title_fa": "Human capital index plus (HCI+): on-the-job learning pillar score, total (scale -30, 87)",
+    "title_fa": "شاخص سرمایه انسانی، یادگیری حین کار",
     "category": "Human Capital",
     "category_fa": "سرمایه انسانی",
     "description": "Split from wdi__HD_HCIP_OTJL: a different indicator (HD_HCIP_OTJL_TO).",
@@ -60736,7 +60736,7 @@
   {
     "chart_id": "wdi__HD_HCIP_OVRL_MA",
     "title": "Human capital index plus (HCI+): overall score, male (scale 0, 325)",
-    "title_fa": "Human capital index plus (HCI+): overall score, male (scale 0, 325)",
+    "title_fa": "شاخص سرمایه انسانی، مردان",
     "category": "Human Capital",
     "category_fa": "سرمایه انسانی",
     "description": "Split from wdi__HD_HCIP_OVRL: a different indicator (HD_HCIP_OVRL_MA).",
@@ -60775,7 +60775,7 @@
   {
     "chart_id": "wdi__HD_HCIP_OVRL_TO",
     "title": "Human capital index plus (HCI+): overall score, total (scale 0, 325)",
-    "title_fa": "Human capital index plus (HCI+): overall score, total (scale 0, 325)",
+    "title_fa": "شاخص سرمایه انسانی",
     "category": "Human Capital",
     "category_fa": "سرمایه انسانی",
     "description": "Split from wdi__HD_HCIP_OVRL: a different indicator (HD_HCIP_OVRL_TO).",
@@ -61252,7 +61252,7 @@
   {
     "chart_id": "wdi__IS.AIR.DPRT",
     "title": "Air transport, registered carrier departures worldwide",
-    "title_fa": "Air transport, registered carrier departures worldwide",
+    "title_fa": "حمل‌ونقل هوایی، پروازهای ثبت‌شده",
     "category": "Infrastructure (Transport)",
     "category_fa": "زیرساخت (حمل‌ونقل)",
     "description": "Split from wdi__IS.AIR: a different indicator (IS.AIR.DPRT).",
@@ -66566,7 +66566,7 @@
   {
     "chart_id": "wdi__PA.NUS.FCRF",
     "title": "Official exchange rate (LCU per US$, period average)",
-    "title_fa": "Official exchange rate (LCU per US$, period average)",
+    "title_fa": "نرخ رسمی ارز (واحد پول ملی به ازای دلار)",
     "category": "Purchasing Power Parity",
     "category_fa": "برابری قدرت خرید",
     "description": "Split from wdi__PA.NUS: a different indicator (PA.NUS.FCRF).",
@@ -66644,7 +66644,7 @@
   {
     "chart_id": "wdi__PA.NUS.PPP",
     "title": "PPP conversion factor, GDP (LCU per international $)",
-    "title_fa": "PPP conversion factor, GDP (LCU per international $)",
+    "title_fa": "ضریب برابری قدرت خرید، تولید ناخالص داخلی",
     "category": "Purchasing Power Parity",
     "category_fa": "برابری قدرت خرید",
     "description": "Split from wdi__PA.NUS: a different indicator (PA.NUS.PPP).",
@@ -66722,7 +66722,7 @@
   {
     "chart_id": "wdi__PA.NUS.PRVT.PP",
     "title": "PPP conversion factor, households and NPISHs Final consumption expenditure (LCU per international $)",
-    "title_fa": "PPP conversion factor, households and NPISHs Final consumption expenditure (LCU per international $)",
+    "title_fa": "ضریب برابری قدرت خرید، مصرف خانوار",
     "category": "Purchasing Power Parity",
     "category_fa": "برابری قدرت خرید",
     "description": "Split from wdi__PA.NUS.PRVT: a different indicator (PA.NUS.PRVT.PP).",
@@ -67595,7 +67595,7 @@
   {
     "chart_id": "wdi__SE.PRM.AGES",
     "title": "Primary school starting age (years)",
-    "title_fa": "Primary school starting age (years)",
+    "title_fa": "سن آغاز دبستان (سال)",
     "category": "Education",
     "category_fa": "آموزش",
     "description": "Split from wdi__SE.PRM: a different indicator (SE.PRM.AGES).",
@@ -67868,7 +67868,7 @@
   {
     "chart_id": "wdi__SE.PRM.DURS",
     "title": "Primary education, duration (years)",
-    "title_fa": "Primary education, duration (years)",
+    "title_fa": "آموزش ابتدایی، طول دوره (سال)",
     "category": "Education",
     "category_fa": "آموزش",
     "description": "Split from wdi__SE.PRM: a different indicator (SE.PRM.DURS).",
@@ -68896,7 +68896,7 @@
   {
     "chart_id": "wdi__SE.PRM.TCHR",
     "title": "Primary education, teachers",
-    "title_fa": "Primary education, teachers",
+    "title_fa": "آموزش ابتدایی، آموزگاران",
     "category": "Education",
     "category_fa": "آموزش",
     "description": "Split from wdi__SE.PRM: a different indicator (SE.PRM.TCHR).",
@@ -69169,7 +69169,7 @@
   {
     "chart_id": "wdi__SE.SEC.AGES",
     "title": "Lower secondary school starting age (years)",
-    "title_fa": "Lower secondary school starting age (years)",
+    "title_fa": "سن آغاز دوره اول متوسطه (سال)",
     "category": "Education",
     "category_fa": "آموزش",
     "description": "Split from wdi__SE.SEC: a different indicator (SE.SEC.AGES).",
@@ -69673,7 +69673,7 @@
   {
     "chart_id": "wdi__SE.SEC.DURS",
     "title": "Secondary education, duration (years)",
-    "title_fa": "Secondary education, duration (years)",
+    "title_fa": "آموزش متوسطه، طول دوره (سال)",
     "category": "Education",
     "category_fa": "آموزش",
     "description": "Split from wdi__SE.SEC: a different indicator (SE.SEC.DURS).",
@@ -69942,7 +69942,7 @@
   {
     "chart_id": "wdi__SE.SEC.ENRL.VO",
     "title": "Secondary education, vocational pupils",
-    "title_fa": "Secondary education, vocational pupils",
+    "title_fa": "آموزش متوسطه، دانش‌آموزان فنی و حرفه‌ای",
     "category": "Education",
     "category_fa": "آموزش",
     "description": "Split from wdi__SE.SEC.ENRL: a different indicator (SE.SEC.ENRL.VO).",
@@ -72780,7 +72780,7 @@
   {
     "chart_id": "wdi__SH.IMM.IDPT",
     "title": "Immunization, DPT (% of children ages 12-23 months)",
-    "title_fa": "Immunization, DPT (% of children ages 12-23 months)",
+    "title_fa": "واکسیناسیون، سه‌گانه (درصد کودکان ۱۲ تا ۲۳ ماهه)",
     "category": "Health",
     "category_fa": "سلامت",
     "description": "Split from wdi__SH.IMM: a different indicator (SH.IMM.IDPT).",
@@ -72819,7 +72819,7 @@
   {
     "chart_id": "wdi__SH.IMM.MEAS",
     "title": "Immunization, measles (% of children ages 12-23 months)",
-    "title_fa": "Immunization, measles (% of children ages 12-23 months)",
+    "title_fa": "واکسیناسیون، سرخک (درصد کودکان ۱۲ تا ۲۳ ماهه)",
     "category": "Health",
     "category_fa": "سلامت",
     "description": "Split from wdi__SH.IMM: a different indicator (SH.IMM.MEAS).",
@@ -75957,7 +75957,7 @@
   {
     "chart_id": "wdi__SH_UHC_FH40_FURTHER",
     "title": "Proportion of population further impoverished due to out-of-pocket health expenditure, based on the societal poverty line (%)",
-    "title_fa": "Proportion of population further impoverished due to out-of-pocket health expenditure, based on the societal poverty line (%)",
+    "title_fa": "جمعیتی که هزینه درمان آن‌ها را فقیرتر می‌کند (درصد)",
     "category": "Health",
     "category_fa": "سلامت",
     "description": "Split from wdi__SH_UHC_FH40: a different indicator (SH_UHC_FH40_FURTHER).",
@@ -75993,7 +75993,7 @@
   {
     "chart_id": "wdi__SH_UHC_FH40_IMPOV",
     "title": "Proportion of population facing impoverishing out-of-pocket health expenditure, based on the societal poverty line (%)",
-    "title_fa": "Proportion of population facing impoverishing out-of-pocket health expenditure, based on the societal poverty line (%)",
+    "title_fa": "جمعیتی که هزینه درمان آن‌ها را به زیر خط فقر می‌برد (درصد)",
     "category": "Health",
     "category_fa": "سلامت",
     "description": "Split from wdi__SH_UHC_FH40: a different indicator (SH_UHC_FH40_IMPOV).",
@@ -76030,7 +76030,7 @@
   {
     "chart_id": "wdi__SH_UHC_FH40_PUSHED",
     "title": "Proportion of population pushed into poverty (based on the societal poverty line) due to out-of-pocket health expenditure (%)",
-    "title_fa": "Proportion of population pushed into poverty (based on the societal poverty line) due to out-of-pocket health expenditure (%)",
+    "title_fa": "جمعیتی که هزینه درمان آن‌ها را به فقر می‌راند (درصد)",
     "category": "Health",
     "category_fa": "سلامت",
     "description": "Split from wdi__SH_UHC_FH40: a different indicator (SH_UHC_FH40_PUSHED).",
@@ -76105,7 +76105,7 @@
   {
     "chart_id": "wdi__SH_UHC_SCI_CAPACITY",
     "title": "UHC service coverage sub-index on service capacity and access",
-    "title_fa": "UHC service coverage sub-index on service capacity and access",
+    "title_fa": "پوشش خدمات سلامت همگانی، ظرفیت و دسترسی",
     "category": "Health",
     "category_fa": "سلامت",
     "description": "Split from wdi__SH_UHC_SCI: a different indicator (SH_UHC_SCI_CAPACITY).",
@@ -76144,7 +76144,7 @@
   {
     "chart_id": "wdi__SH_UHC_SCI_NCD",
     "title": "UHC service coverage sub-index on non-communicable diseases",
-    "title_fa": "UHC service coverage sub-index on non-communicable diseases",
+    "title_fa": "پوشش خدمات سلامت همگانی، بیماری‌های غیرواگیر",
     "category": "Health",
     "category_fa": "سلامت",
     "description": "Split from wdi__SH_UHC_SCI: a different indicator (SH_UHC_SCI_NCD).",
@@ -76183,7 +76183,7 @@
   {
     "chart_id": "wdi__SH_UHC_SCI_RMNCH",
     "title": "UHC service coverage sub-index on reproductive, maternal, newborn and child health",
-    "title_fa": "UHC service coverage sub-index on reproductive, maternal, newborn and child health",
+    "title_fa": "پوشش خدمات سلامت همگانی، سلامت مادر و کودک",
     "category": "Health",
     "category_fa": "سلامت",
     "description": "Split from wdi__SH_UHC_SCI: a different indicator (SH_UHC_SCI_RMNCH).",
@@ -76488,7 +76488,7 @@
   {
     "chart_id": "wdi__SI.DST.FRST.20",
     "title": "Income share held by lowest 20%",
-    "title_fa": "Income share held by lowest 20%",
+    "title_fa": "سهم درآمدی ۲۰ درصد پایین",
     "category": "Poverty & Inequality",
     "category_fa": "فقر و نابرابری",
     "description": "Split from wdi__SI.DST.FRST: a different indicator (SI.DST.FRST.20).",
@@ -76564,7 +76564,7 @@
   {
     "chart_id": "wdi__SI.POV.DDAY",
     "title": "Poverty headcount ratio at $3.00 a day (2021 PPP) (% of population)",
-    "title_fa": "Poverty headcount ratio at $3.00 a day (2021 PPP) (% of population)",
+    "title_fa": "نرخ فقر، ۳ دلار در روز (۲۰۲۱، برابری قدرت خرید)",
     "category": "Poverty & Inequality",
     "category_fa": "فقر و نابرابری",
     "description": "Split from wdi__SI.POV: a different indicator (SI.POV.DDAY).",
@@ -76602,7 +76602,7 @@
   {
     "chart_id": "wdi__SI.POV.GAPS",
     "title": "Poverty gap at $3.00 a day (2021 PPP) (%)",
-    "title_fa": "Poverty gap at $3.00 a day (2021 PPP) (%)",
+    "title_fa": "شکاف فقر، ۳ دلار در روز (۲۰۲۱، برابری قدرت خرید)",
     "category": "Poverty & Inequality",
     "category_fa": "فقر و نابرابری",
     "description": "Split from wdi__SI.POV: a different indicator (SI.POV.GAPS).",
@@ -76678,7 +76678,7 @@
   {
     "chart_id": "wdi__SI.POV.MPWB",
     "title": "Multidimensional poverty headcount ratio (World Bank) (% of population)",
-    "title_fa": "Multidimensional poverty headcount ratio (World Bank) (% of population)",
+    "title_fa": "فقر چندبعدی، نسبت جمعیت",
     "category": "Poverty & Inequality",
     "category_fa": "فقر و نابرابری",
     "description": "Split from wdi__SI.POV: a different indicator (SI.POV.MPWB).",
@@ -76715,7 +76715,7 @@
   {
     "chart_id": "wdi__SI.POV.SOPO",
     "title": "Poverty headcount ratio at societal poverty line (% of population)",
-    "title_fa": "Poverty headcount ratio at societal poverty line (% of population)",
+    "title_fa": "نرخ فقر در خط فقر اجتماعی",
     "category": "Poverty & Inequality",
     "category_fa": "فقر و نابرابری",
     "description": "Split from wdi__SI.POV: a different indicator (SI.POV.SOPO).",
@@ -80718,7 +80718,7 @@
   {
     "chart_id": "wdi__SM.POP.ASYS.EO",
     "title": "Asylum-seekers by country or territory of origin",
-    "title_fa": "Asylum-seekers by country or territory of origin",
+    "title_fa": "پناهجویان بر اساس کشور مبدأ",
     "category": "Migration",
     "category_fa": "مهاجرت",
     "description": "Split from wdi__SM.POP.ASYS: a different indicator (SM.POP.ASYS.EO).",
@@ -80757,7 +80757,7 @@
   {
     "chart_id": "wdi__SM.POP.FDIP",
     "title": "Forcibly displaced people",
-    "title_fa": "Forcibly displaced people",
+    "title_fa": "آوارگان اجباری",
     "category": "Migration",
     "category_fa": "مهاجرت",
     "description": "Split from wdi__SM.POP: a different indicator (SM.POP.FDIP).",
@@ -80865,7 +80865,7 @@
   {
     "chart_id": "wdi__SM.POP.RHCR.EO",
     "title": "Refugees under the mandate of the UNHCR by country or territory of origin",
-    "title_fa": "Refugees under the mandate of the UNHCR by country or territory of origin",
+    "title_fa": "پناهندگان کمیساریای پناهندگان، بر اساس کشور مبدأ",
     "category": "Migration",
     "category_fa": "مهاجرت",
     "description": "Split from wdi__SM.POP.RHCR: a different indicator (SM.POP.RHCR.EO).",
@@ -83648,7 +83648,7 @@
   {
     "chart_id": "wdi__SP.POP.GROW",
     "title": "Population growth (annual %)",
-    "title_fa": "Population growth (annual %)",
+    "title_fa": "رشد جمعیت (درصد سالانه)",
     "category": "Demographics & Population",
     "category_fa": "جمعیت‌شناسی و جمعیت",
     "description": "Split from wdi__SP.POP: a different indicator (SP.POP.GROW).",
@@ -84170,7 +84170,7 @@
   {
     "chart_id": "wdi__SP.URB.GROW",
     "title": "Urban population growth (annual %)",
-    "title_fa": "Urban population growth (annual %)",
+    "title_fa": "رشد جمعیت شهری (درصد سالانه)",
     "category": "Demographics & Population",
     "category_fa": "جمعیت‌شناسی و جمعیت",
     "description": "Split from wdi__SP.URB: a different indicator (SP.URB.GROW).",
@@ -84326,7 +84326,7 @@
   {
     "chart_id": "wdi__ST.INT.DPRT",
     "title": "International tourism, number of departures",
-    "title_fa": "International tourism, number of departures",
+    "title_fa": "گردشگری بین‌المللی، تعداد خروجی‌ها",
     "category": "Tourism & Trade Services",
     "category_fa": "گردشگری و خدمات تجاری",
     "description": "Split from wdi__ST.INT: a different indicator (ST.INT.DPRT).",

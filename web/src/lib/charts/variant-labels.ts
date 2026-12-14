@@ -1,4 +1,5 @@
 import { pickPrimaryCode, type VariantRef } from "@/lib/charts/modality";
+import { sliceLabel } from "@/lib/charts/slice-labels";
 import type { Locale } from "@/lib/i18n/config";
 
 /**
@@ -32,13 +33,13 @@ const RULES: {
   },
   {
     pattern: /Producer Price \(LCU\/tonne\)/i,
-    en: "Producer price, local currency per tonne",
-    fa: "قیمت تولیدکننده، ریال بر تن",
+    en: "Producer price, local currency per tonne (same series as SLC for Iran)",
+    fa: "قیمت تولیدکننده، ریال بر تن (همان سری SLC برای ایران)",
   },
   {
     pattern: /Producer Price \(SLC\/tonne\)/i,
     en: "Producer price, local currency per tonne (same series as LCU for Iran)",
-    fa: "قیمت تولیدکننده، پول ملی بر تن (همان سری ریال برای ایران)",
+    fa: "قیمت تولیدکننده، ریال بر تن (همان سری LCU برای ایران)",
   },
   {
     pattern: /Producer Price \(USD\/tonne\)/i,
@@ -135,6 +136,8 @@ export function friendlyVariantLabel(
   opts?: { iranOnly?: boolean }
 ): string {
   const iranOnly = opts?.iranOnly ?? false;
+  const sliced = sliceLabel(rawLabel, locale);
+  if (sliced) return sliced;
   for (const rule of RULES) {
     if (rule.pattern.test(rawLabel)) {
       if (rule.appendBaseYear && /constant US\$ \(World Bank\)|دلار ثابت/.test(rule[locale])) {

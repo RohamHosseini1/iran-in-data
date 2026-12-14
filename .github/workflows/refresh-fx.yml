@@ -27,6 +27,7 @@ jobs:
         run: |
           git config user.email "actions@github.com"
           git config user.name "data-refresh"
+          git fetch origin main
           git checkout -B data-refresh
           git add data/processed/iran_api_market_series || true
           if git diff --cached --quiet; then
@@ -36,5 +37,6 @@ jobs:
           git commit -m "Refresh daily FX and gold"
           git push --force-with-lease origin data-refresh
           git checkout main
+          git pull --ff-only origin main
           git merge --ff-only origin/data-refresh
           git push origin main

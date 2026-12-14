@@ -3,7 +3,7 @@
   "title": "Fat of pigs, Production",
   "category": "Agriculture Production",
   "sources": "faostat-qcl",
-  "n_rows": 999,
+  "n_rows": 479,
   "year_range": [
     "1961",
     "2024"
@@ -30,7 +30,7 @@
   "category_fa": "تولید کشاورزی",
   "title_fa": "تولید چربی خوک",
   "last_updated": "2024",
-  "data_sha256": "6918be9af62384563c6bbfbe2e34369e2ab8d20a4f7c13030cffb345a5e828dd",
+  "data_sha256": "d4ae6796ae59e74d159a021f5547e09048c2d6d90906be7b1117c3a01a16f4a9",
   "update_cadence": "annually",
   "source": "faostat-qcl",
   "method": "Nominal figures are the source figures. Constant 2015 US$ (World Bank) is local prices converted at the 2015 exchange rate. US$ adjusted with US CPI-U, base 2015, multiplies a nominal dollar amount by (CPI-U 2015 / CPI-U of that year); CPI-U is the BLS annual average of FRED CPIAUCSL, rebased to 2015=100. Rial and toman series for Iran, when a real series is offered, use the Iranian CPI in data/processed/deflators_annual.json, base 2015. A real series is not a substitute for the nominal series.",
