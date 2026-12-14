@@ -5,6 +5,12 @@ on:
     branches:
       - main
 
+# The called deploy job asks for deployments: write. The caller has to
+# grant that, or GitHub rejects the workflow before it starts.
+permissions:
+  contents: read
+  deployments: write
+
 # A later push should replace an upload that has not finished. Pages
 # publishes a deployment only after the upload completes.
 concurrency:
