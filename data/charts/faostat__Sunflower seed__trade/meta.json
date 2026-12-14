@@ -3,10 +3,10 @@
   "title": "Sunflower seed, Imports and Exports",
   "category": "Agriculture Trade",
   "sources": "faostat-fbs+fbsh",
-  "n_rows": 938,
+  "n_rows": 969,
   "year_range": [
     "1961",
-    "2023"
+    "2024"
   ],
   "countries": [
     "ARG",
@@ -37,8 +37,8 @@
   ],
   "category_fa": "تجارت کشاورزی",
   "title_fa": "صادرات و واردات دانه آفتابگردان",
-  "last_updated": "2023",
-  "data_sha256": "284014573422036656e799cd2425aaa66d1c25ed007283443c6e8d900d67db26",
+  "last_updated": "2024",
+  "data_sha256": "97e2b2c7a5fdba1f74075ab8c38c1254ae62f6b19e7c8ebe863879917ff0797a",
   "update_cadence": "annually",
   "source": "faostat-fbs+fbsh",
   "method": "Nominal figures are the source figures. Constant 2015 US$ (World Bank) is local prices converted at the 2015 exchange rate. US$ adjusted with US CPI-U, base 2015, multiplies a nominal dollar amount by (CPI-U 2015 / CPI-U of that year); CPI-U is the BLS annual average of FRED CPIAUCSL, rebased to 2015=100. Rial and toman series for Iran, when a real series is offered, use the Iranian CPI in data/processed/deflators_annual.json, base 2015. A real series is not a substitute for the nominal series.",

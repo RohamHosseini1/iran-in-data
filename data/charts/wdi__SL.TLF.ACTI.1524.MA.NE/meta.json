@@ -3,7 +3,7 @@
   "title": "Labor force participation rate for ages 15-24, male (%) (national estimate)",
   "category": "Labor & Employment",
   "sources": "wdi",
-  "n_rows": 395,
+  "n_rows": 413,
   "year_range": [
     "1960",
     "2025"
@@ -32,7 +32,7 @@
   "category_fa": "نیروی کار و اشتغال",
   "title_fa": "نرخ مشارکت نیروی کار در گروه سنی 15 تا 24 سال، مردان (درصد) (برآورد ملی)",
   "last_updated": "2025",
-  "data_sha256": "093a6ce2504826305e6c630485adc066eb3c68c4e1f59ca0b0764bbd8fba5c03",
+  "data_sha256": "5e2e4bd35de70f135fe3914eb6c2e448dff875427f374f40ecd3ae0aebd83318",
   "update_cadence": "quarterly",
   "source": "wdi",
   "method": "Nominal figures are the source figures. Constant 2015 US$ (World Bank) is local prices converted at the 2015 exchange rate. US$ adjusted with US CPI-U, base 2015, multiplies a nominal dollar amount by (CPI-U 2015 / CPI-U of that year); CPI-U is the BLS annual average of FRED CPIAUCSL, rebased to 2015=100. Rial and toman series for Iran, when a real series is offered, use the Iranian CPI in data/processed/deflators_annual.json, base 2015. A real series is not a substitute for the nominal series.",

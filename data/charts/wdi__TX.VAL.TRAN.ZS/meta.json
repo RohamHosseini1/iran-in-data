@@ -3,7 +3,7 @@
   "title": "Transport services (% of commercial service exports)",
   "category": "Trade (Exports)",
   "sources": "wdi",
-  "n_rows": 456,
+  "n_rows": 467,
   "year_range": [
     "1970",
     "2025"
@@ -32,7 +32,7 @@
   "category_fa": "تجارت (صادرات)",
   "title_fa": "خدمات حمل‌ونقل (درصد از صادرات خدمات تجاری)",
   "last_updated": "2025",
-  "data_sha256": "a483714e0a9157ddad6df7db1012590f1f7d2f64fcc9ff754c794d172833a51f",
+  "data_sha256": "47f9cc67077628a4bff25d4f33673bb68e24c2f11a94abc36d369b4404da3477",
   "update_cadence": "quarterly",
   "source": "wdi",
   "method": "Nominal figures are the source figures. Constant 2015 US$ (World Bank) is local prices converted at the 2015 exchange rate. US$ adjusted with US CPI-U, base 2015, multiplies a nominal dollar amount by (CPI-U 2015 / CPI-U of that year); CPI-U is the BLS annual average of FRED CPIAUCSL, rebased to 2015=100. Rial and toman series for Iran, when a real series is offered, use the Iranian CPI in data/processed/deflators_annual.json, base 2015. A real series is not a substitute for the nominal series.",

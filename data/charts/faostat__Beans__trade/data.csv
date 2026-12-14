@@ -288,7 +288,7 @@ ARG,Argentina,2019,142.000000,1000 t,fbs:Domestic supply quantity,Domestic suppl
 ARG,Argentina,2020,175.000000,1000 t,fbs:Domestic supply quantity,Domestic supply quantity (FAO current series),faostat-fbs
 ARG,Argentina,2021,348.000000,1000 t,fbs:Domestic supply quantity,Domestic supply quantity (FAO current series),faostat-fbs
 ARG,Argentina,2022,256.000000,1000 t,fbs:Domestic supply quantity,Domestic supply quantity (FAO current series),faostat-fbs
-ARG,Argentina,2023,314.000000,1000 t,fbs:Domestic supply quantity,Domestic supply quantity (FAO current series),faostat-fbs
+ARG,Argentina,2023,312.000000,1000 t,fbs:Domestic supply quantity,Domestic supply quantity (FAO current series),faostat-fbs
 TUR,Turkey,2010,221.000000,1000 t,fbs:Domestic supply quantity,Domestic supply quantity (FAO current series),faostat-fbs
 TUR,Turkey,2011,223.000000,1000 t,fbs:Domestic supply quantity,Domestic supply quantity (FAO current series),faostat-fbs
 TUR,Turkey,2012,222.000000,1000 t,fbs:Domestic supply quantity,Domestic supply quantity (FAO current series),faostat-fbs
@@ -400,7 +400,7 @@ USA,United States,2019,630.000000,1000 t,fbs:Domestic supply quantity,Domestic s
 USA,United States,2020,1229.000000,1000 t,fbs:Domestic supply quantity,Domestic supply quantity (FAO current series),faostat-fbs
 USA,United States,2021,796.000000,1000 t,fbs:Domestic supply quantity,Domestic supply quantity (FAO current series),faostat-fbs
 USA,United States,2022,1012.000000,1000 t,fbs:Domestic supply quantity,Domestic supply quantity (FAO current series),faostat-fbs
-USA,United States,2023,745.000000,1000 t,fbs:Domestic supply quantity,Domestic supply quantity (FAO current series),faostat-fbs
+USA,United States,2023,744.000000,1000 t,fbs:Domestic supply quantity,Domestic supply quantity (FAO current series),faostat-fbs
 RUS,Russia,2010,38.000000,1000 t,fbs:Domestic supply quantity,Domestic supply quantity (FAO current series),faostat-fbs
 RUS,Russia,2011,33.000000,1000 t,fbs:Domestic supply quantity,Domestic supply quantity (FAO current series),faostat-fbs
 RUS,Russia,2012,25.000000,1000 t,fbs:Domestic supply quantity,Domestic supply quantity (FAO current series),faostat-fbs
@@ -949,3 +949,36 @@ IRQ,Iraq,2010,7.000000,1000 t,fbsh:Domestic supply quantity,Domestic supply quan
 IRQ,Iraq,2011,15.000000,1000 t,fbsh:Domestic supply quantity,Domestic supply quantity (FAO historic series),faostat-fbsh
 IRQ,Iraq,2012,9.000000,1000 t,fbsh:Domestic supply quantity,Domestic supply quantity (FAO historic series),faostat-fbsh
 IRQ,Iraq,2013,22.000000,1000 t,fbsh:Domestic supply quantity,Domestic supply quantity (FAO historic series),faostat-fbsh
+ARG,Argentina,2024,1.000000,1000 t,fbs:Import quantity,Import quantity,faostat-fbs
+TUR,Turkey,2024,101.000000,1000 t,fbs:Import quantity,Import quantity,faostat-fbs
+IRN,Iran,2024,21.000000,1000 t,fbs:Import quantity,Import quantity,faostat-fbs
+SAU,Saudi Arabia,2024,19.000000,1000 t,fbs:Import quantity,Import quantity,faostat-fbs
+ITA,Italy,2024,137.000000,1000 t,fbs:Import quantity,Import quantity,faostat-fbs
+KOR,South Korea,2024,53.000000,1000 t,fbs:Import quantity,Import quantity,faostat-fbs
+VEN,Venezuela,2024,63.000000,1000 t,fbs:Import quantity,Import quantity,faostat-fbs
+ESP,Spain,2024,60.000000,1000 t,fbs:Import quantity,Import quantity,faostat-fbs
+USA,United States,2024,214.000000,1000 t,fbs:Import quantity,Import quantity,faostat-fbs
+RUS,Russia,2024,15.000000,1000 t,fbs:Import quantity,Import quantity,faostat-fbs
+IRQ,Iraq,2024,95.000000,1000 t,fbs:Import quantity,Import quantity,faostat-fbs
+ARG,Argentina,2024,214.000000,1000 t,fbs:Export quantity,Export quantity,faostat-fbs
+TUR,Turkey,2024,93.000000,1000 t,fbs:Export quantity,Export quantity,faostat-fbs
+IRN,Iran,2024,1.000000,1000 t,fbs:Export quantity,Export quantity,faostat-fbs
+SAU,Saudi Arabia,2024,3.000000,1000 t,fbs:Export quantity,Export quantity,faostat-fbs
+ITA,Italy,2024,9.000000,1000 t,fbs:Export quantity,Export quantity,faostat-fbs
+KOR,South Korea,2024,0.000000,1000 t,fbs:Export quantity,Export quantity,faostat-fbs
+VEN,Venezuela,2024,44.000000,1000 t,fbs:Export quantity,Export quantity,faostat-fbs
+ESP,Spain,2024,10.000000,1000 t,fbs:Export quantity,Export quantity,faostat-fbs
+USA,United States,2024,650.000000,1000 t,fbs:Export quantity,Export quantity,faostat-fbs
+RUS,Russia,2024,1.000000,1000 t,fbs:Export quantity,Export quantity,faostat-fbs
+IRQ,Iraq,2024,0.000000,1000 t,fbs:Export quantity,Export quantity,faostat-fbs
+ARG,Argentina,2024,248.000000,1000 t,fbs:Domestic supply quantity,Domestic supply quantity (FAO current series),faostat-fbs
+TUR,Turkey,2024,286.000000,1000 t,fbs:Domestic supply quantity,Domestic supply quantity (FAO current series),faostat-fbs
+IRN,Iran,2024,181.000000,1000 t,fbs:Domestic supply quantity,Domestic supply quantity (FAO current series),faostat-fbs
+SAU,Saudi Arabia,2024,15.000000,1000 t,fbs:Domestic supply quantity,Domestic supply quantity (FAO current series),faostat-fbs
+ITA,Italy,2024,124.000000,1000 t,fbs:Domestic supply quantity,Domestic supply quantity (FAO current series),faostat-fbs
+KOR,South Korea,2024,57.000000,1000 t,fbs:Domestic supply quantity,Domestic supply quantity (FAO current series),faostat-fbs
+VEN,Venezuela,2024,185.000000,1000 t,fbs:Domestic supply quantity,Domestic supply quantity (FAO current series),faostat-fbs
+ESP,Spain,2024,50.000000,1000 t,fbs:Domestic supply quantity,Domestic supply quantity (FAO current series),faostat-fbs
+USA,United States,2024,973.000000,1000 t,fbs:Domestic supply quantity,Domestic supply quantity (FAO current series),faostat-fbs
+RUS,Russia,2024,22.000000,1000 t,fbs:Domestic supply quantity,Domestic supply quantity (FAO current series),faostat-fbs
+IRQ,Iraq,2024,94.000000,1000 t,fbs:Domestic supply quantity,Domestic supply quantity (FAO current series),faostat-fbs

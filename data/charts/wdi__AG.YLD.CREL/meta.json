@@ -3,7 +3,7 @@
   "title": "Cereal yield",
   "category": "Agriculture & Rural Development",
   "sources": "wdi",
-  "n_rows": 666,
+  "n_rows": 673,
   "year_range": [
     "1961",
     "2024"
@@ -32,7 +32,7 @@
   "category_fa": "کشاورزی و توسعه روستایی",
   "title_fa": "عملکرد غلات",
   "last_updated": "2024",
-  "data_sha256": "31f5cea4f50c1c92aeec79cfcc16b4ddb7c9baec5601bc259a0944f2f13dbcf9",
+  "data_sha256": "609564f0d3a92ce767b6c754c63ca6785cd942c2528fc3ebd8919d15524d8769",
   "update_cadence": "quarterly",
   "source": "wdi",
   "method": "Nominal figures are the source figures. Constant 2015 US$ (World Bank) is local prices converted at the 2015 exchange rate. US$ adjusted with US CPI-U, base 2015, multiplies a nominal dollar amount by (CPI-U 2015 / CPI-U of that year); CPI-U is the BLS annual average of FRED CPIAUCSL, rebased to 2015=100. Rial and toman series for Iran, when a real series is offered, use the Iranian CPI in data/processed/deflators_annual.json, base 2015. A real series is not a substitute for the nominal series.",

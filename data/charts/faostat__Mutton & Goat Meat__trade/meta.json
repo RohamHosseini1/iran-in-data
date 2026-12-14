@@ -3,10 +3,10 @@
   "title": "Mutton & Goat Meat, Imports and Exports",
   "category": "Agriculture Trade",
   "sources": "faostat-fbs+fbsh",
-  "n_rows": 918,
+  "n_rows": 947,
   "year_range": [
     "1961",
-    "2023"
+    "2024"
   ],
   "countries": [
     "ARG",
@@ -37,8 +37,8 @@
   ],
   "category_fa": "تجارت کشاورزی",
   "title_fa": "صادرات و واردات گوشت گوسفند و بز",
-  "last_updated": "2023",
-  "data_sha256": "6f30742d24be9a7fde1b6a91d58c1b0c187e09ca1e26dda01aae43de670f360b",
+  "last_updated": "2024",
+  "data_sha256": "8b0b56ba17ab40ef3d36ac95ae0e5fdddc8bed3e065aa31288f4f513ef285a34",
   "update_cadence": "annually",
   "source": "faostat-fbs+fbsh",
   "method": "Nominal figures are the source figures. Constant 2015 US$ (World Bank) is local prices converted at the 2015 exchange rate. US$ adjusted with US CPI-U, base 2015, multiplies a nominal dollar amount by (CPI-U 2015 / CPI-U of that year); CPI-U is the BLS annual average of FRED CPIAUCSL, rebased to 2015=100. Rial and toman series for Iran, when a real series is offered, use the Iranian CPI in data/processed/deflators_annual.json, base 2015. A real series is not a substitute for the nominal series.",

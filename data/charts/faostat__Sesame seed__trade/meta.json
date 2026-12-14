@@ -3,10 +3,10 @@
   "title": "Sesame seed, Imports and Exports",
   "category": "Agriculture Trade",
   "sources": "faostat-fbs+fbsh",
-  "n_rows": 953,
+  "n_rows": 985,
   "year_range": [
     "1961",
-    "2023"
+    "2024"
   ],
   "countries": [
     "ARG",
@@ -37,8 +37,8 @@
   ],
   "category_fa": "تجارت کشاورزی",
   "title_fa": "صادرات و واردات کنجد",
-  "last_updated": "2023",
-  "data_sha256": "de3c76d36f5eb8fbace313ae92f9d90c5794225ac8c20f54a0128027fdd7d468",
+  "last_updated": "2024",
+  "data_sha256": "5eb1fb6006b71197d69ce49c8ca98d99d21924791ef6779bdd87fbe8e1f1af58",
   "update_cadence": "annually",
   "source": "faostat-fbs+fbsh",
   "method": "Nominal figures are the source figures. Constant 2015 US$ (World Bank) is local prices converted at the 2015 exchange rate. US$ adjusted with US CPI-U, base 2015, multiplies a nominal dollar amount by (CPI-U 2015 / CPI-U of that year); CPI-U is the BLS annual average of FRED CPIAUCSL, rebased to 2015=100. Rial and toman series for Iran, when a real series is offered, use the Iranian CPI in data/processed/deflators_annual.json, base 2015. A real series is not a substitute for the nominal series.",

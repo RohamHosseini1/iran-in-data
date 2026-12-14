@@ -3,10 +3,10 @@
   "title": "Access to electricity, urban (% of urban population)",
   "category": "Energy",
   "sources": "wdi",
-  "n_rows": 342,
+  "n_rows": 353,
   "year_range": [
     "1990",
-    "2023"
+    "2024"
   ],
   "countries": [
     "ARG",
@@ -31,8 +31,8 @@
   ],
   "category_fa": "انرژی",
   "title_fa": "دسترسی به برق، شهری (درصد از جمعیت شهری)",
-  "last_updated": "2023",
-  "data_sha256": "e125b219c435b4d55d7665bc3940667d43546d6a0d98a429cbd5e3fbc50ba74c",
+  "last_updated": "2024",
+  "data_sha256": "4f1b5475e4b2957aa814a7757b2c68ae30bd922d879bcd000d9b7fa89a5cfa6e",
   "update_cadence": "quarterly",
   "source": "wdi",
   "method": "Nominal figures are the source figures. Constant 2015 US$ (World Bank) is local prices converted at the 2015 exchange rate. US$ adjusted with US CPI-U, base 2015, multiplies a nominal dollar amount by (CPI-U 2015 / CPI-U of that year); CPI-U is the BLS annual average of FRED CPIAUCSL, rebased to 2015=100. Rial and toman series for Iran, when a real series is offered, use the Iranian CPI in data/processed/deflators_annual.json, base 2015. A real series is not a substitute for the nominal series.",

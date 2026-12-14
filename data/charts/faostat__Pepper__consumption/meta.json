@@ -3,10 +3,10 @@
   "title": "Pepper, Food Consumption",
   "category": "Food Consumption",
   "sources": "faostat-fbs+fbsh",
-  "n_rows": 1306,
+  "n_rows": 1326,
   "year_range": [
     "1961",
-    "2023"
+    "2024"
   ],
   "countries": [
     "ARG",
@@ -37,8 +37,8 @@
   ],
   "category_fa": "مصرف مواد غذایی",
   "title_fa": "مصرف سرانه فلفل سیاه",
-  "last_updated": "2023",
-  "data_sha256": "adba0bfe56a568f80eebb46083880fb9316023ef5464f5291b0cca4e682d1881",
+  "last_updated": "2024",
+  "data_sha256": "7d1a2dce059836c1f508d1962eff15d0f596d44c89751689010e98b82f1e8c04",
   "update_cadence": "annually",
   "source": "faostat-fbs+fbsh",
   "method": "Nominal figures are the source figures. Constant 2015 US$ (World Bank) is local prices converted at the 2015 exchange rate. US$ adjusted with US CPI-U, base 2015, multiplies a nominal dollar amount by (CPI-U 2015 / CPI-U of that year); CPI-U is the BLS annual average of FRED CPIAUCSL, rebased to 2015=100. Rial and toman series for Iran, when a real series is offered, use the Iranian CPI in data/processed/deflators_annual.json, base 2015. A real series is not a substitute for the nominal series.",

@@ -3,7 +3,7 @@
   "title": "Unemployment, youth female (% of female labor force ages 15-24) (national estimate)",
   "category": "Labor & Employment",
   "sources": "wdi",
-  "n_rows": 326,
+  "n_rows": 327,
   "year_range": [
     "1960",
     "2025"
@@ -32,7 +32,7 @@
   "category_fa": "نیروی کار و اشتغال",
   "title_fa": "بیکاری، جوانان زن (درصد از نیروی کار زنان 15 تا 24 ساله) (برآورد ملی)",
   "last_updated": "2025",
-  "data_sha256": "ac3142696759804f7c2ac54bfad63dcadbf839a32427ff8d4e80983ff8a534e1",
+  "data_sha256": "361f686dedf16385016eb66ea1d633d864aa75a36897fa233ae7e2b99921a6ea",
   "update_cadence": "quarterly",
   "source": "wdi",
   "method": "Nominal figures are the source figures. Constant 2015 US$ (World Bank) is local prices converted at the 2015 exchange rate. US$ adjusted with US CPI-U, base 2015, multiplies a nominal dollar amount by (CPI-U 2015 / CPI-U of that year); CPI-U is the BLS annual average of FRED CPIAUCSL, rebased to 2015=100. Rial and toman series for Iran, when a real series is offered, use the Iranian CPI in data/processed/deflators_annual.json, base 2015. A real series is not a substitute for the nominal series.",

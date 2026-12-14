@@ -3,7 +3,7 @@
   "title": "Plums and sloes, Producer Price",
   "category": "Agriculture Prices",
   "sources": "faostat-pp+pa",
-  "n_rows": 1177,
+  "n_rows": 1283,
   "year_range": [
     "1966",
     "2025"
@@ -36,7 +36,7 @@
   "category_fa": "قیمت‌های کشاورزی",
   "title_fa": "قیمت تولیدکننده آلو و گوجه وحشی",
   "last_updated": "2025",
-  "data_sha256": "dbaf49c459a0799239abd09db2cd41e629e17674eb5f2c17c8c689232b0735ff",
+  "data_sha256": "2067e3b29af230df9e7de6b1372d44862e5cd53291836aaa78c8079d710f06f2",
   "update_cadence": "annually",
   "source": "faostat-pp+pa",
   "method": "Nominal figures are the source figures. Constant 2015 US$ (World Bank) is local prices converted at the 2015 exchange rate. US$ adjusted with US CPI-U, base 2015, multiplies a nominal dollar amount by (CPI-U 2015 / CPI-U of that year); CPI-U is the BLS annual average of FRED CPIAUCSL, rebased to 2015=100. Rial and toman series for Iran, when a real series is offered, use the Iranian CPI in data/processed/deflators_annual.json, base 2015. A real series is not a substitute for the nominal series.",

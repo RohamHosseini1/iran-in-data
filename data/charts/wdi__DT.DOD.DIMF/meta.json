@@ -3,10 +3,10 @@
   "title": "Use of IMF credit",
   "category": "External Debt",
   "sources": "wdi",
-  "n_rows": 341,
+  "n_rows": 345,
   "year_range": [
     "1970",
-    "2024"
+    "2025"
   ],
   "countries": [
     "ARG",
@@ -31,8 +31,8 @@
   },
   "category_fa": "بدهی خارجی",
   "title_fa": "استفاده از اعتبار صندوق بین‌المللی پول",
-  "last_updated": "2024",
-  "data_sha256": "63f8134dcacf8c0c9160ec5e31f04d8a818c8b32b4fd00b37cb7979e729707e4",
+  "last_updated": "2025",
+  "data_sha256": "9f74cfdb097b71ab603bb3fa2cf30d2caf0a0050cc038b70fe3be4332a34c553",
   "update_cadence": "quarterly",
   "source": "wdi",
   "method": "Nominal figures are the source figures. Constant 2015 US$ (World Bank) is local prices converted at the 2015 exchange rate. US$ adjusted with US CPI-U, base 2015, multiplies a nominal dollar amount by (CPI-U 2015 / CPI-U of that year); CPI-U is the BLS annual average of FRED CPIAUCSL, rebased to 2015=100. Rial and toman series for Iran, when a real series is offered, use the Iranian CPI in data/processed/deflators_annual.json, base 2015. A real series is not a substitute for the nominal series.",

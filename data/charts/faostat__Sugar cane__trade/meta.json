@@ -3,10 +3,10 @@
   "title": "Sugar cane, Imports and Exports",
   "category": "Agriculture Trade",
   "sources": "faostat-fbs+fbsh",
-  "n_rows": 853,
+  "n_rows": 880,
   "year_range": [
     "1961",
-    "2023"
+    "2024"
   ],
   "countries": [
     "ARG",
@@ -37,8 +37,8 @@
   ],
   "category_fa": "تجارت کشاورزی",
   "title_fa": "صادرات و واردات نیشکر",
-  "last_updated": "2023",
-  "data_sha256": "dd3f8ff742ef880d06648f60632b55859e7feedcef1aee6521accaf91444bf25",
+  "last_updated": "2024",
+  "data_sha256": "b129334b780069ed44b51d1767a4a9449a0f8732c0aca3fd11bd9bbc9e29bd13",
   "update_cadence": "annually",
   "source": "faostat-fbs+fbsh",
   "method": "Nominal figures are the source figures. Constant 2015 US$ (World Bank) is local prices converted at the 2015 exchange rate. US$ adjusted with US CPI-U, base 2015, multiplies a nominal dollar amount by (CPI-U 2015 / CPI-U of that year); CPI-U is the BLS annual average of FRED CPIAUCSL, rebased to 2015=100. Rial and toman series for Iran, when a real series is offered, use the Iranian CPI in data/processed/deflators_annual.json, base 2015. A real series is not a substitute for the nominal series.",

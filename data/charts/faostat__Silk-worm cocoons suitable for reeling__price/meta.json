@@ -3,7 +3,7 @@
   "title": "Silk-worm cocoons suitable for reeling, Producer Price",
   "category": "Agriculture Prices",
   "sources": "faostat-pp+pa",
-  "n_rows": 662,
+  "n_rows": 686,
   "year_range": [
     "1966",
     "2025"
@@ -32,7 +32,7 @@
   "category_fa": "قیمت‌های کشاورزی",
   "title_fa": "قیمت تولیدکننده پیله کرم ابریشم مناسب برای نخ‌ریسی",
   "last_updated": "2025",
-  "data_sha256": "1643e6d062adb0908b4a595070535a7fa8cbe1cf2b3705cef5e225b9150f0476",
+  "data_sha256": "72b1c80fd5e46c1090614d88ebb3bf8030fba28390b48f2e600814e4a908c5bf",
   "update_cadence": "annually",
   "source": "faostat-pp+pa",
   "method": "Nominal figures are the source figures. Constant 2015 US$ (World Bank) is local prices converted at the 2015 exchange rate. US$ adjusted with US CPI-U, base 2015, multiplies a nominal dollar amount by (CPI-U 2015 / CPI-U of that year); CPI-U is the BLS annual average of FRED CPIAUCSL, rebased to 2015=100. Rial and toman series for Iran, when a real series is offered, use the Iranian CPI in data/processed/deflators_annual.json, base 2015. A real series is not a substitute for the nominal series.",

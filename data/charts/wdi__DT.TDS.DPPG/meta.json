@@ -3,10 +3,10 @@
   "title": "Debt service on external debt, public and publicly guaranteed (PPG)",
   "category": "External Debt",
   "sources": "wdi",
-  "n_rows": 383,
+  "n_rows": 388,
   "year_range": [
     "1970",
-    "2024"
+    "2025"
   ],
   "countries": [
     "ARG",
@@ -31,8 +31,8 @@
   },
   "category_fa": "بدهی خارجی",
   "title_fa": "بازپرداخت بدهی خارجی دولتی و تضمین‌شده دولتی",
-  "last_updated": "2024",
-  "data_sha256": "069fed2f7713b94b762b0bea90e2eeb4c544f5617824a89da21180cc665c2c9f",
+  "last_updated": "2025",
+  "data_sha256": "f22917abc4f856de22fb1c745d31658c475a8b25102c0d60b67af22564628415",
   "update_cadence": "quarterly",
   "source": "wdi",
   "method": "Nominal figures are the source figures. Constant 2015 US$ (World Bank) is local prices converted at the 2015 exchange rate. US$ adjusted with US CPI-U, base 2015, multiplies a nominal dollar amount by (CPI-U 2015 / CPI-U of that year); CPI-U is the BLS annual average of FRED CPIAUCSL, rebased to 2015=100. Rial and toman series for Iran, when a real series is offered, use the Iranian CPI in data/processed/deflators_annual.json, base 2015. A real series is not a substitute for the nominal series.",

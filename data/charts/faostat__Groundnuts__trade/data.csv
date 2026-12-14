@@ -138,7 +138,7 @@ RUS,Russia,2019,249.000000,1000 t,fbs:Import quantity,Import quantity,faostat-fb
 RUS,Russia,2020,243.000000,1000 t,fbs:Import quantity,Import quantity,faostat-fbs
 RUS,Russia,2021,263.000000,1000 t,fbs:Import quantity,Import quantity,faostat-fbs
 RUS,Russia,2022,242.000000,1000 t,fbs:Import quantity,Import quantity,faostat-fbs
-RUS,Russia,2023,234.000000,1000 t,fbs:Import quantity,Import quantity,faostat-fbs
+RUS,Russia,2023,236.000000,1000 t,fbs:Import quantity,Import quantity,faostat-fbs
 ARG,Argentina,2010,672.000000,1000 t,fbs:Export quantity,Export quantity,faostat-fbs
 ARG,Argentina,2011,728.000000,1000 t,fbs:Export quantity,Export quantity,faostat-fbs
 ARG,Argentina,2012,678.000000,1000 t,fbs:Export quantity,Export quantity,faostat-fbs
@@ -328,7 +328,7 @@ TUR,Turkey,2019,186.000000,1000 t,fbs:Domestic supply quantity,Domestic supply q
 TUR,Turkey,2020,232.000000,1000 t,fbs:Domestic supply quantity,Domestic supply quantity,faostat-fbs
 TUR,Turkey,2021,205.000000,1000 t,fbs:Domestic supply quantity,Domestic supply quantity,faostat-fbs
 TUR,Turkey,2022,173.000000,1000 t,fbs:Domestic supply quantity,Domestic supply quantity,faostat-fbs
-TUR,Turkey,2023,215.000000,1000 t,fbs:Domestic supply quantity,Domestic supply quantity,faostat-fbs
+TUR,Turkey,2023,214.000000,1000 t,fbs:Domestic supply quantity,Domestic supply quantity,faostat-fbs
 ITA,Italy,2010,44.000000,1000 t,fbs:Domestic supply quantity,Domestic supply quantity,faostat-fbs
 ITA,Italy,2011,44.000000,1000 t,fbs:Domestic supply quantity,Domestic supply quantity,faostat-fbs
 ITA,Italy,2012,44.000000,1000 t,fbs:Domestic supply quantity,Domestic supply quantity,faostat-fbs
@@ -412,7 +412,7 @@ RUS,Russia,2019,228.000000,1000 t,fbs:Domestic supply quantity,Domestic supply q
 RUS,Russia,2020,218.000000,1000 t,fbs:Domestic supply quantity,Domestic supply quantity,faostat-fbs
 RUS,Russia,2021,229.000000,1000 t,fbs:Domestic supply quantity,Domestic supply quantity,faostat-fbs
 RUS,Russia,2022,231.000000,1000 t,fbs:Domestic supply quantity,Domestic supply quantity,faostat-fbs
-RUS,Russia,2023,218.000000,1000 t,fbs:Domestic supply quantity,Domestic supply quantity,faostat-fbs
+RUS,Russia,2023,220.000000,1000 t,fbs:Domestic supply quantity,Domestic supply quantity,faostat-fbs
 IRQ,Iraq,2010,1.000000,1000 t,fbs:Import quantity,Import quantity,faostat-fbs
 IRQ,Iraq,2011,2.000000,1000 t,fbs:Import quantity,Import quantity,faostat-fbs
 IRQ,Iraq,2012,0.000000,1000 t,fbs:Import quantity,Import quantity,faostat-fbs
@@ -447,3 +447,35 @@ IRQ,Iraq,2020,18.000000,1000 t,fbs:Domestic supply quantity,Domestic supply quan
 IRQ,Iraq,2021,36.000000,1000 t,fbs:Domestic supply quantity,Domestic supply quantity,faostat-fbs
 IRQ,Iraq,2022,45.000000,1000 t,fbs:Domestic supply quantity,Domestic supply quantity,faostat-fbs
 IRQ,Iraq,2023,56.000000,1000 t,fbs:Domestic supply quantity,Domestic supply quantity,faostat-fbs
+ARG,Argentina,2024,2.000000,1000 t,fbs:Import quantity,Import quantity,faostat-fbs
+SAU,Saudi Arabia,2024,114.000000,1000 t,fbs:Import quantity,Import quantity,faostat-fbs
+IRN,Iran,2024,67.000000,1000 t,fbs:Import quantity,Import quantity,faostat-fbs
+TUR,Turkey,2024,35.000000,1000 t,fbs:Import quantity,Import quantity,faostat-fbs
+ITA,Italy,2024,85.000000,1000 t,fbs:Import quantity,Import quantity,faostat-fbs
+VEN,Venezuela,2024,12.000000,1000 t,fbs:Import quantity,Import quantity,faostat-fbs
+KOR,South Korea,2024,62.000000,1000 t,fbs:Import quantity,Import quantity,faostat-fbs
+ESP,Spain,2024,137.000000,1000 t,fbs:Import quantity,Import quantity,faostat-fbs
+USA,United States,2024,73.000000,1000 t,fbs:Import quantity,Import quantity,faostat-fbs
+RUS,Russia,2024,269.000000,1000 t,fbs:Import quantity,Import quantity,faostat-fbs
+IRQ,Iraq,2024,41.000000,1000 t,fbs:Import quantity,Import quantity,faostat-fbs
+ARG,Argentina,2024,800.000000,1000 t,fbs:Export quantity,Export quantity,faostat-fbs
+IRN,Iran,2024,1.000000,1000 t,fbs:Export quantity,Export quantity,faostat-fbs
+TUR,Turkey,2024,16.000000,1000 t,fbs:Export quantity,Export quantity,faostat-fbs
+ITA,Italy,2024,13.000000,1000 t,fbs:Export quantity,Export quantity,faostat-fbs
+VEN,Venezuela,2024,0.000000,1000 t,fbs:Export quantity,Export quantity,faostat-fbs
+KOR,South Korea,2024,0.000000,1000 t,fbs:Export quantity,Export quantity,faostat-fbs
+ESP,Spain,2024,24.000000,1000 t,fbs:Export quantity,Export quantity,faostat-fbs
+USA,United States,2024,669.000000,1000 t,fbs:Export quantity,Export quantity,faostat-fbs
+RUS,Russia,2024,16.000000,1000 t,fbs:Export quantity,Export quantity,faostat-fbs
+IRQ,Iraq,2024,0.000000,1000 t,fbs:Export quantity,Export quantity,faostat-fbs
+ARG,Argentina,2024,245.000000,1000 t,fbs:Domestic supply quantity,Domestic supply quantity,faostat-fbs
+SAU,Saudi Arabia,2024,115.000000,1000 t,fbs:Domestic supply quantity,Domestic supply quantity,faostat-fbs
+IRN,Iran,2024,76.000000,1000 t,fbs:Domestic supply quantity,Domestic supply quantity,faostat-fbs
+TUR,Turkey,2024,262.000000,1000 t,fbs:Domestic supply quantity,Domestic supply quantity,faostat-fbs
+ITA,Italy,2024,72.000000,1000 t,fbs:Domestic supply quantity,Domestic supply quantity,faostat-fbs
+VEN,Venezuela,2024,17.000000,1000 t,fbs:Domestic supply quantity,Domestic supply quantity,faostat-fbs
+KOR,South Korea,2024,70.000000,1000 t,fbs:Domestic supply quantity,Domestic supply quantity,faostat-fbs
+ESP,Spain,2024,112.000000,1000 t,fbs:Domestic supply quantity,Domestic supply quantity,faostat-fbs
+USA,United States,2024,2390.000000,1000 t,fbs:Domestic supply quantity,Domestic supply quantity,faostat-fbs
+RUS,Russia,2024,253.000000,1000 t,fbs:Domestic supply quantity,Domestic supply quantity,faostat-fbs
+IRQ,Iraq,2024,47.000000,1000 t,fbs:Domestic supply quantity,Domestic supply quantity,faostat-fbs

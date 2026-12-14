@@ -3,10 +3,10 @@
   "title": "Industrial design applications, resident, by count",
   "category": "Intellectual Property",
   "sources": "wdi",
-  "n_rows": 386,
+  "n_rows": 446,
   "year_range": [
     "1980",
-    "2021"
+    "2024"
   ],
   "countries": [
     "ARG",
@@ -30,8 +30,8 @@
   ],
   "category_fa": "مالکیت فکری",
   "title_fa": "درخواست‌های ثبت طرح صنعتی، مقیم، بر حسب تعداد",
-  "last_updated": "2021",
-  "data_sha256": "9af26401880554bf9732ee02b4e404d479dd1a09ecb856161980517e1e248ebf",
+  "last_updated": "2024",
+  "data_sha256": "5fffe549a0ff20a3b1e99f1e97b322302fa219f704cb7b0069dbbad151454ad4",
   "update_cadence": "quarterly",
   "source": "wdi",
   "method": "Nominal figures are the source figures. Constant 2015 US$ (World Bank) is local prices converted at the 2015 exchange rate. US$ adjusted with US CPI-U, base 2015, multiplies a nominal dollar amount by (CPI-U 2015 / CPI-U of that year); CPI-U is the BLS annual average of FRED CPIAUCSL, rebased to 2015=100. Rial and toman series for Iran, when a real series is offered, use the Iranian CPI in data/processed/deflators_annual.json, base 2015. A real series is not a substitute for the nominal series.",

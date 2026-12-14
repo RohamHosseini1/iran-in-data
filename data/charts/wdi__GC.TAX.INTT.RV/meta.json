@@ -31,7 +31,7 @@
   "category_fa": "مالیه دولت",
   "title_fa": "مالیات بر تجارت بین‌المللی (درصد از درآمد)",
   "last_updated": "2024",
-  "data_sha256": "bf96ec1b19c9495280971ec5e40b611e002bbf94cccea999733af4ff26b64994",
+  "data_sha256": "61a5b7055f54ff230385796a47ec19c43b574008f11485c982808bbb26ca188b",
   "update_cadence": "quarterly",
   "source": "wdi",
   "method": "Nominal figures are the source figures. Constant 2015 US$ (World Bank) is local prices converted at the 2015 exchange rate. US$ adjusted with US CPI-U, base 2015, multiplies a nominal dollar amount by (CPI-U 2015 / CPI-U of that year); CPI-U is the BLS annual average of FRED CPIAUCSL, rebased to 2015=100. Rial and toman series for Iran, when a real series is offered, use the Iranian CPI in data/processed/deflators_annual.json, base 2015. A real series is not a substitute for the nominal series.",

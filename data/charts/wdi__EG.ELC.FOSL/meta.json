@@ -3,10 +3,10 @@
   "title": "Electricity production from oil, gas and coal sources (% of total)",
   "category": "Energy",
   "sources": "wdi",
-  "n_rows": 369,
+  "n_rows": 391,
   "year_range": [
     "1990",
-    "2023"
+    "2025"
   ],
   "countries": [
     "ARG",
@@ -31,8 +31,8 @@
   ],
   "category_fa": "انرژی",
   "title_fa": "تولید برق از منابع نفت، گاز و زغال‌سنگ (درصد از کل)",
-  "last_updated": "2023",
-  "data_sha256": "2ee929602a1c7647bcf9ed7ebcfa81336a65abd2202e078ded4340dde2dc0f2d",
+  "last_updated": "2025",
+  "data_sha256": "87e4e9cffe5a35e8c903d102c62250240a016c6310f3650f06910261143caf79",
   "update_cadence": "quarterly",
   "source": "wdi",
   "method": "Nominal figures are the source figures. Constant 2015 US$ (World Bank) is local prices converted at the 2015 exchange rate. US$ adjusted with US CPI-U, base 2015, multiplies a nominal dollar amount by (CPI-U 2015 / CPI-U of that year); CPI-U is the BLS annual average of FRED CPIAUCSL, rebased to 2015=100. Rial and toman series for Iran, when a real series is offered, use the Iranian CPI in data/processed/deflators_annual.json, base 2015. A real series is not a substitute for the nominal series.",

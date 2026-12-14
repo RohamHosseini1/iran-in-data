@@ -3,7 +3,7 @@
   "title": "Sugar beet, Producer Price",
   "category": "Agriculture Prices",
   "sources": "faostat-pp+pa",
-  "n_rows": 1261,
+  "n_rows": 1376,
   "year_range": [
     "1966",
     "2025"
@@ -34,7 +34,7 @@
   "category_fa": "قیمت‌های کشاورزی",
   "title_fa": "قیمت تولیدکننده چغندرقند",
   "last_updated": "2025",
-  "data_sha256": "4d12a7704ccabecbd9478c5bc535e42d129bfee9b5ff1c03f3daf3bc21f59d45",
+  "data_sha256": "adeb0a438f1c650d9e740f1e7b5b9c442f0b3ee8244df9ba0c9ab87a82cadf99",
   "update_cadence": "annually",
   "source": "faostat-pp+pa",
   "method": "Nominal figures are the source figures. Constant 2015 US$ (World Bank) is local prices converted at the 2015 exchange rate. US$ adjusted with US CPI-U, base 2015, multiplies a nominal dollar amount by (CPI-U 2015 / CPI-U of that year); CPI-U is the BLS annual average of FRED CPIAUCSL, rebased to 2015=100. Rial and toman series for Iran, when a real series is offered, use the Iranian CPI in data/processed/deflators_annual.json, base 2015. A real series is not a substitute for the nominal series.",

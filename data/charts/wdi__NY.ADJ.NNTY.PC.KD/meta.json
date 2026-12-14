@@ -31,7 +31,7 @@
   "category_fa": "کلان / حساب‌های ملی",
   "title_fa": "رشد درآمد خالص ملی تعدیل‌شده سرانه (درصد سالانه)",
   "last_updated": "2021",
-  "data_sha256": "fc2bb4862a6f2432df4bd9f902d6d259d17e99feb8e5d4805127845e251815d8",
+  "data_sha256": "bf4c434694e089f3317638d2122ce135d1883071c39aea136b60aaafa77cc555",
   "update_cadence": "quarterly",
   "source": "wdi",
   "method": "Nominal figures are the source figures. Constant 2015 US$ (World Bank) is local prices converted at the 2015 exchange rate. US$ adjusted with US CPI-U, base 2015, multiplies a nominal dollar amount by (CPI-U 2015 / CPI-U of that year); CPI-U is the BLS annual average of FRED CPIAUCSL, rebased to 2015=100. Rial and toman series for Iran, when a real series is offered, use the Iranian CPI in data/processed/deflators_annual.json, base 2015. A real series is not a substitute for the nominal series.",

@@ -3,10 +3,10 @@
   "title": "Grapes and products (excl wine), Food Consumption",
   "category": "Food Consumption",
   "sources": "faostat-fbs+fbsh",
-  "n_rows": 1306,
+  "n_rows": 1328,
   "year_range": [
     "1961",
-    "2023"
+    "2024"
   ],
   "countries": [
     "ARG",
@@ -37,8 +37,8 @@
   ],
   "category_fa": "مصرف مواد غذایی",
   "title_fa": "مصرف سرانه انگور و فرآورده‌های آن (به‌جز شراب)",
-  "last_updated": "2023",
-  "data_sha256": "f13f03ea49b774e0beeac4284e7d02057eefce2e77ed89f09dc30928d8ee0194",
+  "last_updated": "2024",
+  "data_sha256": "ff0589a5b31e483b66c81d02efba0104e7a72767ad8c558d8bf87b5995f896ef",
   "update_cadence": "annually",
   "source": "faostat-fbs+fbsh",
   "method": "Nominal figures are the source figures. Constant 2015 US$ (World Bank) is local prices converted at the 2015 exchange rate. US$ adjusted with US CPI-U, base 2015, multiplies a nominal dollar amount by (CPI-U 2015 / CPI-U of that year); CPI-U is the BLS annual average of FRED CPIAUCSL, rebased to 2015=100. Rial and toman series for Iran, when a real series is offered, use the Iranian CPI in data/processed/deflators_annual.json, base 2015. A real series is not a substitute for the nominal series.",

@@ -3,10 +3,10 @@
   "title": "IMF repurchases and charges",
   "category": "External Debt",
   "sources": "wdi",
-  "n_rows": 332,
+  "n_rows": 337,
   "year_range": [
     "1970",
-    "2024"
+    "2025"
   ],
   "countries": [
     "ARG",
@@ -31,8 +31,8 @@
   },
   "category_fa": "بدهی خارجی",
   "title_fa": "بازخرید و کارمزدهای صندوق بین‌المللی پول",
-  "last_updated": "2024",
-  "data_sha256": "7e903cb73d8369e0e387c25ec5cd8b0d3775618a7898a18f2240afa062fa768e",
+  "last_updated": "2025",
+  "data_sha256": "32907f30df7b9a80b566907c816eddf9f134375153be3e72f19d83640b9ef0ef",
   "update_cadence": "quarterly",
   "source": "wdi",
   "method": "Nominal figures are the source figures. Constant 2015 US$ (World Bank) is local prices converted at the 2015 exchange rate. US$ adjusted with US CPI-U, base 2015, multiplies a nominal dollar amount by (CPI-U 2015 / CPI-U of that year); CPI-U is the BLS annual average of FRED CPIAUCSL, rebased to 2015=100. Rial and toman series for Iran, when a real series is offered, use the Iranian CPI in data/processed/deflators_annual.json, base 2015. A real series is not a substitute for the nominal series.",

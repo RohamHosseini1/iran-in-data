@@ -37,7 +37,7 @@
   "category_fa": "مالیه دولت",
   "title_fa": "کمک‌های بلاعوض و سایر درآمدها",
   "last_updated": "2024",
-  "data_sha256": "bb7426b9e371e93e3e5dbe25e88846a6076d654dc74a28c0265c71e7b1dfecc9",
+  "data_sha256": "4effecd0b67101082d2915d69c2c15ea5ebde6fe21b6ba4743dda86ab0daec99",
   "update_cadence": "quarterly",
   "source": "wdi",
   "method": "Nominal figures are the source figures. Constant 2015 US$ (World Bank) is local prices converted at the 2015 exchange rate. US$ adjusted with US CPI-U, base 2015, multiplies a nominal dollar amount by (CPI-U 2015 / CPI-U of that year); CPI-U is the BLS annual average of FRED CPIAUCSL, rebased to 2015=100. Rial and toman series for Iran, when a real series is offered, use the Iranian CPI in data/processed/deflators_annual.json, base 2015. A real series is not a substitute for the nominal series.",

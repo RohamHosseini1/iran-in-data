@@ -48,7 +48,7 @@ ARG,Argentina,2021,12317507803.49727,,BM.GSR.FCTY.CD,"Primary income payments (B
 ARG,Argentina,2022,15400477024.55829,,BM.GSR.FCTY.CD,"Primary income payments (BoP, current US$)",wdi,false
 ARG,Argentina,2023,20269215473.7632,,BM.GSR.FCTY.CD,"Primary income payments (BoP, current US$)",wdi,false
 ARG,Argentina,2024,19555638897.29085,,BM.GSR.FCTY.CD,"Primary income payments (BoP, current US$)",wdi,false
-ARG,Argentina,2025,20302757560.19894,,BM.GSR.FCTY.CD,"Primary income payments (BoP, current US$)",wdi,false
+ARG,Argentina,2025,20468332395,,BM.GSR.FCTY.CD,"Primary income payments (BoP, current US$)",wdi,false
 IRN,Iran,1976,670000000,,BM.GSR.FCTY.CD,"Primary income payments (BoP, current US$)",wdi,false
 IRN,Iran,1977,684000000,,BM.GSR.FCTY.CD,"Primary income payments (BoP, current US$)",wdi,false
 IRN,Iran,1978,780000000,,BM.GSR.FCTY.CD,"Primary income payments (BoP, current US$)",wdi,false
@@ -211,7 +211,7 @@ RUS,Russia,2021,124806880000,,BM.GSR.FCTY.CD,"Primary income payments (BoP, curr
 RUS,Russia,2022,86287094208.5946,,BM.GSR.FCTY.CD,"Primary income payments (BoP, current US$)",wdi,false
 RUS,Russia,2023,61090840000,,BM.GSR.FCTY.CD,"Primary income payments (BoP, current US$)",wdi,false
 RUS,Russia,2024,52142380000,,BM.GSR.FCTY.CD,"Primary income payments (BoP, current US$)",wdi,false
-RUS,Russia,2025,43319970000,,BM.GSR.FCTY.CD,"Primary income payments (BoP, current US$)",wdi,false
+RUS,Russia,2025,43094990000,,BM.GSR.FCTY.CD,"Primary income payments (BoP, current US$)",wdi,false
 SAU,Saudi Arabia,1971,421232863.129585,,BM.GSR.FCTY.CD,"Primary income payments (BoP, current US$)",wdi,false
 SAU,Saudi Arabia,1972,161650155.4425891,,BM.GSR.FCTY.CD,"Primary income payments (BoP, current US$)",wdi,false
 SAU,Saudi Arabia,1973,2047704754.393059,,BM.GSR.FCTY.CD,"Primary income payments (BoP, current US$)",wdi,false
@@ -317,7 +317,7 @@ ESP,Spain,2021,66369836597.47469,,BM.GSR.FCTY.CD,"Primary income payments (BoP, 
 ESP,Spain,2022,75879707647.9575,,BM.GSR.FCTY.CD,"Primary income payments (BoP, current US$)",wdi,false
 ESP,Spain,2023,123491015121.3901,,BM.GSR.FCTY.CD,"Primary income payments (BoP, current US$)",wdi,false
 ESP,Spain,2024,141343406094.5916,,BM.GSR.FCTY.CD,"Primary income payments (BoP, current US$)",wdi,false
-ESP,Spain,2025,139252419414.7252,,BM.GSR.FCTY.CD,"Primary income payments (BoP, current US$)",wdi,false
+ESP,Spain,2025,139630530001,,BM.GSR.FCTY.CD,"Primary income payments (BoP, current US$)",wdi,false
 TUR,Turkey,1974,178000000,,BM.GSR.FCTY.CD,"Primary income payments (BoP, current US$)",wdi,false
 TUR,Turkey,1975,165000000,,BM.GSR.FCTY.CD,"Primary income payments (BoP, current US$)",wdi,false
 TUR,Turkey,1976,301000000,,BM.GSR.FCTY.CD,"Primary income payments (BoP, current US$)",wdi,false
@@ -364,7 +364,7 @@ TUR,Turkey,2016,12983000000,,BM.GSR.FCTY.CD,"Primary income payments (BoP, curre
 TUR,Turkey,2017,14544000000,,BM.GSR.FCTY.CD,"Primary income payments (BoP, current US$)",wdi,false
 TUR,Turkey,2018,15909000000,,BM.GSR.FCTY.CD,"Primary income payments (BoP, current US$)",wdi,false
 TUR,Turkey,2019,16597000000,,BM.GSR.FCTY.CD,"Primary income payments (BoP, current US$)",wdi,false
-TUR,Turkey,2020,12712000000,,BM.GSR.FCTY.CD,"Primary income payments (BoP, current US$)",wdi,false
+TUR,Turkey,2020,12754000000,,BM.GSR.FCTY.CD,"Primary income payments (BoP, current US$)",wdi,false
 TUR,Turkey,2021,15201000000,,BM.GSR.FCTY.CD,"Primary income payments (BoP, current US$)",wdi,false
 TUR,Turkey,2022,14416000000,,BM.GSR.FCTY.CD,"Primary income payments (BoP, current US$)",wdi,false
 TUR,Turkey,2023,19434000000,,BM.GSR.FCTY.CD,"Primary income payments (BoP, current US$)",wdi,false
@@ -421,7 +421,7 @@ USA,United States,2018,847686000000,,BM.GSR.FCTY.CD,"Primary income payments (Bo
 USA,United States,2019,891908000000,,BM.GSR.FCTY.CD,"Primary income payments (BoP, current US$)",wdi,false
 USA,United States,2020,776290000000,,BM.GSR.FCTY.CD,"Primary income payments (BoP, current US$)",wdi,false
 USA,United States,2021,931168000000,,BM.GSR.FCTY.CD,"Primary income payments (BoP, current US$)",wdi,false
-USA,United States,2022,1066271000000,,BM.GSR.FCTY.CD,"Primary income payments (BoP, current US$)",wdi,false
+USA,United States,2022,1.06305e+12,,BM.GSR.FCTY.CD,"Primary income payments (BoP, current US$)",wdi,false
 USA,United States,2023,1310615000000,,BM.GSR.FCTY.CD,"Primary income payments (BoP, current US$)",wdi,false
 USA,United States,2024,1492101000000,,BM.GSR.FCTY.CD,"Primary income payments (BoP, current US$)",wdi,false
 USA,United States,2025,1519958000000,,BM.GSR.FCTY.CD,"Primary income payments (BoP, current US$)",wdi,false
@@ -466,12 +466,12 @@ VEN,Venezuela,2007,9625000000,,BM.GSR.FCTY.CD,"Primary income payments (BoP, cur
 VEN,Venezuela,2008,9106000000,,BM.GSR.FCTY.CD,"Primary income payments (BoP, current US$)",wdi,false
 VEN,Venezuela,2009,6943000000,,BM.GSR.FCTY.CD,"Primary income payments (BoP, current US$)",wdi,false
 VEN,Venezuela,2010,7958000000,,BM.GSR.FCTY.CD,"Primary income payments (BoP, current US$)",wdi,false
-VEN,Venezuela,2011,11102000000,,BM.GSR.FCTY.CD,"Primary income payments (BoP, current US$)",wdi,false
-VEN,Venezuela,2012,12876000000,,BM.GSR.FCTY.CD,"Primary income payments (BoP, current US$)",wdi,false
+VEN,Venezuela,2011,11059000000,,BM.GSR.FCTY.CD,"Primary income payments (BoP, current US$)",wdi,false
+VEN,Venezuela,2012,12917000000,,BM.GSR.FCTY.CD,"Primary income payments (BoP, current US$)",wdi,false
 VEN,Venezuela,2013,10930000000,,BM.GSR.FCTY.CD,"Primary income payments (BoP, current US$)",wdi,false
 VEN,Venezuela,2014,9243000000,,BM.GSR.FCTY.CD,"Primary income payments (BoP, current US$)",wdi,false
 VEN,Venezuela,2015,8512000000,,BM.GSR.FCTY.CD,"Primary income payments (BoP, current US$)",wdi,false
-VEN,Venezuela,2016,7525000000,,BM.GSR.FCTY.CD,"Primary income payments (BoP, current US$)",wdi,false
+VEN,Venezuela,2016,7519000000,,BM.GSR.FCTY.CD,"Primary income payments (BoP, current US$)",wdi,false
 ARG,Argentina,1976,2206710490.5911,constant 2015 US$ (computed),BM.GSR.FCTY.COMPUTED_REAL_2015USD,"Primary income payments (BoP, current US$) (computed real, 2015 US$)",wdi,true
 ARG,Argentina,1977,3705336435.6715,constant 2015 US$ (computed),BM.GSR.FCTY.COMPUTED_REAL_2015USD,"Primary income payments (BoP, current US$) (computed real, 2015 US$)",wdi,true
 ARG,Argentina,1978,3041538082.921,constant 2015 US$ (computed),BM.GSR.FCTY.COMPUTED_REAL_2015USD,"Primary income payments (BoP, current US$) (computed real, 2015 US$)",wdi,true
@@ -949,3 +949,14 @@ IRQ,Iraq,2021,2565800000,,BM.GSR.FCTY.CD,"Primary income payments (BoP, current 
 IRQ,Iraq,2022,2407400000,,BM.GSR.FCTY.CD,"Primary income payments (BoP, current US$)",wdi,
 IRQ,Iraq,2023,3665200000,,BM.GSR.FCTY.CD,"Primary income payments (BoP, current US$)",wdi,
 IRQ,Iraq,2024,3296600000,,BM.GSR.FCTY.CD,"Primary income payments (BoP, current US$)",wdi,
+TUR,Turkey,2025,34643000000,,BM.GSR.FCTY.CD,"Primary income payments (BoP, current US$)",wdi,false
+VEN,Venezuela,2025,6368000000,,BM.GSR.FCTY.CD,"Primary income payments (BoP, current US$)",wdi,false
+VEN,Venezuela,2024,4597000000,,BM.GSR.FCTY.CD,"Primary income payments (BoP, current US$)",wdi,false
+VEN,Venezuela,2023,4922000000,,BM.GSR.FCTY.CD,"Primary income payments (BoP, current US$)",wdi,false
+VEN,Venezuela,2022,6288000000,,BM.GSR.FCTY.CD,"Primary income payments (BoP, current US$)",wdi,false
+VEN,Venezuela,2021,5263000000,,BM.GSR.FCTY.CD,"Primary income payments (BoP, current US$)",wdi,false
+VEN,Venezuela,2020,4760000000,,BM.GSR.FCTY.CD,"Primary income payments (BoP, current US$)",wdi,false
+VEN,Venezuela,2019,8245000000,,BM.GSR.FCTY.CD,"Primary income payments (BoP, current US$)",wdi,false
+VEN,Venezuela,2018,7998000000,,BM.GSR.FCTY.CD,"Primary income payments (BoP, current US$)",wdi,false
+VEN,Venezuela,2017,8102000000,,BM.GSR.FCTY.CD,"Primary income payments (BoP, current US$)",wdi,false
+IRQ,Iraq,2025,3520700000,,BM.GSR.FCTY.CD,"Primary income payments (BoP, current US$)",wdi,

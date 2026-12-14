@@ -5,7 +5,7 @@
   "category": "Purchasing Power Parity",
   "category_fa": "برابری قدرت خرید",
   "sources": "wdi",
-  "n_rows": 673,
+  "n_rows": 677,
   "year_range": [
     "1960",
     "2025"
@@ -34,7 +34,7 @@
   "split_from": "wdi__PA.NUS",
   "split_reason": "Split from wdi__PA.NUS: a different indicator (PA.NUS.FCRF).",
   "last_updated": "2025",
-  "data_sha256": "5b8e289fbaf27ebb030a3ae3c0b0869dd273ba2d09cf5c305bf7f55d3a748d33",
+  "data_sha256": "85c03f0ca8e052f7c597cb2ab20f272f82292fa299b7fe407a49713bf6380f36",
   "update_cadence": "quarterly",
   "source": "wdi",
   "method": "Nominal figures are the source figures. Constant 2015 US$ (World Bank) is local prices converted at the 2015 exchange rate. US$ adjusted with US CPI-U, base 2015, multiplies a nominal dollar amount by (CPI-U 2015 / CPI-U of that year); CPI-U is the BLS annual average of FRED CPIAUCSL, rebased to 2015=100. Rial and toman series for Iran, when a real series is offered, use the Iranian CPI in data/processed/deflators_annual.json, base 2015. A real series is not a substitute for the nominal series.",

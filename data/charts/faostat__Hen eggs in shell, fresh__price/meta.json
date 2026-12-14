@@ -3,7 +3,7 @@
   "title": "Hen eggs in shell, fresh, Producer Price",
   "category": "Agriculture Prices",
   "sources": "faostat-pp+pa",
-  "n_rows": 2200,
+  "n_rows": 2310,
   "year_range": [
     "1966",
     "2025"
@@ -38,7 +38,7 @@
   "category_fa": "قیمت‌های کشاورزی",
   "title_fa": "قیمت تولیدکننده تخم‌مرغ با پوست، تازه",
   "last_updated": "2025",
-  "data_sha256": "07543c58a7dea5caa051c58ccd99c7b716b21a4446d7de04f211ac3e07102ec8",
+  "data_sha256": "3c813e1d594b2a5b8821f13ed6881568edc796a7ae2c94c70e312249d7cd1a4d",
   "update_cadence": "annually",
   "source": "faostat-pp+pa",
   "method": "Nominal figures are the source figures. Constant 2015 US$ (World Bank) is local prices converted at the 2015 exchange rate. US$ adjusted with US CPI-U, base 2015, multiplies a nominal dollar amount by (CPI-U 2015 / CPI-U of that year); CPI-U is the BLS annual average of FRED CPIAUCSL, rebased to 2015=100. Rial and toman series for Iran, when a real series is offered, use the Iranian CPI in data/processed/deflators_annual.json, base 2015. A real series is not a substitute for the nominal series.",

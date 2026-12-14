@@ -44,9 +44,9 @@ ARG,Argentina,2019,61301177828.97398,,NY.GNS.ICTR.CD,Gross savings (current US$)
 ARG,Argentina,2020,57907887106.51882,,NY.GNS.ICTR.CD,Gross savings (current US$),wdi,false
 ARG,Argentina,2021,94456175545.37457,,NY.GNS.ICTR.CD,Gross savings (current US$),wdi,false
 ARG,Argentina,2022,106756569386.65076,,NY.GNS.ICTR.CD,Gross savings (current US$),wdi,false
-ARG,Argentina,2023,105432811355.85187,,NY.GNS.ICTR.CD,Gross savings (current US$),wdi,false
-ARG,Argentina,2024,106588624003.93443,,NY.GNS.ICTR.CD,Gross savings (current US$),wdi,false
-ARG,Argentina,2025,91372608880.03027,,NY.GNS.ICTR.CD,Gross savings (current US$),wdi,false
+ARG,Argentina,2023,105443141497,,NY.GNS.ICTR.CD,Gross savings (current US$),wdi,false
+ARG,Argentina,2024,106523771822,,NY.GNS.ICTR.CD,Gross savings (current US$),wdi,false
+ARG,Argentina,2025,91711617924.6,,NY.GNS.ICTR.CD,Gross savings (current US$),wdi,false
 IRN,Iran,1976,27210313808.3784,,NY.GNS.ICTR.CD,Gross savings (current US$),wdi,false
 IRN,Iran,1977,29247654315.512413,,NY.GNS.ICTR.CD,Gross savings (current US$),wdi,false
 IRN,Iran,1978,19465216413.47003,,NY.GNS.ICTR.CD,Gross savings (current US$),wdi,false
@@ -200,8 +200,8 @@ RUS,Russia,2020,384743234239.6155,,NY.GNS.ICTR.CD,Gross savings (current US$),wd
 RUS,Russia,2021,545326892797.44696,,NY.GNS.ICTR.CD,Gross savings (current US$),wdi,false
 RUS,Russia,2022,765554031464.111,,NY.GNS.ICTR.CD,Gross savings (current US$),wdi,false
 RUS,Russia,2023,619796086027.8809,,NY.GNS.ICTR.CD,Gross savings (current US$),wdi,false
-RUS,Russia,2024,674329331146.8148,,NY.GNS.ICTR.CD,Gross savings (current US$),wdi,false
-RUS,Russia,2025,733562694226.823,,NY.GNS.ICTR.CD,Gross savings (current US$),wdi,false
+RUS,Russia,2024,674927881147,,NY.GNS.ICTR.CD,Gross savings (current US$),wdi,false
+RUS,Russia,2025,733022444227,,NY.GNS.ICTR.CD,Gross savings (current US$),wdi,false
 SAU,Saudi Arabia,1971,3604327275.754191,,NY.GNS.ICTR.CD,Gross savings (current US$),wdi,false
 SAU,Saudi Arabia,1972,5654136709.091978,,NY.GNS.ICTR.CD,Gross savings (current US$),wdi,false
 SAU,Saudi Arabia,1973,7042593617.904685,,NY.GNS.ICTR.CD,Gross savings (current US$),wdi,false
@@ -307,7 +307,7 @@ ESP,Spain,2021,330845455552.25305,,NY.GNS.ICTR.CD,Gross savings (current US$),wd
 ESP,Spain,2022,334803115829.4847,,NY.GNS.ICTR.CD,Gross savings (current US$),wdi,false
 ESP,Spain,2023,386254403018.17645,,NY.GNS.ICTR.CD,Gross savings (current US$),wdi,false
 ESP,Spain,2024,420232898529.82465,,NY.GNS.ICTR.CD,Gross savings (current US$),wdi,false
-ESP,Spain,2025,463735840467.3702,,NY.GNS.ICTR.CD,Gross savings (current US$),wdi,false
+ESP,Spain,2025,463671852522,,NY.GNS.ICTR.CD,Gross savings (current US$),wdi,false
 TUR,Turkey,1974,11385357142.857143,,NY.GNS.ICTR.CD,Gross savings (current US$),wdi,false
 TUR,Turkey,1975,15096357142.857143,,NY.GNS.ICTR.CD,Gross savings (current US$),wdi,false
 TUR,Turkey,1976,17544000000,,NY.GNS.ICTR.CD,Gross savings (current US$),wdi,false
@@ -388,32 +388,32 @@ USA,United States,1995,1433135700000,,NY.GNS.ICTR.CD,Gross savings (current US$)
 USA,United States,1996,1586459100000,,NY.GNS.ICTR.CD,Gross savings (current US$),wdi,false
 USA,United States,1997,1788218700000,,NY.GNS.ICTR.CD,Gross savings (current US$),wdi,false
 USA,United States,1998,1938581900000,,NY.GNS.ICTR.CD,Gross savings (current US$),wdi,false
-USA,United States,1999,2015429000000,,NY.GNS.ICTR.CD,Gross savings (current US$),wdi,false
-USA,United States,2000,2133565000000,,NY.GNS.ICTR.CD,Gross savings (current US$),wdi,false
-USA,United States,2001,2080119000000,,NY.GNS.ICTR.CD,Gross savings (current US$),wdi,false
-USA,United States,2002,2008864000000,,NY.GNS.ICTR.CD,Gross savings (current US$),wdi,false
-USA,United States,2003,1996712000000,,NY.GNS.ICTR.CD,Gross savings (current US$),wdi,false
-USA,United States,2004,2166495000000,,NY.GNS.ICTR.CD,Gross savings (current US$),wdi,false
-USA,United States,2005,2363023000000,,NY.GNS.ICTR.CD,Gross savings (current US$),wdi,false
-USA,United States,2006,2652558000000,,NY.GNS.ICTR.CD,Gross savings (current US$),wdi,false
-USA,United States,2007,2522561000000,,NY.GNS.ICTR.CD,Gross savings (current US$),wdi,false
-USA,United States,2008,2224165000000,,NY.GNS.ICTR.CD,Gross savings (current US$),wdi,false
-USA,United States,2009,2011445000000,,NY.GNS.ICTR.CD,Gross savings (current US$),wdi,false
-USA,United States,2010,2315021000000,,NY.GNS.ICTR.CD,Gross savings (current US$),wdi,false
-USA,United States,2011,2548579000000,,NY.GNS.ICTR.CD,Gross savings (current US$),wdi,false
-USA,United States,2012,2987365000000,,NY.GNS.ICTR.CD,Gross savings (current US$),wdi,false
-USA,United States,2013,3133615000000,,NY.GNS.ICTR.CD,Gross savings (current US$),wdi,false
-USA,United States,2014,3461172000000,,NY.GNS.ICTR.CD,Gross savings (current US$),wdi,false
-USA,United States,2015,3603831000000,,NY.GNS.ICTR.CD,Gross savings (current US$),wdi,false
-USA,United States,2016,3489946000000,,NY.GNS.ICTR.CD,Gross savings (current US$),wdi,false
-USA,United States,2017,3722192000000,,NY.GNS.ICTR.CD,Gross savings (current US$),wdi,false
-USA,United States,2018,3972439000000,,NY.GNS.ICTR.CD,Gross savings (current US$),wdi,false
-USA,United States,2019,4185148000000,,NY.GNS.ICTR.CD,Gross savings (current US$),wdi,false
-USA,United States,2020,3929655000000,,NY.GNS.ICTR.CD,Gross savings (current US$),wdi,false
-USA,United States,2021,4203978000000,,NY.GNS.ICTR.CD,Gross savings (current US$),wdi,false
-USA,United States,2022,4765417000000,,NY.GNS.ICTR.CD,Gross savings (current US$),wdi,false
-USA,United States,2023,4765852000000,,NY.GNS.ICTR.CD,Gross savings (current US$),wdi,false
-USA,United States,2024,4864865000000,,NY.GNS.ICTR.CD,Gross savings (current US$),wdi,false
+USA,United States,1999,2.01505e+12,,NY.GNS.ICTR.CD,Gross savings (current US$),wdi,false
+USA,United States,2000,2.13335e+12,,NY.GNS.ICTR.CD,Gross savings (current US$),wdi,false
+USA,United States,2001,2.079958e+12,,NY.GNS.ICTR.CD,Gross savings (current US$),wdi,false
+USA,United States,2002,2.008757e+12,,NY.GNS.ICTR.CD,Gross savings (current US$),wdi,false
+USA,United States,2003,1.996619e+12,,NY.GNS.ICTR.CD,Gross savings (current US$),wdi,false
+USA,United States,2004,2.166307e+12,,NY.GNS.ICTR.CD,Gross savings (current US$),wdi,false
+USA,United States,2005,2.362667e+12,,NY.GNS.ICTR.CD,Gross savings (current US$),wdi,false
+USA,United States,2006,2.652009e+12,,NY.GNS.ICTR.CD,Gross savings (current US$),wdi,false
+USA,United States,2007,2.521813e+12,,NY.GNS.ICTR.CD,Gross savings (current US$),wdi,false
+USA,United States,2008,2.223386e+12,,NY.GNS.ICTR.CD,Gross savings (current US$),wdi,false
+USA,United States,2009,2.010795e+12,,NY.GNS.ICTR.CD,Gross savings (current US$),wdi,false
+USA,United States,2010,2.314249e+12,,NY.GNS.ICTR.CD,Gross savings (current US$),wdi,false
+USA,United States,2011,2.547486e+12,,NY.GNS.ICTR.CD,Gross savings (current US$),wdi,false
+USA,United States,2012,2.98605e+12,,NY.GNS.ICTR.CD,Gross savings (current US$),wdi,false
+USA,United States,2013,3.132387e+12,,NY.GNS.ICTR.CD,Gross savings (current US$),wdi,false
+USA,United States,2014,3.46015e+12,,NY.GNS.ICTR.CD,Gross savings (current US$),wdi,false
+USA,United States,2015,3.602984e+12,,NY.GNS.ICTR.CD,Gross savings (current US$),wdi,false
+USA,United States,2016,3.48929e+12,,NY.GNS.ICTR.CD,Gross savings (current US$),wdi,false
+USA,United States,2017,3.721852e+12,,NY.GNS.ICTR.CD,Gross savings (current US$),wdi,false
+USA,United States,2018,3.971706e+12,,NY.GNS.ICTR.CD,Gross savings (current US$),wdi,false
+USA,United States,2019,4.198942e+12,,NY.GNS.ICTR.CD,Gross savings (current US$),wdi,false
+USA,United States,2020,3.924546e+12,,NY.GNS.ICTR.CD,Gross savings (current US$),wdi,false
+USA,United States,2021,4.197241e+12,,NY.GNS.ICTR.CD,Gross savings (current US$),wdi,false
+USA,United States,2022,4.762609e+12,,NY.GNS.ICTR.CD,Gross savings (current US$),wdi,false
+USA,United States,2023,4.757046e+12,,NY.GNS.ICTR.CD,Gross savings (current US$),wdi,false
+USA,United States,2024,4.861125e+12,,NY.GNS.ICTR.CD,Gross savings (current US$),wdi,false
 VEN,Venezuela,1970,2821333333.3333344,,NY.GNS.ICTR.CD,Gross savings (current US$),wdi,false
 VEN,Venezuela,1971,3060522727.272726,,NY.GNS.ICTR.CD,Gross savings (current US$),wdi,false
 VEN,Venezuela,1972,3230909090.909091,,NY.GNS.ICTR.CD,Gross savings (current US$),wdi,false
@@ -453,14 +453,14 @@ VEN,Venezuela,2005,143251252302.90704,,NY.GNS.ICTR.CD,Gross savings (current US$
 VEN,Venezuela,2006,182396350721.9376,,NY.GNS.ICTR.CD,Gross savings (current US$),wdi,false
 VEN,Venezuela,2007,232056087564.04285,,NY.GNS.ICTR.CD,Gross savings (current US$),wdi,false
 VEN,Venezuela,2008,315699843886.972,,NY.GNS.ICTR.CD,Gross savings (current US$),wdi,false
-VEN,Venezuela,2009,326472127389.723,,NY.GNS.ICTR.CD,Gross savings (current US$),wdi,false
-VEN,Venezuela,2010,387441431499.16864,,NY.GNS.ICTR.CD,Gross savings (current US$),wdi,false
-VEN,Venezuela,2011,307692145268.45874,,NY.GNS.ICTR.CD,Gross savings (current US$),wdi,false
-VEN,Venezuela,2012,106120989538.99222,,NY.GNS.ICTR.CD,Gross savings (current US$),wdi,false
-VEN,Venezuela,2013,66356072439.3722,,NY.GNS.ICTR.CD,Gross savings (current US$),wdi,false
-VEN,Venezuela,2014,83927608328.43497,,NY.GNS.ICTR.CD,Gross savings (current US$),wdi,false
-VEN,Venezuela,2015,42995724764.72823,,NY.GNS.ICTR.CD,Gross savings (current US$),wdi,false
-VEN,Venezuela,2016,28489902604.605225,,NY.GNS.ICTR.CD,Gross savings (current US$),wdi,false
+VEN,Venezuela,2009,326502127390,,NY.GNS.ICTR.CD,Gross savings (current US$),wdi,false
+VEN,Venezuela,2010,387494431499,,NY.GNS.ICTR.CD,Gross savings (current US$),wdi,false
+VEN,Venezuela,2011,307772145268,,NY.GNS.ICTR.CD,Gross savings (current US$),wdi,false
+VEN,Venezuela,2012,106166989539,,NY.GNS.ICTR.CD,Gross savings (current US$),wdi,false
+VEN,Venezuela,2013,66427072439.4,,NY.GNS.ICTR.CD,Gross savings (current US$),wdi,false
+VEN,Venezuela,2014,83758608328.4,,NY.GNS.ICTR.CD,Gross savings (current US$),wdi,false
+VEN,Venezuela,2015,43161724764.7,,NY.GNS.ICTR.CD,Gross savings (current US$),wdi,false
+VEN,Venezuela,2016,28690902604.6,,NY.GNS.ICTR.CD,Gross savings (current US$),wdi,false
 ARG,Argentina,1976,34.048706730470904,,NY.GNS.ICTR.ZS,Gross savings (% of GDP),wdi,false
 ARG,Argentina,1977,32.50771111310195,,NY.GNS.ICTR.ZS,Gross savings (% of GDP),wdi,false
 ARG,Argentina,1978,30.138693441559557,,NY.GNS.ICTR.ZS,Gross savings (% of GDP),wdi,false
@@ -506,9 +506,9 @@ ARG,Argentina,2019,13.690795444956821,,NY.GNS.ICTR.ZS,Gross savings (% of GDP),w
 ARG,Argentina,2020,15.012135318938558,,NY.GNS.ICTR.ZS,Gross savings (% of GDP),wdi,false
 ARG,Argentina,2021,19.41289510757576,,NY.GNS.ICTR.ZS,Gross savings (% of GDP),wdi,false
 ARG,Argentina,2022,16.83874144273949,,NY.GNS.ICTR.ZS,Gross savings (% of GDP),wdi,false
-ARG,Argentina,2023,16.23387696465314,,NY.GNS.ICTR.ZS,Gross savings (% of GDP),wdi,false
-ARG,Argentina,2024,16.69711653603773,,NY.GNS.ICTR.ZS,Gross savings (% of GDP),wdi,false
-ARG,Argentina,2025,13.376210057320392,,NY.GNS.ICTR.ZS,Gross savings (% of GDP),wdi,false
+ARG,Argentina,2023,16.2354675344,,NY.GNS.ICTR.ZS,Gross savings (% of GDP),wdi,false
+ARG,Argentina,2024,16.6869574364,,NY.GNS.ICTR.ZS,Gross savings (% of GDP),wdi,false
+ARG,Argentina,2025,13.4258382363,,NY.GNS.ICTR.ZS,Gross savings (% of GDP),wdi,false
 IRN,Iran,1976,39.9826549515227,,NY.GNS.ICTR.ZS,Gross savings (% of GDP),wdi,false
 IRN,Iran,1977,36.2873570598175,,NY.GNS.ICTR.ZS,Gross savings (% of GDP),wdi,false
 IRN,Iran,1978,24.95722413716088,,NY.GNS.ICTR.ZS,Gross savings (% of GDP),wdi,false
@@ -662,8 +662,8 @@ RUS,Russia,2020,25.768498151527773,,NY.GNS.ICTR.ZS,Gross savings (% of GDP),wdi,
 RUS,Russia,2021,29.812532912119632,,NY.GNS.ICTR.ZS,Gross savings (% of GDP),wdi,false
 RUS,Russia,2022,33.39392229184517,,NY.GNS.ICTR.ZS,Gross savings (% of GDP),wdi,false
 RUS,Russia,2023,30.288847108298654,,NY.GNS.ICTR.ZS,Gross savings (% of GDP),wdi,false
-RUS,Russia,2024,30.841114469031012,,NY.GNS.ICTR.ZS,Gross savings (% of GDP),wdi,false
-RUS,Russia,2025,28.640135154364373,,NY.GNS.ICTR.ZS,Gross savings (% of GDP),wdi,false
+RUS,Russia,2024,30.8684897413,,NY.GNS.ICTR.ZS,Gross savings (% of GDP),wdi,false
+RUS,Russia,2025,28.6190424337,,NY.GNS.ICTR.ZS,Gross savings (% of GDP),wdi,false
 SAU,Saudi Arabia,1971,50.165958824781775,,NY.GNS.ICTR.ZS,Gross savings (% of GDP),wdi,false
 SAU,Saudi Arabia,1972,58.50559238920287,,NY.GNS.ICTR.ZS,Gross savings (% of GDP),wdi,false
 SAU,Saudi Arabia,1973,47.115731780369124,,NY.GNS.ICTR.ZS,Gross savings (% of GDP),wdi,false
@@ -769,7 +769,7 @@ ESP,Spain,2021,22.641341990844875,,NY.GNS.ICTR.ZS,Gross savings (% of GDP),wdi,f
 ESP,Spain,2022,23.108186746982316,,NY.GNS.ICTR.ZS,Gross savings (% of GDP),wdi,false
 ESP,Spain,2023,23.850490935783036,,NY.GNS.ICTR.ZS,Gross savings (% of GDP),wdi,false
 ESP,Spain,2024,24.35184572117479,,NY.GNS.ICTR.ZS,Gross savings (% of GDP),wdi,false
-ESP,Spain,2025,24.324531738508973,,NY.GNS.ICTR.ZS,Gross savings (% of GDP),wdi,false
+ESP,Spain,2025,24.3211753518,,NY.GNS.ICTR.ZS,Gross savings (% of GDP),wdi,false
 TUR,Turkey,1974,32.14905203711174,,NY.GNS.ICTR.ZS,Gross savings (% of GDP),wdi,false
 TUR,Turkey,1975,32.78762022959975,,NY.GNS.ICTR.ZS,Gross savings (% of GDP),wdi,false
 TUR,Turkey,1976,34.09912536443149,,NY.GNS.ICTR.ZS,Gross savings (% of GDP),wdi,false
@@ -850,32 +850,32 @@ USA,United States,1995,18.758936975547233,,NY.GNS.ICTR.ZS,Gross savings (% of GD
 USA,United States,1996,19.651122576866793,,NY.GNS.ICTR.ZS,Gross savings (% of GDP),wdi,false
 USA,United States,1997,20.847657933172542,,NY.GNS.ICTR.ZS,Gross savings (% of GDP),wdi,false
 USA,United States,1998,21.390500326774777,,NY.GNS.ICTR.ZS,Gross savings (% of GDP),wdi,false
-USA,United States,1999,20.926103282134303,,NY.GNS.ICTR.ZS,Gross savings (% of GDP),wdi,false
-USA,United States,2000,20.813335190721798,,NY.GNS.ICTR.ZS,Gross savings (% of GDP),wdi,false
-USA,United States,2001,19.657276097770076,,NY.GNS.ICTR.ZS,Gross savings (% of GDP),wdi,false
-USA,United States,2002,18.38085962733647,,NY.GNS.ICTR.ZS,Gross savings (% of GDP),wdi,false
-USA,United States,2003,17.428714828764583,,NY.GNS.ICTR.ZS,Gross savings (% of GDP),wdi,false
-USA,United States,2004,17.73316070234119,,NY.GNS.ICTR.ZS,Gross savings (% of GDP),wdi,false
-USA,United States,2005,18.122458001056355,,NY.GNS.ICTR.ZS,Gross savings (% of GDP),wdi,false
-USA,United States,2006,19.19975436432903,,NY.GNS.ICTR.ZS,Gross savings (% of GDP),wdi,false
-USA,United States,2007,17.42794848885896,,NY.GNS.ICTR.ZS,Gross savings (% of GDP),wdi,false
-USA,United States,2008,15.058806913700346,,NY.GNS.ICTR.ZS,Gross savings (% of GDP),wdi,false
-USA,United States,2009,13.8930493967185,,NY.GNS.ICTR.ZS,Gross savings (% of GDP),wdi,false
-USA,United States,2010,15.383251120624791,,NY.GNS.ICTR.ZS,Gross savings (% of GDP),wdi,false
-USA,United States,2011,16.33732553866951,,NY.GNS.ICTR.ZS,Gross savings (% of GDP),wdi,false
-USA,United States,2012,18.379294412380485,,NY.GNS.ICTR.ZS,Gross savings (% of GDP),wdi,false
-USA,United States,2013,18.5633187946246,,NY.GNS.ICTR.ZS,Gross savings (% of GDP),wdi,false
-USA,United States,2014,19.656661027986036,,NY.GNS.ICTR.ZS,Gross savings (% of GDP),wdi,false
-USA,United States,2015,19.698427205787542,,NY.GNS.ICTR.ZS,Gross savings (% of GDP),wdi,false
-USA,United States,2016,18.55869261399933,,NY.GNS.ICTR.ZS,Gross savings (% of GDP),wdi,false
-USA,United States,2017,18.979056910880843,,NY.GNS.ICTR.ZS,Gross savings (% of GDP),wdi,false
-USA,United States,2018,19.2309245179584,,NY.GNS.ICTR.ZS,Gross savings (% of GDP),wdi,false
-USA,United States,2019,19.429672689605777,,NY.GNS.ICTR.ZS,Gross savings (% of GDP),wdi,false
-USA,United States,2020,18.38410919603817,,NY.GNS.ICTR.ZS,Gross savings (% of GDP),wdi,false
-USA,United States,2021,17.719130502036933,,NY.GNS.ICTR.ZS,Gross savings (% of GDP),wdi,false
-USA,United States,2022,18.290107848076353,,NY.GNS.ICTR.ZS,Gross savings (% of GDP),wdi,false
-USA,United States,2023,17.136253301105437,,NY.GNS.ICTR.ZS,Gross savings (% of GDP),wdi,false
-USA,United States,2024,16.604760875763144,,NY.GNS.ICTR.ZS,Gross savings (% of GDP),wdi,false
+USA,United States,1999,20.9221681432,,NY.GNS.ICTR.ZS,Gross savings (% of GDP),wdi,false
+USA,United States,2000,20.8112378245,,NY.GNS.ICTR.ZS,Gross savings (% of GDP),wdi,false
+USA,United States,2001,19.655754636,,NY.GNS.ICTR.ZS,Gross savings (% of GDP),wdi,false
+USA,United States,2002,18.3798805904,,NY.GNS.ICTR.ZS,Gross savings (% of GDP),wdi,false
+USA,United States,2003,17.427903059,,NY.GNS.ICTR.ZS,Gross savings (% of GDP),wdi,false
+USA,United States,2004,17.7316218877,,NY.GNS.ICTR.ZS,Gross savings (% of GDP),wdi,false
+USA,United States,2005,18.1197277716,,NY.GNS.ICTR.ZS,Gross savings (% of GDP),wdi,false
+USA,United States,2006,19.1957805907,,NY.GNS.ICTR.ZS,Gross savings (% of GDP),wdi,false
+USA,United States,2007,17.422780683,,NY.GNS.ICTR.ZS,Gross savings (% of GDP),wdi,false
+USA,United States,2008,15.05353266,,NY.GNS.ICTR.ZS,Gross savings (% of GDP),wdi,false
+USA,United States,2009,13.8885598471,,NY.GNS.ICTR.ZS,Gross savings (% of GDP),wdi,false
+USA,United States,2010,15.3781212018,,NY.GNS.ICTR.ZS,Gross savings (% of GDP),wdi,false
+USA,United States,2011,16.330319008,,NY.GNS.ICTR.ZS,Gross savings (% of GDP),wdi,false
+USA,United States,2012,18.3712040812,,NY.GNS.ICTR.ZS,Gross savings (% of GDP),wdi,false
+USA,United States,2013,18.5560442075,,NY.GNS.ICTR.ZS,Gross savings (% of GDP),wdi,false
+USA,United States,2014,19.6508568936,,NY.GNS.ICTR.ZS,Gross savings (% of GDP),wdi,false
+USA,United States,2015,19.6937975304,,NY.GNS.ICTR.ZS,Gross savings (% of GDP),wdi,false
+USA,United States,2016,18.5552041639,,NY.GNS.ICTR.ZS,Gross savings (% of GDP),wdi,false
+USA,United States,2017,18.9773232874,,NY.GNS.ICTR.ZS,Gross savings (% of GDP),wdi,false
+USA,United States,2018,19.2273760009,,NY.GNS.ICTR.ZS,Gross savings (% of GDP),wdi,false
+USA,United States,2019,19.4937117403,,NY.GNS.ICTR.ZS,Gross savings (% of GDP),wdi,false
+USA,United States,2020,18.3602077559,,NY.GNS.ICTR.ZS,Gross savings (% of GDP),wdi,false
+USA,United States,2021,17.6907350675,,NY.GNS.ICTR.ZS,Gross savings (% of GDP),wdi,false
+USA,United States,2022,18.2793304863,,NY.GNS.ICTR.ZS,Gross savings (% of GDP),wdi,false
+USA,United States,2023,17.1045901595,,NY.GNS.ICTR.ZS,Gross savings (% of GDP),wdi,false
+USA,United States,2024,16.591995505,,NY.GNS.ICTR.ZS,Gross savings (% of GDP),wdi,false
 VEN,Venezuela,1970,24.40365209034119,,NY.GNS.ICTR.ZS,Gross savings (% of GDP),wdi,false
 VEN,Venezuela,1971,23.566790920704918,,NY.GNS.ICTR.ZS,Gross savings (% of GDP),wdi,false
 VEN,Venezuela,1972,23.11469545705831,,NY.GNS.ICTR.ZS,Gross savings (% of GDP),wdi,false
@@ -915,14 +915,14 @@ VEN,Venezuela,2005,98.44534183437055,,NY.GNS.ICTR.ZS,Gross savings (% of GDP),wd
 VEN,Venezuela,2006,99.41073359317217,,NY.GNS.ICTR.ZS,Gross savings (% of GDP),wdi,false
 VEN,Venezuela,2007,100.7345222760434,,NY.GNS.ICTR.ZS,Gross savings (% of GDP),wdi,false
 VEN,Venezuela,2008,99.91975252270558,,NY.GNS.ICTR.ZS,Gross savings (% of GDP),wdi,false
-VEN,Venezuela,2009,98.99465557591684,,NY.GNS.ICTR.ZS,Gross savings (% of GDP),wdi,false
-VEN,Venezuela,2010,98.5373766947626,,NY.GNS.ICTR.ZS,Gross savings (% of GDP),wdi,false
-VEN,Venezuela,2011,97.22257814581116,,NY.GNS.ICTR.ZS,Gross savings (% of GDP),wdi,false
-VEN,Venezuela,2012,28.538915411104053,,NY.GNS.ICTR.ZS,Gross savings (% of GDP),wdi,false
-VEN,Venezuela,2013,25.668429595520692,,NY.GNS.ICTR.ZS,Gross savings (% of GDP),wdi,false
-VEN,Venezuela,2014,39.065395030731224,,NY.GNS.ICTR.ZS,Gross savings (% of GDP),wdi,false
-VEN,Venezuela,2015,34.327939900368925,,NY.GNS.ICTR.ZS,Gross savings (% of GDP),wdi,false
-VEN,Venezuela,2016,25.223902726379688,,NY.GNS.ICTR.ZS,Gross savings (% of GDP),wdi,false
+VEN,Venezuela,2009,99.0037523392,,NY.GNS.ICTR.ZS,Gross savings (% of GDP),wdi,false
+VEN,Venezuela,2010,98.5508561023,,NY.GNS.ICTR.ZS,Gross savings (% of GDP),wdi,false
+VEN,Venezuela,2011,97.2478560295,,NY.GNS.ICTR.ZS,Gross savings (% of GDP),wdi,false
+VEN,Venezuela,2012,28.5512861034,,NY.GNS.ICTR.ZS,Gross savings (% of GDP),wdi,false
+VEN,Venezuela,2013,25.6958944293,,NY.GNS.ICTR.ZS,Gross savings (% of GDP),wdi,false
+VEN,Venezuela,2014,38.9867313837,,NY.GNS.ICTR.ZS,Gross savings (% of GDP),wdi,false
+VEN,Venezuela,2015,34.460474892,,NY.GNS.ICTR.ZS,Gross savings (% of GDP),wdi,false
+VEN,Venezuela,2016,25.4018606688,,NY.GNS.ICTR.ZS,Gross savings (% of GDP),wdi,false
 ARG,Argentina,1976,34.84510492198184,,NY.GNS.ICTR.CN,Gross savings (current LCU),wdi,false
 ARG,Argentina,1977,92.29101683905802,,NY.GNS.ICTR.CN,Gross savings (current LCU),wdi,false
 ARG,Argentina,1978,213.56610389999975,,NY.GNS.ICTR.CN,Gross savings (current LCU),wdi,false
@@ -968,9 +968,9 @@ ARG,Argentina,2019,2951522489582.234,,NY.GNS.ICTR.CN,Gross savings (current LCU)
 ARG,Argentina,2020,4084774119223.8784,,NY.GNS.ICTR.CN,Gross savings (current LCU),wdi,false
 ARG,Argentina,2021,8972462201537.385,,NY.GNS.ICTR.CN,Gross savings (current LCU),wdi,false
 ARG,Argentina,2022,13944169445291.469,,NY.GNS.ICTR.CN,Gross savings (current LCU),wdi,false
-ARG,Argentina,2023,31235318254840.04,,NY.GNS.ICTR.CN,Gross savings (current LCU),wdi,false
-ARG,Argentina,2024,97496068962409.8,,NY.GNS.ICTR.CN,Gross savings (current LCU),wdi,false
-ARG,Argentina,2025,113379815944546.66,,NY.GNS.ICTR.CN,Gross savings (current LCU),wdi,false
+ARG,Argentina,2023,3.12383786423e+13,,NY.GNS.ICTR.CN,Gross savings (current LCU),wdi,false
+ARG,Argentina,2024,9.7436749003e+13,,NY.GNS.ICTR.CN,Gross savings (current LCU),wdi,false
+ARG,Argentina,2025,1.13800475741e+14,,NY.GNS.ICTR.CN,Gross savings (current LCU),wdi,false
 IRN,Iran,1976,1919279484473.9702,,NY.GNS.ICTR.CN,Gross savings (current LCU),wdi,false
 IRN,Iran,1977,2064270193934.5503,,NY.GNS.ICTR.CN,Gross savings (current LCU),wdi,false
 IRN,Iran,1978,1371811126739.3003,,NY.GNS.ICTR.CN,Gross savings (current LCU),wdi,false
@@ -1124,8 +1124,8 @@ RUS,Russia,2020,27741875508469.92,,NY.GNS.ICTR.CN,Gross savings (current LCU),wd
 RUS,Russia,2021,40165670560171,,NY.GNS.ICTR.CN,Gross savings (current LCU),wdi,false
 RUS,Russia,2022,52428923442685.82,,NY.GNS.ICTR.CN,Gross savings (current LCU),wdi,false
 RUS,Russia,2023,52783079236675.08,,NY.GNS.ICTR.CN,Gross savings (current LCU),wdi,false
-RUS,Russia,2024,62397884581341,,NY.GNS.ICTR.CN,Gross savings (current LCU),wdi,false
-RUS,Russia,2025,61364646703887,,NY.GNS.ICTR.CN,Gross savings (current LCU),wdi,false
+RUS,Russia,2024,6.24532703581e+13,,NY.GNS.ICTR.CN,Gross savings (current LCU),wdi,false
+RUS,Russia,2025,6.13194532247e+13,,NY.GNS.ICTR.CN,Gross savings (current LCU),wdi,false
 SAU,Saudi Arabia,1971,16172000146.344902,,NY.GNS.ICTR.CN,Gross savings (current LCU),wdi,false
 SAU,Saudi Arabia,1972,23435000087.4191,,NY.GNS.ICTR.CN,Gross savings (current LCU),wdi,false
 SAU,Saudi Arabia,1973,26104000035.59571,,NY.GNS.ICTR.CN,Gross savings (current LCU),wdi,false
@@ -1231,7 +1231,7 @@ ESP,Spain,2021,279727893547.9708,,NY.GNS.ICTR.CN,Gross savings (current LCU),wdi
 ESP,Spain,2022,317936991422.6333,,NY.GNS.ICTR.CN,Gross savings (current LCU),wdi,false
 ESP,Spain,2023,357223351544.69336,,NY.GNS.ICTR.CN,Gross savings (current LCU),wdi,false
 ESP,Spain,2024,388248781886.40607,,NY.GNS.ICTR.CN,Gross savings (current LCU),wdi,false
-ESP,Spain,2025,410391823716.8889,,NY.GNS.ICTR.CN,Gross savings (current LCU),wdi,false
+ESP,Spain,2025,410335196372,,NY.GNS.ICTR.CN,Gross savings (current LCU),wdi,false
 TUR,Turkey,1974,159395,,NY.GNS.ICTR.CN,Gross savings (current LCU),wdi,false
 TUR,Turkey,1975,211349,,NY.GNS.ICTR.CN,Gross savings (current LCU),wdi,false
 TUR,Turkey,1976,280704,,NY.GNS.ICTR.CN,Gross savings (current LCU),wdi,false
@@ -1312,32 +1312,32 @@ USA,United States,1995,1433135700000,,NY.GNS.ICTR.CN,Gross savings (current LCU)
 USA,United States,1996,1586459100000,,NY.GNS.ICTR.CN,Gross savings (current LCU),wdi,false
 USA,United States,1997,1788218700000,,NY.GNS.ICTR.CN,Gross savings (current LCU),wdi,false
 USA,United States,1998,1938581900000,,NY.GNS.ICTR.CN,Gross savings (current LCU),wdi,false
-USA,United States,1999,2015429000000,,NY.GNS.ICTR.CN,Gross savings (current LCU),wdi,false
-USA,United States,2000,2133565000000,,NY.GNS.ICTR.CN,Gross savings (current LCU),wdi,false
-USA,United States,2001,2080119000000,,NY.GNS.ICTR.CN,Gross savings (current LCU),wdi,false
-USA,United States,2002,2008864000000,,NY.GNS.ICTR.CN,Gross savings (current LCU),wdi,false
-USA,United States,2003,1996712000000,,NY.GNS.ICTR.CN,Gross savings (current LCU),wdi,false
-USA,United States,2004,2166495000000,,NY.GNS.ICTR.CN,Gross savings (current LCU),wdi,false
-USA,United States,2005,2363023000000,,NY.GNS.ICTR.CN,Gross savings (current LCU),wdi,false
-USA,United States,2006,2652558000000,,NY.GNS.ICTR.CN,Gross savings (current LCU),wdi,false
-USA,United States,2007,2522561000000,,NY.GNS.ICTR.CN,Gross savings (current LCU),wdi,false
-USA,United States,2008,2224165000000,,NY.GNS.ICTR.CN,Gross savings (current LCU),wdi,false
-USA,United States,2009,2011445000000,,NY.GNS.ICTR.CN,Gross savings (current LCU),wdi,false
-USA,United States,2010,2315021000000,,NY.GNS.ICTR.CN,Gross savings (current LCU),wdi,false
-USA,United States,2011,2548579000000,,NY.GNS.ICTR.CN,Gross savings (current LCU),wdi,false
-USA,United States,2012,2987365000000,,NY.GNS.ICTR.CN,Gross savings (current LCU),wdi,false
-USA,United States,2013,3133615000000,,NY.GNS.ICTR.CN,Gross savings (current LCU),wdi,false
-USA,United States,2014,3461172000000,,NY.GNS.ICTR.CN,Gross savings (current LCU),wdi,false
-USA,United States,2015,3603831000000,,NY.GNS.ICTR.CN,Gross savings (current LCU),wdi,false
-USA,United States,2016,3489946000000,,NY.GNS.ICTR.CN,Gross savings (current LCU),wdi,false
-USA,United States,2017,3722192000000,,NY.GNS.ICTR.CN,Gross savings (current LCU),wdi,false
-USA,United States,2018,3972439000000,,NY.GNS.ICTR.CN,Gross savings (current LCU),wdi,false
-USA,United States,2019,4185148000000,,NY.GNS.ICTR.CN,Gross savings (current LCU),wdi,false
-USA,United States,2020,3929655000000,,NY.GNS.ICTR.CN,Gross savings (current LCU),wdi,false
-USA,United States,2021,4203978000000,,NY.GNS.ICTR.CN,Gross savings (current LCU),wdi,false
-USA,United States,2022,4765417000000,,NY.GNS.ICTR.CN,Gross savings (current LCU),wdi,false
-USA,United States,2023,4765852000000,,NY.GNS.ICTR.CN,Gross savings (current LCU),wdi,false
-USA,United States,2024,4864865000000,,NY.GNS.ICTR.CN,Gross savings (current LCU),wdi,false
+USA,United States,1999,2.01505e+12,,NY.GNS.ICTR.CN,Gross savings (current LCU),wdi,false
+USA,United States,2000,2.13335e+12,,NY.GNS.ICTR.CN,Gross savings (current LCU),wdi,false
+USA,United States,2001,2.079958e+12,,NY.GNS.ICTR.CN,Gross savings (current LCU),wdi,false
+USA,United States,2002,2.008757e+12,,NY.GNS.ICTR.CN,Gross savings (current LCU),wdi,false
+USA,United States,2003,1.996619e+12,,NY.GNS.ICTR.CN,Gross savings (current LCU),wdi,false
+USA,United States,2004,2.166307e+12,,NY.GNS.ICTR.CN,Gross savings (current LCU),wdi,false
+USA,United States,2005,2.362667e+12,,NY.GNS.ICTR.CN,Gross savings (current LCU),wdi,false
+USA,United States,2006,2.652009e+12,,NY.GNS.ICTR.CN,Gross savings (current LCU),wdi,false
+USA,United States,2007,2.521813e+12,,NY.GNS.ICTR.CN,Gross savings (current LCU),wdi,false
+USA,United States,2008,2.223386e+12,,NY.GNS.ICTR.CN,Gross savings (current LCU),wdi,false
+USA,United States,2009,2.010795e+12,,NY.GNS.ICTR.CN,Gross savings (current LCU),wdi,false
+USA,United States,2010,2.314249e+12,,NY.GNS.ICTR.CN,Gross savings (current LCU),wdi,false
+USA,United States,2011,2.547486e+12,,NY.GNS.ICTR.CN,Gross savings (current LCU),wdi,false
+USA,United States,2012,2.98605e+12,,NY.GNS.ICTR.CN,Gross savings (current LCU),wdi,false
+USA,United States,2013,3.132387e+12,,NY.GNS.ICTR.CN,Gross savings (current LCU),wdi,false
+USA,United States,2014,3.46015e+12,,NY.GNS.ICTR.CN,Gross savings (current LCU),wdi,false
+USA,United States,2015,3.602984e+12,,NY.GNS.ICTR.CN,Gross savings (current LCU),wdi,false
+USA,United States,2016,3.48929e+12,,NY.GNS.ICTR.CN,Gross savings (current LCU),wdi,false
+USA,United States,2017,3.721852e+12,,NY.GNS.ICTR.CN,Gross savings (current LCU),wdi,false
+USA,United States,2018,3.971706e+12,,NY.GNS.ICTR.CN,Gross savings (current LCU),wdi,false
+USA,United States,2019,4.198942e+12,,NY.GNS.ICTR.CN,Gross savings (current LCU),wdi,false
+USA,United States,2020,3.924546e+12,,NY.GNS.ICTR.CN,Gross savings (current LCU),wdi,false
+USA,United States,2021,4.197241e+12,,NY.GNS.ICTR.CN,Gross savings (current LCU),wdi,false
+USA,United States,2022,4.762609e+12,,NY.GNS.ICTR.CN,Gross savings (current LCU),wdi,false
+USA,United States,2023,4.757046e+12,,NY.GNS.ICTR.CN,Gross savings (current LCU),wdi,false
+USA,United States,2024,4.861125e+12,,NY.GNS.ICTR.CN,Gross savings (current LCU),wdi,false
 VEN,Venezuela,1970,0.00012696000000000004,,NY.GNS.ICTR.CN,Gross savings (current LCU),wdi,false
 VEN,Venezuela,1971,0.00013466299999999995,,NY.GNS.ICTR.CN,Gross savings (current LCU),wdi,false
 VEN,Venezuela,1972,0.00014216,,NY.GNS.ICTR.CN,Gross savings (current LCU),wdi,false
@@ -1377,14 +1377,14 @@ VEN,Venezuela,2005,2.993593045,,NY.GNS.ICTR.CN,Gross savings (current LCU),wdi,f
 VEN,Venezuela,2006,3.91604965,,NY.GNS.ICTR.CN,Gross savings (current LCU),wdi,false
 VEN,Venezuela,2007,4.9822442,,NY.GNS.ICTR.CN,Gross savings (current LCU),wdi,false
 VEN,Venezuela,2008,6.770498852,,NY.GNS.ICTR.CN,Gross savings (current LCU),wdi,false
-VEN,Venezuela,2009,7.001521244,,NY.GNS.ICTR.CN,Gross savings (current LCU),wdi,false
-VEN,Venezuela,2010,10.01962286,,NY.GNS.ICTR.CN,Gross savings (current LCU),wdi,false
-VEN,Venezuela,2011,13.197839187000001,,NY.GNS.ICTR.CN,Gross savings (current LCU),wdi,false
-VEN,Venezuela,2012,4.937232366121002,,NY.GNS.ICTR.CN,Gross savings (current LCU),wdi,false
-VEN,Venezuela,2013,6.263096821307048,,NY.GNS.ICTR.CN,Gross savings (current LCU),wdi,false
-VEN,Venezuela,2014,18.79045500978172,,NY.GNS.ICTR.CN,Gross savings (current LCU),wdi,false
-VEN,Venezuela,2015,36.38761629439106,,NY.GNS.ICTR.CN,Gross savings (current LCU),wdi,false
-VEN,Venezuela,2016,90.55381078770307,,NY.GNS.ICTR.CN,Gross savings (current LCU),wdi,false
+VEN,Venezuela,2009,7.002164624,,NY.GNS.ICTR.CN,Gross savings (current LCU),wdi,false
+VEN,Venezuela,2010,10.020993493,,NY.GNS.ICTR.CN,Gross savings (current LCU),wdi,false
+VEN,Venezuela,2011,13.201270627,,NY.GNS.ICTR.CN,Gross savings (current LCU),wdi,false
+VEN,Venezuela,2012,4.93937249589,,NY.GNS.ICTR.CN,Gross savings (current LCU),wdi,false
+VEN,Venezuela,2013,6.26979824075,,NY.GNS.ICTR.CN,Gross savings (current LCU),wdi,false
+VEN,Venezuela,2014,18.7526177955,,NY.GNS.ICTR.CN,Gross savings (current LCU),wdi,false
+VEN,Venezuela,2015,36.5281033856,,NY.GNS.ICTR.CN,Gross savings (current LCU),wdi,false
+VEN,Venezuela,2016,91.1926798011,,NY.GNS.ICTR.CN,Gross savings (current LCU),wdi,false
 ARG,Argentina,1976,69775917197.6119,constant 2015 US$ (computed),NY.GNS.ICTR.COMPUTED_REAL_2015USD,"Gross savings (current US$) (computed real, 2015 US$)",wdi,true
 ARG,Argentina,1977,77986150389.3359,constant 2015 US$ (computed),NY.GNS.ICTR.COMPUTED_REAL_2015USD,"Gross savings (current US$) (computed real, 2015 US$)",wdi,true
 ARG,Argentina,1978,80344329030.6088,constant 2015 US$ (computed),NY.GNS.ICTR.COMPUTED_REAL_2015USD,"Gross savings (current US$) (computed real, 2015 US$)",wdi,true
@@ -1892,3 +1892,23 @@ IRQ,Iraq,2021,123184381543033,,NY.GNS.ICTR.CN,Gross savings (current LCU),wdi,
 IRQ,Iraq,2022,227253939800000,,NY.GNS.ICTR.CN,Gross savings (current LCU),wdi,
 IRQ,Iraq,2023,145268404925000,,NY.GNS.ICTR.CN,Gross savings (current LCU),wdi,
 IRQ,Iraq,2024,116374956200000,,NY.GNS.ICTR.CN,Gross savings (current LCU),wdi,
+TUR,Turkey,2025,478249942513,,NY.GNS.ICTR.CD,Gross savings (current US$),wdi,false
+VEN,Venezuela,2025,12788707102.2,,NY.GNS.ICTR.CD,Gross savings (current US$),wdi,false
+VEN,Venezuela,2024,18839218435.4,,NY.GNS.ICTR.CD,Gross savings (current US$),wdi,false
+VEN,Venezuela,2023,17843992002.7,,NY.GNS.ICTR.CD,Gross savings (current US$),wdi,false
+VEN,Venezuela,2022,12403863406.6,,NY.GNS.ICTR.CD,Gross savings (current US$),wdi,false
+VEN,Venezuela,2021,8450532678.93,,NY.GNS.ICTR.CD,Gross savings (current US$),wdi,false
+VEN,Venezuela,2019,30536730363,,NY.GNS.ICTR.CD,Gross savings (current US$),wdi,false
+VEN,Venezuela,2018,29525264943.5,,NY.GNS.ICTR.CD,Gross savings (current US$),wdi,false
+VEN,Venezuela,2017,26836474017.8,,NY.GNS.ICTR.CD,Gross savings (current US$),wdi,false
+TUR,Turkey,2025,29.9412740093,,NY.GNS.ICTR.ZS,Gross savings (% of GDP),wdi,false
+VEN,Venezuela,2025,12.8321768513,,NY.GNS.ICTR.ZS,Gross savings (% of GDP),wdi,false
+VEN,Venezuela,2024,15.6256331575,,NY.GNS.ICTR.ZS,Gross savings (% of GDP),wdi,false
+VEN,Venezuela,2023,17.429602985,,NY.GNS.ICTR.ZS,Gross savings (% of GDP),wdi,false
+VEN,Venezuela,2022,13.9348504456,,NY.GNS.ICTR.ZS,Gross savings (% of GDP),wdi,false
+VEN,Venezuela,2021,14.9263070898,,NY.GNS.ICTR.ZS,Gross savings (% of GDP),wdi,false
+VEN,Venezuela,2020,12.4290101488,,NY.GNS.ICTR.ZS,Gross savings (% of GDP),wdi,false
+VEN,Venezuela,2019,41.8230266193,,NY.GNS.ICTR.ZS,Gross savings (% of GDP),wdi,false
+VEN,Venezuela,2018,28.9500063361,,NY.GNS.ICTR.ZS,Gross savings (% of GDP),wdi,false
+VEN,Venezuela,2017,23.1563557908,,NY.GNS.ICTR.ZS,Gross savings (% of GDP),wdi,false
+TUR,Turkey,2025,1.88692620959e+13,,NY.GNS.ICTR.CN,Gross savings (current LCU),wdi,false

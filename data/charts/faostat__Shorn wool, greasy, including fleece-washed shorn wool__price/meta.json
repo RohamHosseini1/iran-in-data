@@ -3,7 +3,7 @@
   "title": "Shorn wool, greasy, including fleece-washed shorn wool, Producer Price",
   "category": "Agriculture Prices",
   "sources": "faostat-pp+pa",
-  "n_rows": 1467,
+  "n_rows": 1559,
   "year_range": [
     "1966",
     "2025"
@@ -35,7 +35,7 @@
   "category_fa": "قیمت‌های کشاورزی",
   "title_fa": "قیمت تولیدکننده پشم چیده‌شده چرب، شامل پشم شسته‌شده",
   "last_updated": "2025",
-  "data_sha256": "9d08e6ed2358f38623fcd6dca2b2288d8a191c136b9ecb41be189d41d079ef41",
+  "data_sha256": "a5544fddbbc11d7feb249d82fe4432c94ad964f704c76e2df19dfeffae3c2cf5",
   "update_cadence": "annually",
   "source": "faostat-pp+pa",
   "method": "Nominal figures are the source figures. Constant 2015 US$ (World Bank) is local prices converted at the 2015 exchange rate. US$ adjusted with US CPI-U, base 2015, multiplies a nominal dollar amount by (CPI-U 2015 / CPI-U of that year); CPI-U is the BLS annual average of FRED CPIAUCSL, rebased to 2015=100. Rial and toman series for Iran, when a real series is offered, use the Iranian CPI in data/processed/deflators_annual.json, base 2015. A real series is not a substitute for the nominal series.",

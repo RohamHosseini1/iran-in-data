@@ -32,7 +32,7 @@
   "category_fa": "انرژی",
   "title_fa": "تولید برق از منابع تجدیدپذیر (به استثنای برق‌آبی)",
   "last_updated": "2021",
-  "data_sha256": "4cadc635d494a252d0680ad768c18362cc45098b5aca92caa612b9ba22ea9938",
+  "data_sha256": "2ce01055c087df0d81ca7d1d4974a3424a35f9ed5b3e1f72e05cdde258e9a259",
   "update_cadence": "quarterly",
   "source": "wdi",
   "method": "Nominal figures are the source figures. Constant 2015 US$ (World Bank) is local prices converted at the 2015 exchange rate. US$ adjusted with US CPI-U, base 2015, multiplies a nominal dollar amount by (CPI-U 2015 / CPI-U of that year); CPI-U is the BLS annual average of FRED CPIAUCSL, rebased to 2015=100. Rial and toman series for Iran, when a real series is offered, use the Iranian CPI in data/processed/deflators_annual.json, base 2015. A real series is not a substitute for the nominal series.",

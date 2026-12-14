@@ -3,7 +3,7 @@
   "title": "Raw milk of buffalo, Producer Price",
   "category": "Agriculture Prices",
   "sources": "faostat-pp+pa",
-  "n_rows": 524,
+  "n_rows": 530,
   "year_range": [
     "1966",
     "2025"
@@ -30,7 +30,7 @@
   "category_fa": "قیمت‌های کشاورزی",
   "title_fa": "قیمت تولیدکننده شیر خام گاومیش",
   "last_updated": "2025",
-  "data_sha256": "d36ecc9a2489df306de482225df619f4aadfb4dba75896e3c90c361e353680d0",
+  "data_sha256": "c5fe53ad4b816de21acf2240774a52f22a9efb4d7bc8d1f65ec4a3da2cb21101",
   "update_cadence": "annually",
   "source": "faostat-pp+pa",
   "method": "Nominal figures are the source figures. Constant 2015 US$ (World Bank) is local prices converted at the 2015 exchange rate. US$ adjusted with US CPI-U, base 2015, multiplies a nominal dollar amount by (CPI-U 2015 / CPI-U of that year); CPI-U is the BLS annual average of FRED CPIAUCSL, rebased to 2015=100. Rial and toman series for Iran, when a real series is offered, use the Iranian CPI in data/processed/deflators_annual.json, base 2015. A real series is not a substitute for the nominal series.",

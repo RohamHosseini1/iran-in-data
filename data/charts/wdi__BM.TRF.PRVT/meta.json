@@ -3,7 +3,7 @@
   "title": "Secondary income, other sectors, payments",
   "category": "Balance of Payments (Payments)",
   "sources": "wdi",
-  "n_rows": 867,
+  "n_rows": 878,
   "year_range": [
     "1970",
     "2025"
@@ -38,7 +38,7 @@
   "category_fa": "تراز پرداخت‌ها (پرداخت‌ها)",
   "title_fa": "پرداخت‌های درآمد ثانویه، سایر بخش‌ها",
   "last_updated": "2025",
-  "data_sha256": "c5c8c9be914c2c1eff6852422752c77108c212b3a673c0c3380602583d88c471",
+  "data_sha256": "a3acc867196968fe91195b3443d9dccbdb231cd70a752de8eb6172503191a69a",
   "update_cadence": "quarterly",
   "source": "wdi",
   "method": "Nominal figures are the source figures. Constant 2015 US$ (World Bank) is local prices converted at the 2015 exchange rate. US$ adjusted with US CPI-U, base 2015, multiplies a nominal dollar amount by (CPI-U 2015 / CPI-U of that year); CPI-U is the BLS annual average of FRED CPIAUCSL, rebased to 2015=100. Rial and toman series for Iran, when a real series is offered, use the Iranian CPI in data/processed/deflators_annual.json, base 2015. A real series is not a substitute for the nominal series.",

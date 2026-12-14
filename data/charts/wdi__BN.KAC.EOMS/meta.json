@@ -3,7 +3,7 @@
   "title": "Net errors and omissions",
   "category": "Balance of Payments (Net)",
   "sources": "wdi",
-  "n_rows": 930,
+  "n_rows": 934,
   "year_range": [
     "1970",
     "2025"
@@ -38,7 +38,7 @@
   "category_fa": "تراز پرداخت‌ها (خالص)",
   "title_fa": "خالص خطاها و اشتباهات آماری",
   "last_updated": "2025",
-  "data_sha256": "b1e69e05d6a3b1f86c2aad583700522889810e5e3aa97d8810720f142ca19c99",
+  "data_sha256": "c9c4e44652503001188e7a9258bf587a4081bb77aab350a3e3a364877e455190",
   "update_cadence": "quarterly",
   "source": "wdi",
   "method": "Nominal figures are the source figures. Constant 2015 US$ (World Bank) is local prices converted at the 2015 exchange rate. US$ adjusted with US CPI-U, base 2015, multiplies a nominal dollar amount by (CPI-U 2015 / CPI-U of that year); CPI-U is the BLS annual average of FRED CPIAUCSL, rebased to 2015=100. Rial and toman series for Iran, when a real series is offered, use the Iranian CPI in data/processed/deflators_annual.json, base 2015. A real series is not a substitute for the nominal series.",

@@ -3,7 +3,7 @@
   "title": "Employment to population ratio, 15+, total (%) (national estimate)",
   "category": "Labor & Employment",
   "sources": "wdi",
-  "n_rows": 363,
+  "n_rows": 383,
   "year_range": [
     "1960",
     "2025"
@@ -32,7 +32,7 @@
   "category_fa": "نیروی کار و اشتغال",
   "title_fa": "نسبت اشتغال به جمعیت، 15 سال به بالا، کل (درصد) (برآورد ملی)",
   "last_updated": "2025",
-  "data_sha256": "637f1302e5e45c0806dc958238ab8e81b977657d6507262ec20ad4d9166b372e",
+  "data_sha256": "de26143d0758c66ece2408f4394ac0f78b636517d3ad63dc883f5f783e3290dd",
   "update_cadence": "quarterly",
   "source": "wdi",
   "method": "Nominal figures are the source figures. Constant 2015 US$ (World Bank) is local prices converted at the 2015 exchange rate. US$ adjusted with US CPI-U, base 2015, multiplies a nominal dollar amount by (CPI-U 2015 / CPI-U of that year); CPI-U is the BLS annual average of FRED CPIAUCSL, rebased to 2015=100. Rial and toman series for Iran, when a real series is offered, use the Iranian CPI in data/processed/deflators_annual.json, base 2015. A real series is not a substitute for the nominal series.",

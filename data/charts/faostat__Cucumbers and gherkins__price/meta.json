@@ -3,7 +3,7 @@
   "title": "Cucumbers and gherkins, Producer Price",
   "category": "Agriculture Prices",
   "sources": "faostat-pp+pa",
-  "n_rows": 1923,
+  "n_rows": 2025,
   "year_range": [
     "1966",
     "2025"
@@ -37,7 +37,7 @@
   "category_fa": "قیمت‌های کشاورزی",
   "title_fa": "قیمت تولیدکننده خیار و خیارترشی",
   "last_updated": "2025",
-  "data_sha256": "76361840e5b996ae7e19d425bbfac2ab8f89667a6e95fcdcd25abc1311ffb0fb",
+  "data_sha256": "896600f94195af5ec78bada5991adfb423a2d784a1c9a765dd9fc11bb8566c79",
   "update_cadence": "annually",
   "source": "faostat-pp+pa",
   "method": "Nominal figures are the source figures. Constant 2015 US$ (World Bank) is local prices converted at the 2015 exchange rate. US$ adjusted with US CPI-U, base 2015, multiplies a nominal dollar amount by (CPI-U 2015 / CPI-U of that year); CPI-U is the BLS annual average of FRED CPIAUCSL, rebased to 2015=100. Rial and toman series for Iran, when a real series is offered, use the Iranian CPI in data/processed/deflators_annual.json, base 2015. A real series is not a substitute for the nominal series.",

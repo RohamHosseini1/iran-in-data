@@ -3,7 +3,7 @@
   "title": "Insurance and financial services (% of commercial service exports)",
   "category": "Trade (Exports)",
   "sources": "wdi",
-  "n_rows": 426,
+  "n_rows": 437,
   "year_range": [
     "1970",
     "2025"
@@ -32,7 +32,7 @@
   "category_fa": "تجارت (صادرات)",
   "title_fa": "خدمات بیمه و مالی (درصد از صادرات خدمات تجاری)",
   "last_updated": "2025",
-  "data_sha256": "75b7cad93c7aac38e8055347ab885f5c749195b8d46124f514eefb5ec11c31a4",
+  "data_sha256": "0106e75fa7fa614fc822d30917c7739fafe49e6c2ccc28eed7925bddb385bee4",
   "update_cadence": "quarterly",
   "source": "wdi",
   "method": "Nominal figures are the source figures. Constant 2015 US$ (World Bank) is local prices converted at the 2015 exchange rate. US$ adjusted with US CPI-U, base 2015, multiplies a nominal dollar amount by (CPI-U 2015 / CPI-U of that year); CPI-U is the BLS annual average of FRED CPIAUCSL, rebased to 2015=100. Rial and toman series for Iran, when a real series is offered, use the Iranian CPI in data/processed/deflators_annual.json, base 2015. A real series is not a substitute for the nominal series.",

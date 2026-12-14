@@ -3,7 +3,7 @@
   "title": "Net ODA received (% of imports of goods, services and primary income)",
   "category": "External Debt",
   "sources": "wdi",
-  "n_rows": 250,
+  "n_rows": 252,
   "year_range": [
     "1970",
     "2023"
@@ -28,7 +28,7 @@
   "category_fa": "بدهی خارجی",
   "title_fa": "کمک توسعه رسمی خالص دریافتی (درصد از واردات کالا، خدمات و درآمد اولیه)",
   "last_updated": "2023",
-  "data_sha256": "44720b74943844d85f7f778492cfdcec0cabe63d00532a1905834807e6c7d462",
+  "data_sha256": "1678f5f14330c36ed4b80848b9797cabc860c67101e2bacdaeb1e8fc1cc66377",
   "update_cadence": "quarterly",
   "source": "wdi",
   "method": "Nominal figures are the source figures. Constant 2015 US$ (World Bank) is local prices converted at the 2015 exchange rate. US$ adjusted with US CPI-U, base 2015, multiplies a nominal dollar amount by (CPI-U 2015 / CPI-U of that year); CPI-U is the BLS annual average of FRED CPIAUCSL, rebased to 2015=100. Rial and toman series for Iran, when a real series is offered, use the Iranian CPI in data/processed/deflators_annual.json, base 2015. A real series is not a substitute for the nominal series.",

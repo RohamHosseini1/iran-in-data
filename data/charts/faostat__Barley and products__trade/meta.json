@@ -3,10 +3,10 @@
   "title": "Barley and products, Imports and Exports",
   "category": "Agriculture Trade",
   "sources": "faostat-fbs+fbsh",
-  "n_rows": 943,
+  "n_rows": 974,
   "year_range": [
     "1961",
-    "2023"
+    "2024"
   ],
   "countries": [
     "ARG",
@@ -37,8 +37,8 @@
   ],
   "category_fa": "تجارت کشاورزی",
   "title_fa": "صادرات و واردات جو و فرآورده‌های آن",
-  "last_updated": "2023",
-  "data_sha256": "d8fc8c6f793242ca7ff1bd5e01d72c2ad755377a039059b88b4e84e57805d58a",
+  "last_updated": "2024",
+  "data_sha256": "003199e802aa634a8272d1156aa3b3f7ed2578836732ddb0b3a83b5b2345e6ef",
   "update_cadence": "annually",
   "source": "faostat-fbs+fbsh",
   "method": "Nominal figures are the source figures. Constant 2015 US$ (World Bank) is local prices converted at the 2015 exchange rate. US$ adjusted with US CPI-U, base 2015, multiplies a nominal dollar amount by (CPI-U 2015 / CPI-U of that year); CPI-U is the BLS annual average of FRED CPIAUCSL, rebased to 2015=100. Rial and toman series for Iran, when a real series is offered, use the Iranian CPI in data/processed/deflators_annual.json, base 2015. A real series is not a substitute for the nominal series.",

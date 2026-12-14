@@ -3,10 +3,10 @@
   "title": "Barley and products, Food Consumption",
   "category": "Food Consumption",
   "sources": "faostat-fbs+fbsh",
-  "n_rows": 1264,
+  "n_rows": 1281,
   "year_range": [
     "1961",
-    "2023"
+    "2024"
   ],
   "countries": [
     "ARG",
@@ -37,8 +37,8 @@
   ],
   "category_fa": "مصرف مواد غذایی",
   "title_fa": "مصرف سرانه جو و فرآورده‌های آن",
-  "last_updated": "2023",
-  "data_sha256": "2229b6b58836534831bdf7c7260957f13f48bf824db6937c0f352d15e49b3218",
+  "last_updated": "2024",
+  "data_sha256": "54c994f27287c8ed95b957bd6cb76c3d2e44dff3b85912cb466704dc159de23d",
   "update_cadence": "annually",
   "source": "faostat-fbs+fbsh",
   "method": "Nominal figures are the source figures. Constant 2015 US$ (World Bank) is local prices converted at the 2015 exchange rate. US$ adjusted with US CPI-U, base 2015, multiplies a nominal dollar amount by (CPI-U 2015 / CPI-U of that year); CPI-U is the BLS annual average of FRED CPIAUCSL, rebased to 2015=100. Rial and toman series for Iran, when a real series is offered, use the Iranian CPI in data/processed/deflators_annual.json, base 2015. A real series is not a substitute for the nominal series.",

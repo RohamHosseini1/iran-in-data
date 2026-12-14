@@ -364,7 +364,7 @@ TUR,Turkey,2016,-9180000000,,BN.GSR.FCTY.CD,"Net primary income (BoP, current US
 TUR,Turkey,2017,-10730000000,,BN.GSR.FCTY.CD,"Net primary income (BoP, current US$)",wdi,false
 TUR,Turkey,2018,-11074000000,,BN.GSR.FCTY.CD,"Net primary income (BoP, current US$)",wdi,false
 TUR,Turkey,2019,-11843000000,,BN.GSR.FCTY.CD,"Net primary income (BoP, current US$)",wdi,false
-TUR,Turkey,2020,-8604000000,,BN.GSR.FCTY.CD,"Net primary income (BoP, current US$)",wdi,false
+TUR,Turkey,2020,-8646000000,,BN.GSR.FCTY.CD,"Net primary income (BoP, current US$)",wdi,false
 TUR,Turkey,2021,-10688000000,,BN.GSR.FCTY.CD,"Net primary income (BoP, current US$)",wdi,false
 TUR,Turkey,2022,-8816000000,,BN.GSR.FCTY.CD,"Net primary income (BoP, current US$)",wdi,false
 TUR,Turkey,2023,-11420000000,,BN.GSR.FCTY.CD,"Net primary income (BoP, current US$)",wdi,false
@@ -411,9 +411,9 @@ USA,United States,2008,112019000000,,BN.GSR.FCTY.CD,"Net primary income (BoP, cu
 USA,United States,2009,115540000000,,BN.GSR.FCTY.CD,"Net primary income (BoP, current US$)",wdi,false
 USA,United States,2010,169911000000,,BN.GSR.FCTY.CD,"Net primary income (BoP, current US$)",wdi,false
 USA,United States,2011,202431000000,,BN.GSR.FCTY.CD,"Net primary income (BoP, current US$)",wdi,false
-USA,United States,2012,197928000000,,BN.GSR.FCTY.CD,"Net primary income (BoP, current US$)",wdi,false
-USA,United States,2013,195517000000,,BN.GSR.FCTY.CD,"Net primary income (BoP, current US$)",wdi,false
-USA,United States,2014,200311000000,,BN.GSR.FCTY.CD,"Net primary income (BoP, current US$)",wdi,false
+USA,United States,2012,197860000000,,BN.GSR.FCTY.CD,"Net primary income (BoP, current US$)",wdi,false
+USA,United States,2013,195457000000,,BN.GSR.FCTY.CD,"Net primary income (BoP, current US$)",wdi,false
+USA,United States,2014,200242000000,,BN.GSR.FCTY.CD,"Net primary income (BoP, current US$)",wdi,false
 USA,United States,2015,185207000000,,BN.GSR.FCTY.CD,"Net primary income (BoP, current US$)",wdi,false
 USA,United States,2016,196442000000,,BN.GSR.FCTY.CD,"Net primary income (BoP, current US$)",wdi,false
 USA,United States,2017,257939000000,,BN.GSR.FCTY.CD,"Net primary income (BoP, current US$)",wdi,false
@@ -464,13 +464,13 @@ VEN,Venezuela,2005,-2202000000,,BN.GSR.FCTY.CD,"Net primary income (BoP, current
 VEN,Venezuela,2006,-1045000000,,BN.GSR.FCTY.CD,"Net primary income (BoP, current US$)",wdi,false
 VEN,Venezuela,2007,515000000,,BN.GSR.FCTY.CD,"Net primary income (BoP, current US$)",wdi,false
 VEN,Venezuela,2008,-1567000000,,BN.GSR.FCTY.CD,"Net primary income (BoP, current US$)",wdi,false
-VEN,Venezuela,2009,-4646000000,,BN.GSR.FCTY.CD,"Net primary income (BoP, current US$)",wdi,false
+VEN,Venezuela,2009,-4663000000,,BN.GSR.FCTY.CD,"Net primary income (BoP, current US$)",wdi,false
 VEN,Venezuela,2010,-6208000000,,BN.GSR.FCTY.CD,"Net primary income (BoP, current US$)",wdi,false
-VEN,Venezuela,2011,-9079000000,,BN.GSR.FCTY.CD,"Net primary income (BoP, current US$)",wdi,false
-VEN,Venezuela,2012,-11099000000,,BN.GSR.FCTY.CD,"Net primary income (BoP, current US$)",wdi,false
+VEN,Venezuela,2011,-9103000000,,BN.GSR.FCTY.CD,"Net primary income (BoP, current US$)",wdi,false
+VEN,Venezuela,2012,-11158000000,,BN.GSR.FCTY.CD,"Net primary income (BoP, current US$)",wdi,false
 VEN,Venezuela,2013,-8707000000,,BN.GSR.FCTY.CD,"Net primary income (BoP, current US$)",wdi,false
 VEN,Venezuela,2014,-7425000000,,BN.GSR.FCTY.CD,"Net primary income (BoP, current US$)",wdi,false
-VEN,Venezuela,2015,-7661000000,,BN.GSR.FCTY.CD,"Net primary income (BoP, current US$)",wdi,false
+VEN,Venezuela,2015,-7585000000,,BN.GSR.FCTY.CD,"Net primary income (BoP, current US$)",wdi,false
 VEN,Venezuela,2016,-6918000000,,BN.GSR.FCTY.CD,"Net primary income (BoP, current US$)",wdi,false
 ARG,Argentina,1976,-1970420256.5713,constant 2015 US$ (computed),BN.GSR.FCTY.COMPUTED_REAL_2015USD,"Net primary income (BoP, current US$) (computed real, 2015 US$)",wdi,true
 ARG,Argentina,1977,-3130734662.2948,constant 2015 US$ (computed),BN.GSR.FCTY.COMPUTED_REAL_2015USD,"Net primary income (BoP, current US$) (computed real, 2015 US$)",wdi,true
@@ -949,3 +949,13 @@ IRQ,Iraq,2021,-2064200000,,BN.GSR.FCTY.CD,"Net primary income (BoP, current US$)
 IRQ,Iraq,2022,-946200000,,BN.GSR.FCTY.CD,"Net primary income (BoP, current US$)",wdi,
 IRQ,Iraq,2023,973299999.9999999,,BN.GSR.FCTY.CD,"Net primary income (BoP, current US$)",wdi,
 IRQ,Iraq,2024,1331000000,,BN.GSR.FCTY.CD,"Net primary income (BoP, current US$)",wdi,
+TUR,Turkey,2025,-23439000000,,BN.GSR.FCTY.CD,"Net primary income (BoP, current US$)",wdi,false
+VEN,Venezuela,2025,-5673000000,,BN.GSR.FCTY.CD,"Net primary income (BoP, current US$)",wdi,false
+VEN,Venezuela,2024,-3888000000,,BN.GSR.FCTY.CD,"Net primary income (BoP, current US$)",wdi,false
+VEN,Venezuela,2023,-4401000000,,BN.GSR.FCTY.CD,"Net primary income (BoP, current US$)",wdi,false
+VEN,Venezuela,2022,-5798000000,,BN.GSR.FCTY.CD,"Net primary income (BoP, current US$)",wdi,false
+VEN,Venezuela,2021,-4769000000,,BN.GSR.FCTY.CD,"Net primary income (BoP, current US$)",wdi,false
+VEN,Venezuela,2020,-4395000000,,BN.GSR.FCTY.CD,"Net primary income (BoP, current US$)",wdi,false
+VEN,Venezuela,2019,-7509000000,,BN.GSR.FCTY.CD,"Net primary income (BoP, current US$)",wdi,false
+VEN,Venezuela,2018,-7571000000,,BN.GSR.FCTY.CD,"Net primary income (BoP, current US$)",wdi,false
+VEN,Venezuela,2017,-7583000000,,BN.GSR.FCTY.CD,"Net primary income (BoP, current US$)",wdi,false
