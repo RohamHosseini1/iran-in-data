@@ -3,23 +3,23 @@
   "title": "Net migration",
   "category": "Migration",
   "sources": "wdi",
-  "n_rows": 990,
+  "n_rows": 726,
   "year_range": [
     "1960",
     "2025"
   ],
   "countries": [
     "ARG",
-    "ESP",
     "IRN",
-    "IRQ",
     "ITA",
     "KOR",
     "RUS",
     "SAU",
+    "ESP",
     "TUR",
     "USA",
-    "VEN"
+    "VEN",
+    "IRQ"
   ],
   "citations": [
     {
@@ -30,5 +30,11 @@
     }
   ],
   "category_fa": "مهاجرت",
-  "title_fa": "مهاجرت خالص"
+  "title_fa": "مهاجرت خالص",
+  "last_updated": "2025",
+  "data_sha256": "d153392fc806ae09b0ff8dcd87ea584044598ad5d7670a9719521aa9db461383",
+  "update_cadence": "quarterly",
+  "source": "wdi",
+  "method": "Nominal figures are the source figures. Constant 2015 US$ (World Bank) is local prices converted at the 2015 exchange rate. US$ adjusted with US CPI-U, base 2015, multiplies a nominal dollar amount by (CPI-U 2015 / CPI-U of that year); CPI-U is the BLS annual average of FRED CPIAUCSL, rebased to 2015=100. Rial and toman series for Iran, when a real series is offered, use the Iranian CPI in data/processed/deflators_annual.json, base 2015. A real series is not a substitute for the nominal series.",
+  "units": ""
 }

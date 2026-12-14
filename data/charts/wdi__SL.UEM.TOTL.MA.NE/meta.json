@@ -30,5 +30,11 @@
     }
   ],
   "category_fa": "نیروی کار و اشتغال",
-  "title_fa": "بیکاری، مردان (درصد از نیروی کار مردان) (برآورد ملی)"
+  "title_fa": "بیکاری، مردان (درصد از نیروی کار مردان) (برآورد ملی)",
+  "last_updated": "2025",
+  "data_sha256": "863e53eb97a84ffd43587e8a9368d9425f5d8bf1a023ab734582e4454a64b1fd",
+  "update_cadence": "quarterly",
+  "source": "wdi",
+  "method": "Nominal figures are the source figures. Constant 2015 US$ (World Bank) is local prices converted at the 2015 exchange rate. US$ adjusted with US CPI-U, base 2015, multiplies a nominal dollar amount by (CPI-U 2015 / CPI-U of that year); CPI-U is the BLS annual average of FRED CPIAUCSL, rebased to 2015=100. Rial and toman series for Iran, when a real series is offered, use the Iranian CPI in data/processed/deflators_annual.json, base 2015. A real series is not a substitute for the nominal series.",
+  "units": ""
 }

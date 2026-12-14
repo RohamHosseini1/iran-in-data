@@ -1,0 +1,42 @@
+{
+  "chart_id": "wdi__HD_HCIP_OVRL_TO",
+  "title": "Human capital index plus (HCI+): overall score, total (scale 0, 325)",
+  "title_fa": "Human capital index plus (HCI+): overall score, total (scale 0, 325)",
+  "category": "Human Capital",
+  "category_fa": "سرمایه انسانی",
+  "sources": "wdi",
+  "n_rows": 37,
+  "year_range": [
+    "2010",
+    "2025"
+  ],
+  "countries": [
+    "ARG",
+    "IRN",
+    "ITA",
+    "KOR",
+    "RUS",
+    "SAU",
+    "ESP",
+    "TUR",
+    "USA",
+    "VEN",
+    "IRQ"
+  ],
+  "citations": [
+    {
+      "source_org": "World Bank, World Development Indicators",
+      "source_url": "https://data.worldbank.org/indicator/HD_HCIP_OVRL_FE",
+      "access_date": "2026-07-13",
+      "time_range": ""
+    }
+  ],
+  "split_from": "wdi__HD_HCIP_OVRL",
+  "split_reason": "Split from wdi__HD_HCIP_OVRL: a different indicator (HD_HCIP_OVRL_TO).",
+  "last_updated": "2025",
+  "data_sha256": "f0ad51b18a96df40ec40e54c4707fb4869521680a83ba538b4ba29db617d104a",
+  "update_cadence": "quarterly",
+  "source": "wdi",
+  "method": "Nominal figures are the source figures. Constant 2015 US$ (World Bank) is local prices converted at the 2015 exchange rate. US$ adjusted with US CPI-U, base 2015, multiplies a nominal dollar amount by (CPI-U 2015 / CPI-U of that year); CPI-U is the BLS annual average of FRED CPIAUCSL, rebased to 2015=100. Rial and toman series for Iran, when a real series is offered, use the Iranian CPI in data/processed/deflators_annual.json, base 2015. A real series is not a substitute for the nominal series.",
+  "units": ""
+}

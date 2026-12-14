@@ -20,5 +20,11 @@
     }
   ],
   "category_fa": "مالیه دولت",
-  "title_fa": "قانون سقف تخصیص ارز در اقتصاد جنگی (سال مالی 1364)"
+  "title_fa": "قانون سقف تخصیص ارز در اقتصاد جنگی (سال مالی 1364)",
+  "last_updated": "1364",
+  "data_sha256": "574d67f3b18d3d3436f21e58e7bccc340feb70b8231dbc32465a5649a25888f0",
+  "update_cadence": "as published",
+  "source": "majlis-historical-budget-laws",
+  "method": "Nominal figures are the source figures. Constant 2015 US$ (World Bank) is local prices converted at the 2015 exchange rate. US$ adjusted with US CPI-U, base 2015, multiplies a nominal dollar amount by (CPI-U 2015 / CPI-U of that year); CPI-U is the BLS annual average of FRED CPIAUCSL, rebased to 2015=100. Rial and toman series for Iran, when a real series is offered, use the Iranian CPI in data/processed/deflators_annual.json, base 2015. A real series is not a substitute for the nominal series.",
+  "units": "USD"
 }

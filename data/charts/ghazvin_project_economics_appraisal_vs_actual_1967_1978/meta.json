@@ -20,5 +20,11 @@
     }
   ],
   "category_fa": "زیرساخت (سدها و آب)",
-  "title_fa": "ارزیابی طرح توسعه منطقه قزوین در برابر نتایج واقعی حسابرسی‌شده"
+  "title_fa": "ارزیابی طرح توسعه منطقه قزوین در برابر نتایج واقعی حسابرسی‌شده",
+  "last_updated": "1978",
+  "data_sha256": "eda5f54f925a13687447b83136e6d2e3f76efa3af52a10b3577b15bf6f185a6c",
+  "update_cadence": "as published",
+  "source": "pahlavi-era-primary-extraction:wb1967ghazvin-project-cost-and-parameters",
+  "method": "Nominal figures are the source figures. Constant 2015 US$ (World Bank) is local prices converted at the 2015 exchange rate. US$ adjusted with US CPI-U, base 2015, multiplies a nominal dollar amount by (CPI-U 2015 / CPI-U of that year); CPI-U is the BLS annual average of FRED CPIAUCSL, rebased to 2015=100. Rial and toman series for Iran, when a real series is offered, use the Iranian CPI in data/processed/deflators_annual.json, base 2015. A real series is not a substitute for the nominal series.",
+  "units": "million USD"
 }

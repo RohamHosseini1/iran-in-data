@@ -26,5 +26,11 @@
     }
   ],
   "category_fa": "تولید کشاورزی",
-  "title_fa": "عملکرد سایر حبوبات، طبقه‌بندی‌نشده (کیلوگرم بر هکتار)"
+  "title_fa": "عملکرد سایر حبوبات، طبقه‌بندی‌نشده (کیلوگرم بر هکتار)",
+  "last_updated": "2024",
+  "data_sha256": "30658056e70bd35382b4e2a4c33ef286f59f04d77e0bfe64d494669a3e20d94c",
+  "update_cadence": "annually",
+  "source": "faostat-qcl",
+  "method": "Nominal figures are the source figures. Constant 2015 US$ (World Bank) is local prices converted at the 2015 exchange rate. US$ adjusted with US CPI-U, base 2015, multiplies a nominal dollar amount by (CPI-U 2015 / CPI-U of that year); CPI-U is the BLS annual average of FRED CPIAUCSL, rebased to 2015=100. Rial and toman series for Iran, when a real series is offered, use the Iranian CPI in data/processed/deflators_annual.json, base 2015. A real series is not a substitute for the nominal series.",
+  "units": "kg/ha"
 }

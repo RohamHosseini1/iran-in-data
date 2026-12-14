@@ -26,5 +26,11 @@
     }
   ],
   "category_fa": "آموزش",
-  "title_fa": "معلمان آموزش‌دیده در آموزش ابتدایی، مردان (درصد از معلمان مرد)"
+  "title_fa": "معلمان آموزش‌دیده در آموزش ابتدایی، مردان (درصد از معلمان مرد)",
+  "last_updated": "2024",
+  "data_sha256": "d29af0eac7bb3bdaede072c27d07b0a5ec83f5ae9e0b924e52b76b2f1a1d971b",
+  "update_cadence": "quarterly",
+  "source": "wdi",
+  "method": "Nominal figures are the source figures. Constant 2015 US$ (World Bank) is local prices converted at the 2015 exchange rate. US$ adjusted with US CPI-U, base 2015, multiplies a nominal dollar amount by (CPI-U 2015 / CPI-U of that year); CPI-U is the BLS annual average of FRED CPIAUCSL, rebased to 2015=100. Rial and toman series for Iran, when a real series is offered, use the Iranian CPI in data/processed/deflators_annual.json, base 2015. A real series is not a substitute for the nominal series.",
+  "units": ""
 }

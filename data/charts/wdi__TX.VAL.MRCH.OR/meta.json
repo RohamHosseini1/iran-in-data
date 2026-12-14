@@ -30,5 +30,11 @@
     }
   ],
   "category_fa": "تجارت (صادرات)",
-  "title_fa": "صادرات کالا به اقتصادهای با درآمد پایین و متوسط خارج از منطقه (درصد از کل صادرات کالا)"
+  "title_fa": "صادرات کالا به اقتصادهای با درآمد پایین و متوسط خارج از منطقه (درصد از کل صادرات کالا)",
+  "last_updated": "2023",
+  "data_sha256": "4914fe016a35f7bb1a8e072e9d3701cf079a51a578f901bea19c793adbe4a663",
+  "update_cadence": "quarterly",
+  "source": "wdi",
+  "method": "Nominal figures are the source figures. Constant 2015 US$ (World Bank) is local prices converted at the 2015 exchange rate. US$ adjusted with US CPI-U, base 2015, multiplies a nominal dollar amount by (CPI-U 2015 / CPI-U of that year); CPI-U is the BLS annual average of FRED CPIAUCSL, rebased to 2015=100. Rial and toman series for Iran, when a real series is offered, use the Iranian CPI in data/processed/deflators_annual.json, base 2015. A real series is not a substitute for the nominal series.",
+  "units": ""
 }

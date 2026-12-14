@@ -30,5 +30,11 @@
     }
   ],
   "category_fa": "محیط‌زیست (زمین و منابع)",
-  "title_fa": "برداشت سالانه آب شیرین، کل (میلیارد متر مکعب)"
+  "title_fa": "برداشت سالانه آب شیرین، کل (میلیارد متر مکعب)",
+  "last_updated": "2022",
+  "data_sha256": "bda81e07b820c6950357fe753f91ecabab63b4578396e0392936e6413ec5a5e8",
+  "update_cadence": "quarterly",
+  "source": "wdi",
+  "method": "Nominal figures are the source figures. Constant 2015 US$ (World Bank) is local prices converted at the 2015 exchange rate. US$ adjusted with US CPI-U, base 2015, multiplies a nominal dollar amount by (CPI-U 2015 / CPI-U of that year); CPI-U is the BLS annual average of FRED CPIAUCSL, rebased to 2015=100. Rial and toman series for Iran, when a real series is offered, use the Iranian CPI in data/processed/deflators_annual.json, base 2015. A real series is not a substitute for the nominal series.",
+  "units": ""
 }

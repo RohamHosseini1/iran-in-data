@@ -29,5 +29,11 @@
     }
   ],
   "category_fa": "صنعت / ارزش افزوده بخشی",
-  "title_fa": "ارزش افزوده کشاورزی، جنگل‌داری و شیلات به ازای هر کارگر"
+  "title_fa": "ارزش افزوده کشاورزی، جنگل‌داری و شیلات به ازای هر کارگر",
+  "last_updated": "2025",
+  "data_sha256": "1bde764f9ca932b6d2bb8703705104d29b8f5e7b10110e95809cdf09c49f2aae",
+  "update_cadence": "quarterly",
+  "source": "wdi",
+  "method": "Nominal figures are the source figures. Constant 2015 US$ (World Bank) is local prices converted at the 2015 exchange rate. US$ adjusted with US CPI-U, base 2015, multiplies a nominal dollar amount by (CPI-U 2015 / CPI-U of that year); CPI-U is the BLS annual average of FRED CPIAUCSL, rebased to 2015=100. Rial and toman series for Iran, when a real series is offered, use the Iranian CPI in data/processed/deflators_annual.json, base 2015. A real series is not a substitute for the nominal series.",
+  "units": ""
 }

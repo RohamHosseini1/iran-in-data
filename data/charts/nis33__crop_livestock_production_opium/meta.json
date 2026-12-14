@@ -21,5 +21,11 @@
     }
   ],
   "category_fa": "تولید کشاورزی",
-  "title_fa": "تولید محصولات زراعی، جمعیت دام و کشت خشخاش به تفکیک استان"
+  "title_fa": "تولید محصولات زراعی، جمعیت دام و کشت خشخاش به تفکیک استان",
+  "last_updated": "n/a",
+  "data_sha256": "23f965f4895b4973355ec55cb8aa440c8f09b42e8f64263d394df76ea72edaa5",
+  "update_cadence": "as published",
+  "source": "cia-iran-economy",
+  "method": "Nominal figures are the source figures. Constant 2015 US$ (World Bank) is local prices converted at the 2015 exchange rate. US$ adjusted with US CPI-U, base 2015, multiplies a nominal dollar amount by (CPI-U 2015 / CPI-U of that year); CPI-U is the BLS annual average of FRED CPIAUCSL, rebased to 2015=100. Rial and toman series for Iran, when a real series is offered, use the Iranian CPI in data/processed/deflators_annual.json, base 2015. A real series is not a substitute for the nominal series.",
+  "units": "thousand metric tons; million metric tons; percent; acres; metric tons; pounds/acre"
 }

@@ -20,5 +20,11 @@
     }
   ],
   "category_fa": "مقایسه‌ای: تولید معدن و مواد معدنی",
-  "title_fa": "تولید مواد معدنی ایالات متحده، کالاهای عمده (سالنامه معدنی USGS)"
+  "title_fa": "تولید مواد معدنی ایالات متحده، کالاهای عمده (سالنامه معدنی USGS)",
+  "last_updated": "2023",
+  "data_sha256": "5029a3f482068bcbc1f272652d41585d09ade6d11a797978f3fd090ec30eaf45",
+  "update_cadence": "as published",
+  "source": "usgs-minerals-yearbook",
+  "method": "Nominal figures are the source figures. Constant 2015 US$ (World Bank) is local prices converted at the 2015 exchange rate. US$ adjusted with US CPI-U, base 2015, multiplies a nominal dollar amount by (CPI-U 2015 / CPI-U of that year); CPI-U is the BLS annual average of FRED CPIAUCSL, rebased to 2015=100. Rial and toman series for Iran, when a real series is offered, use the Iranian CPI in data/processed/deflators_annual.json, base 2015. A real series is not a substitute for the nominal series.",
+  "units": "thousand metric tons unless otherwise noted; thousand metric tons unless otherwise specified; thousand metric tons of contained chromium unless otherwise noted; thousand metric tons, chromium content, unless otherwise specified; thousand metric tons of contained copper unless otherwise noted; thousand metric tons, copper content, unless otherwise specified"
 }

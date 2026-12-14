@@ -21,5 +21,11 @@
     }
   ],
   "category_fa": "مصرف و هزینه خانوار",
-  "title_fa": "تقاضای مواد غذایی، مقدار واقعی (1972) و سناریوهای پیش‌بینی‌شده حداقل/حداکثر (1977، 1982)، به تفکیک کالا"
+  "title_fa": "تقاضای مواد غذایی، مقدار واقعی (1972) و سناریوهای پیش‌بینی‌شده حداقل/حداکثر (1977، 1982)، به تفکیک کالا",
+  "last_updated": "1982_low",
+  "data_sha256": "bcc6da5f0bc2bf4559dd61fa8704927b4195f4d8c5c8f1d95dd8eff1a875d070",
+  "update_cadence": "as published",
+  "source": "pahlavi-era-primary-extraction",
+  "method": "Nominal figures are the source figures. Constant 2015 US$ (World Bank) is local prices converted at the 2015 exchange rate. US$ adjusted with US CPI-U, base 2015, multiplies a nominal dollar amount by (CPI-U 2015 / CPI-U of that year); CPI-U is the BLS annual average of FRED CPIAUCSL, rebased to 2015=100. Rial and toman series for Iran, when a real series is offered, use the Iranian CPI in data/processed/deflators_annual.json, base 2015. A real series is not a substitute for the nominal series.",
+  "units": "'000 tons"
 }

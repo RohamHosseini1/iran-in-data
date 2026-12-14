@@ -1,0 +1,40 @@
+name: Refresh exchange rates
+
+on:
+  schedule:
+    - cron: "30 12 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  fx:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+      - name: Collect
+        env:
+          NAVASAN_KEY: ${{ secrets.NAVASAN_KEY }}
+          BRSAPI_KEY: ${{ secrets.BRSAPI_KEY }}
+        run: |
+          if [ -z "$NAVASAN_KEY" ]; then echo "SKIP: NAVASAN_KEY is not set"; fi
+          if [ -z "$BRSAPI_KEY" ]; then echo "SKIP: BRSAPI_KEY is not set"; fi
+          python3 scripts/collect_iran_market_daily.py
+      - name: Validate
+        run: python3 scripts/validate_refresh.py data/processed/iran_api_market_series/*.csv
+      - name: Commit to data-refresh
+        run: |
+          git config user.email "actions@github.com"
+          git config user.name "data-refresh"
+          git checkout -B data-refresh
+          git add data/processed/iran_api_market_series || true
+          if git diff --cached --quiet; then
+            echo "No FX changes"
+            exit 0
+          fi
+          git commit -m "Refresh daily FX and gold"
+          git push --force-with-lease origin data-refresh
+          git checkout main
+          git merge --ff-only origin/data-refresh
+          git push origin main

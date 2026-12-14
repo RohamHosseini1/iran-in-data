@@ -21,5 +21,11 @@
     }
   ],
   "category_fa": "کلان / حساب‌های ملی",
-  "title_fa": "تولید ناخالص ملی کل شوروی در برابر آمریکا، ارزش‌گذاری به روبل (برآورد CIA، به روبل 1970)"
+  "title_fa": "تولید ناخالص ملی کل شوروی در برابر آمریکا، ارزش‌گذاری به روبل (برآورد CIA، به روبل 1970)",
+  "last_updated": "1981",
+  "data_sha256": "85f2cfc348a36c61aae618033e087c1e615aa1f2747b66abea349352441ba0bf",
+  "update_cadence": "as published",
+  "source": "ussr-russia-historical:cia-soviet-economy-assessments",
+  "method": "Nominal figures are the source figures. Constant 2015 US$ (World Bank) is local prices converted at the 2015 exchange rate. US$ adjusted with US CPI-U, base 2015, multiplies a nominal dollar amount by (CPI-U 2015 / CPI-U of that year); CPI-U is the BLS annual average of FRED CPIAUCSL, rebased to 2015=100. Rial and toman series for Iran, when a real series is offered, use the Iranian CPI in data/processed/deflators_annual.json, base 2015. A real series is not a substitute for the nominal series.",
+  "units": "billion 1970 rubles; ruble valuation only, NOT comparable to the geometric-mean series in cia_soviet_gnp_pct_of_us_gnp_1960_1983.csv"
 }

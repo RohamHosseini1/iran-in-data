@@ -20,5 +20,11 @@
     }
   ],
   "category_fa": "نهادهای تجاری و تاریخچه سیاست‌گذاری",
-  "title_fa": "انحصار توتون و تنباکو: امتیاز رژی تنباکو، تبدیل به شرکت دخانیات و نیروی کار (1890-1995)"
+  "title_fa": "انحصار توتون و تنباکو: امتیاز رژی تنباکو، تبدیل به شرکت دخانیات و نیروی کار (1890-1995)",
+  "last_updated": "1995",
+  "data_sha256": "0ad1c51362df578bb40d43c905fcb91d6d08936280642768d8be7ee2e3774684",
+  "update_cadence": "as published",
+  "source": "iran-tobacco-monopoly:iranica-tobacco-monopoly-narrative-series-1890-1995",
+  "method": "Nominal figures are the source figures. Constant 2015 US$ (World Bank) is local prices converted at the 2015 exchange rate. US$ adjusted with US CPI-U, base 2015, multiplies a nominal dollar amount by (CPI-U 2015 / CPI-U of that year); CPI-U is the BLS annual average of FRED CPIAUCSL, rebased to 2015=100. Rial and toman series for Iran, when a real series is offered, use the Iranian CPI in data/processed/deflators_annual.json, base 2015. A real series is not a substitute for the nominal series.",
+  "units": "GBP; percent ad valorem; percent; rials; acres; tons"
 }

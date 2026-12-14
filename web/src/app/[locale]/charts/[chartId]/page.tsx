@@ -5,7 +5,8 @@ import { notFound } from "next/navigation";
 import { getCatalog, getChartData, getChartEntry } from "@/lib/data/catalog";
 import { getChartEvents } from "@/lib/data/events";
 import { getChartLaws } from "@/lib/data/annotations";
-import { pickDefaultVariant } from "@/lib/charts/variant-labels";
+import { friendlyVariantLabel, pickDefaultVariant } from "@/lib/charts/variant-labels";
+import { headingUnit, measureGroups } from "@/lib/charts/modality";
 import { labelUnitText } from "@/lib/charts/unit-format";
 import { toPersianDigits } from "@/lib/calendar";
 import { buildChartPayload } from "@/lib/data/payload";
@@ -118,11 +119,36 @@ export default async function ChartDetailPage({ params }: PageProps) {
 
   // Initial view: default measure (black-market rate wins for FX charts),
   // Iran only (comparators are opt-in).
-  const defaultVariant = pickDefaultVariant(payload.variants);
+  const defaultVariant = pickDefaultVariant(payload.variants, entry.title);
+  const groups = measureGroups(payload.variants);
+  const primaryGroup =
+    groups.find((g) => g.variants.some((v) => v.code === defaultVariant)) ??
+    groups[0];
+  const hasIran = payload.countries.some((c) => c.iso === "IRN");
+  const iranOnly = entry.countries.length === 1 && entry.countries[0] === "IRN";
+  const secondary = groups
+    .filter((g) => g !== primaryGroup)
+    .slice(0, 4)
+    .map((g) => {
+      const v = g.variants[0];
+      const label = friendlyVariantLabel(v.label, locale, { iranOnly });
+      const unit = headingUnit(v);
+      const svg = renderChartSvg(
+        buildLineOption({
+          payload,
+          variantCode: v.code,
+          countries: hasIran ? ["IRN"] : payload.countries.map((c) => c.iso),
+          chrome: LIGHT_CHROME,
+          animate: false,
+          unit: unit || undefined,
+        }),
+        { width: 420, height: 180 }
+      );
+      return { code: v.code, label, unit, svg };
+    });
   const defaultVariantEntry = payload.variants.find(
     (v) => v.code === defaultVariant
   );
-  const hasIran = payload.countries.some((c) => c.iso === "IRN");
   const initialCountries = hasIran
     ? ["IRN"]
     : payload.countries.map((c) => c.iso);
@@ -149,19 +175,39 @@ export default async function ChartDetailPage({ params }: PageProps) {
     .filter((e) => e.category === entry.category && e.chart_id !== entry.chart_id)
     .slice(0, 6);
 
+  const pageUrl = `https://iranindata.org/${locale}/charts/${encodeURIComponent(entry.chart_id)}`;
   const jsonLd = {
     "@context": "https://schema.org",
     "@type": "Dataset",
     name: entry.title,
     description: entry.description || entry.title,
+    url: pageUrl,
+    creator: [
+      { "@type": "Person", name: "Roham Hosseini", url: "https://rohamhosseini.com" },
+      ...(entry.citations?.[0]?.source_org
+        ? [{ "@type": "Organization", name: entry.citations[0].source_org }]
+        : []),
+    ],
+    license: "https://creativecommons.org/licenses/by/4.0/",
+    isAccessibleForFree: true,
     temporalCoverage:
       Array.isArray(entry.year_range) && entry.year_range.length >= 2
         ? `${entry.year_range[0]}/${entry.year_range[1]}`
         : undefined,
     spatialCoverage: entry.countries.join(", "),
-    creator: entry.citations?.[0]?.source_org,
-    url: `/${locale}/charts/${encodeURIComponent(entry.chart_id)}`,
-    isAccessibleForFree: true,
+    variableMeasured: payload.variants.map((v) => ({
+      "@type": "PropertyValue",
+      name: v.label,
+      unitText: v.unit || undefined,
+    })),
+    distribution: [
+      {
+        "@type": "DataDownload",
+        encodingFormat: "text/csv",
+        contentUrl: `https://iranindata.org/api/charts/${encodeURIComponent(entry.chart_id)}/csv`,
+      },
+    ],
+    citation: entry.citations?.map((c) => c.source_org).filter(Boolean),
   };
 
   return (
@@ -278,7 +324,52 @@ export default async function ChartDetailPage({ params }: PageProps) {
             ssrSvg={ssrSvg}
             events={events}
             laws={laws}
+            secondary={secondary}
+            primaryCode={defaultVariant}
           />
+          <section className="mt-4 border border-border/60 p-4">
+            <h2 className="data-label">{fa ? "روش" : "Method"}</h2>
+            <p className="mt-2 text-sm leading-relaxed text-muted-foreground">
+              {fa
+                ? "ارقام اسمی همان رقمی است که منبع منتشر کرده. دلار ثابت ۲۰۱۵ (بانک جهانی) یعنی قیمت محلی، سپس نرخ ارز سال ۲۰۱۵. دلار تعدیل‌شده با CPI-U یعنی دلار اسمی ضربدر شاخص قیمت مصرف‌کننده آمریکا در ۲۰۱۵ تقسیم بر همان شاخص در سال مشاهده. ریال تعدیل‌شده با تورم ایران از شاخص قیمت مصرف‌کننده ایران با پایه ۲۰۱۵ است. واحد هر نمودار در عنوان همان نمودار آمده است."
+                : "Nominal figures are the ones the source published. Constant 2015 US$ (World Bank) means local prices, then the 2015 exchange rate. US$ adjusted with US CPI-U, base 2015, means the nominal dollar amount times the 2015 US CPI-U divided by that year's CPI-U (BLS, annual average). Rial and toman series adjusted with Iran CPI use the Iranian consumer price index, base 2015. Each chart heading states its unit."}
+            </p>
+            <p className="mt-2 text-sm text-muted-foreground">
+              {(entry.citations ?? []).map((c) => c.source_org).filter(Boolean).join("; ")}
+            </p>
+          </section>
+          {payload.variants.length > 0 ? (
+            <table className="mt-4 w-full text-sm">
+              <thead>
+                <tr className="data-label text-left">
+                  <th className="py-1">{fa ? "سنجه" : "Measure"}</th>
+                  <th>{fa ? "واحد" : "Unit"}</th>
+                  <th>{fa ? "آخرین" : "Latest"}</th>
+                </tr>
+              </thead>
+              <tbody>
+                {payload.variants.slice(0, 12).map((v) => {
+                  const series = payload.values[v.code]?.IRN ?? payload.values[v.code]?.[payload.countries[0]?.iso ?? ""];
+                  let latest = "";
+                  if (series) {
+                    for (let i = series.length - 1; i >= 0; i--) {
+                      if (series[i] != null) {
+                        latest = `${payload.years[i]}: ${series[i]}`;
+                        break;
+                      }
+                    }
+                  }
+                  return (
+                    <tr key={v.code} className="border-t border-border/50">
+                      <td className="py-1 pr-3">{friendlyVariantLabel(v.label, locale, { iranOnly })}</td>
+                      <td className="pr-3">{v.unit}</td>
+                      <td className="font-data">{latest}</td>
+                    </tr>
+                  );
+                })}
+              </tbody>
+            </table>
+          ) : null}
         </div>
       </div>
       </ChartStateProvider>

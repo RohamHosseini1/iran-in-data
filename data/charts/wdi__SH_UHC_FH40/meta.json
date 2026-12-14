@@ -3,21 +3,21 @@
   "title": "Proportion of population facing large (but non-impoverishing) out-of-pocket health expenditure",
   "category": "Health",
   "sources": "wdi",
-  "n_rows": 370,
+  "n_rows": 94,
   "year_range": [
     "1996",
     "2023"
   ],
   "countries": [
     "ARG",
-    "ESP",
     "IRN",
-    "IRQ",
     "ITA",
     "KOR",
     "RUS",
+    "ESP",
     "TUR",
-    "USA"
+    "USA",
+    "IRQ"
   ],
   "citations": [
     {
@@ -28,5 +28,11 @@
     }
   ],
   "category_fa": "سلامت",
-  "title_fa": "نسبت جمعیت با مخارج بالای مستقیم سلامت، بدون فقیرسازی"
+  "title_fa": "نسبت جمعیت با مخارج بالای مستقیم سلامت، بدون فقیرسازی",
+  "last_updated": "2023",
+  "data_sha256": "76d866c36179ac899057bd6d8e2bf355c5aa3f4717515575dd4a45900cc8362e",
+  "update_cadence": "quarterly",
+  "source": "wdi",
+  "method": "Nominal figures are the source figures. Constant 2015 US$ (World Bank) is local prices converted at the 2015 exchange rate. US$ adjusted with US CPI-U, base 2015, multiplies a nominal dollar amount by (CPI-U 2015 / CPI-U of that year); CPI-U is the BLS annual average of FRED CPIAUCSL, rebased to 2015=100. Rial and toman series for Iran, when a real series is offered, use the Iranian CPI in data/processed/deflators_annual.json, base 2015. A real series is not a substitute for the nominal series.",
+  "units": ""
 }

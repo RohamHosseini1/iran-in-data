@@ -36,5 +36,11 @@
     "note": "Real variant computed by this project (not WDI-native) using each country's own FX rate + CPI, base year 2015. Iran: parallel/black-market rate for 1979-present. Venezuela/Argentina: parallel/black-market rate for their own documented official-vs-parallel divergence eras. All other countries: WDI official PA.NUS.FCRF (no known equivalent divergence). See docs/bookkeeping.md and data/processed/fx_cpi_lookup_<iso3>.json."
   },
   "category_fa": "گردشگری و خدمات تجاری",
-  "title_fa": "درآمد گردشگری بین‌المللی"
+  "title_fa": "درآمد گردشگری بین‌المللی",
+  "last_updated": "2020",
+  "data_sha256": "dc4294bac1d37ab2c03e55a02e22409fedb32fd4800eb33cfe53ec69f6209a16",
+  "update_cadence": "quarterly",
+  "source": "wdi",
+  "method": "Nominal figures are the source figures. Constant 2015 US$ (World Bank) is local prices converted at the 2015 exchange rate. US$ adjusted with US CPI-U, base 2015, multiplies a nominal dollar amount by (CPI-U 2015 / CPI-U of that year); CPI-U is the BLS annual average of FRED CPIAUCSL, rebased to 2015=100. Rial and toman series for Iran, when a real series is offered, use the Iranian CPI in data/processed/deflators_annual.json, base 2015. A real series is not a substitute for the nominal series.",
+  "units": "constant 2015 US$ (computed)"
 }

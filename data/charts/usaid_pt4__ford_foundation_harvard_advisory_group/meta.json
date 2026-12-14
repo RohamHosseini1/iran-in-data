@@ -20,5 +20,11 @@
     }
   ],
   "category_fa": "کمک‌های خارجی و تأمین مالی توسعه",
-  "title_fa": "گروه مشاوران هاروارد وابسته به بنیاد فورد و تأمین مالی دفتر اقتصادی سازمان برنامه"
+  "title_fa": "گروه مشاوران هاروارد وابسته به بنیاد فورد و تأمین مالی دفتر اقتصادی سازمان برنامه",
+  "last_updated": "later revision",
+  "data_sha256": "968882d185c27f7e86fdcac1d251ac357e54503fce1c16e6161067835085ac4b",
+  "update_cadence": "as published",
+  "source": "usaid-point-four-iran",
+  "method": "Nominal figures are the source figures. Constant 2015 US$ (World Bank) is local prices converted at the 2015 exchange rate. US$ adjusted with US CPI-U, base 2015, multiplies a nominal dollar amount by (CPI-U 2015 / CPI-U of that year); CPI-U is the BLS annual average of FRED CPIAUCSL, rebased to 2015=100. Rial and toman series for Iran, when a real series is offered, use the Iranian CPI in data/processed/deflators_annual.json, base 2015. A real series is not a substitute for the nominal series.",
+  "units": "million USD; USD and rials; percent/year (for 5 years); qualitative (no dollar figure printed)"
 }

@@ -36,5 +36,11 @@
     }
   ],
   "category_fa": "تجارت کشاورزی",
-  "title_fa": "صادرات و واردات سیب و فرآورده‌های آن"
+  "title_fa": "صادرات و واردات سیب و فرآورده‌های آن",
+  "last_updated": "2023",
+  "data_sha256": "95b8e3f5c24bf93061f5b1426f975342538c1d0268e6f7fd196c5a167593a12c",
+  "update_cadence": "annually",
+  "source": "faostat-fbs+fbsh",
+  "method": "Nominal figures are the source figures. Constant 2015 US$ (World Bank) is local prices converted at the 2015 exchange rate. US$ adjusted with US CPI-U, base 2015, multiplies a nominal dollar amount by (CPI-U 2015 / CPI-U of that year); CPI-U is the BLS annual average of FRED CPIAUCSL, rebased to 2015=100. Rial and toman series for Iran, when a real series is offered, use the Iranian CPI in data/processed/deflators_annual.json, base 2015. A real series is not a substitute for the nominal series.",
+  "units": "1000 t"
 }

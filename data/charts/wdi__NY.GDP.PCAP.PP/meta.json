@@ -30,5 +30,11 @@
     }
   ],
   "category_fa": "کلان / حساب‌های ملی",
-  "title_fa": "سرانه تولید ناخالص داخلی (به برابری قدرت خرید)"
+  "title_fa": "سرانه تولید ناخالص داخلی (به برابری قدرت خرید)",
+  "last_updated": "2024",
+  "data_sha256": "d13f07c437332ab73b71d45c64f4fc28fae52336d4d104e4a3cc97f958e746fd",
+  "update_cadence": "quarterly",
+  "source": "wdi",
+  "method": "Nominal figures are the source figures. Constant 2015 US$ (World Bank) is local prices converted at the 2015 exchange rate. US$ adjusted with US CPI-U, base 2015, multiplies a nominal dollar amount by (CPI-U 2015 / CPI-U of that year); CPI-U is the BLS annual average of FRED CPIAUCSL, rebased to 2015=100. Rial and toman series for Iran, when a real series is offered, use the Iranian CPI in data/processed/deflators_annual.json, base 2015. A real series is not a substitute for the nominal series.",
+  "units": ""
 }

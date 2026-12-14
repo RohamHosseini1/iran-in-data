@@ -3,23 +3,23 @@
   "title": "Children out of school, primary, by sex",
   "category": "Education",
   "sources": "wdi",
-  "n_rows": 574,
+  "n_rows": 825,
   "year_range": [
     "1970",
     "2024"
   ],
   "countries": [
     "ARG",
-    "ESP",
     "IRN",
-    "IRQ",
     "ITA",
     "KOR",
     "RUS",
     "SAU",
+    "ESP",
     "TUR",
     "USA",
-    "VEN"
+    "VEN",
+    "IRQ"
   ],
   "citations": [
     {
@@ -30,5 +30,11 @@
     }
   ],
   "category_fa": "آموزش",
-  "title_fa": "کودکان بازمانده از تحصیل، دوره ابتدایی، به تفکیک جنسیت"
+  "title_fa": "کودکان بازمانده از تحصیل، دوره ابتدایی، به تفکیک جنسیت",
+  "last_updated": "2024",
+  "data_sha256": "61254cd81248ed7fb2da3a92620ea0c6878ea18060bc1d10d1637cfe81606cb3",
+  "update_cadence": "quarterly",
+  "source": "wdi",
+  "method": "Nominal figures are the source figures. Constant 2015 US$ (World Bank) is local prices converted at the 2015 exchange rate. US$ adjusted with US CPI-U, base 2015, multiplies a nominal dollar amount by (CPI-U 2015 / CPI-U of that year); CPI-U is the BLS annual average of FRED CPIAUCSL, rebased to 2015=100. Rial and toman series for Iran, when a real series is offered, use the Iranian CPI in data/processed/deflators_annual.json, base 2015. A real series is not a substitute for the nominal series.",
+  "units": ""
 }

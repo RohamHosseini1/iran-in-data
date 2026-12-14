@@ -20,5 +20,11 @@
     }
   ],
   "category_fa": "مقایسه‌ای: کلان / حساب‌های ملی",
-  "title_fa": "ونزوئلا در بستر جهانی/منطقه‌ای: پیش‌بینی‌های IMF از تولید ناخالص داخلی و تورم (2021-2024)"
+  "title_fa": "ونزوئلا در بستر جهانی/منطقه‌ای: پیش‌بینی‌های IMF از تولید ناخالص داخلی و تورم (2021-2024)",
+  "last_updated": "2024",
+  "data_sha256": "a311d1fc62423dea70ea892b8726e7c20b26c4f8407c2b02c152e5e9c3cf6582",
+  "update_cadence": "as published",
+  "source": "ovf-venezuela:imf-via-ovf",
+  "method": "Nominal figures are the source figures. Constant 2015 US$ (World Bank) is local prices converted at the 2015 exchange rate. US$ adjusted with US CPI-U, base 2015, multiplies a nominal dollar amount by (CPI-U 2015 / CPI-U of that year); CPI-U is the BLS annual average of FRED CPIAUCSL, rebased to 2015=100. Rial and toman series for Iran, when a real series is offered, use the Iranian CPI in data/processed/deflators_annual.json, base 2015. A real series is not a substitute for the nominal series.",
+  "units": "% real GDP growth; % annual inflation"
 }

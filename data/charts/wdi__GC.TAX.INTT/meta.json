@@ -35,5 +35,11 @@
     "note": "WDI never published a current-USD variant of this indicator (LCU-only). Both nominal and real (2015-base) USD variants are computed by this project from the LCU value using each country's own FX rate + CPI. Iran: parallel/black-market rate for 1979-present. Venezuela/Argentina: parallel/black-market rate for their own documented divergence eras. All other countries: WDI official PA.NUS.FCRF. See docs/bookkeeping.md and data/processed/fx_cpi_lookup_<iso3>.json."
   },
   "category_fa": "مالیه دولت",
-  "title_fa": "مالیات بر تجارت بین‌المللی"
+  "title_fa": "مالیات بر تجارت بین‌المللی",
+  "last_updated": "2024",
+  "data_sha256": "9d7590453e0baafba28951bfa26a5821a8c20471458f5679c14e70d9ace343b2",
+  "update_cadence": "quarterly",
+  "source": "wdi",
+  "method": "Nominal figures are the source figures. Constant 2015 US$ (World Bank) is local prices converted at the 2015 exchange rate. US$ adjusted with US CPI-U, base 2015, multiplies a nominal dollar amount by (CPI-U 2015 / CPI-U of that year); CPI-U is the BLS annual average of FRED CPIAUCSL, rebased to 2015=100. Rial and toman series for Iran, when a real series is offered, use the Iranian CPI in data/processed/deflators_annual.json, base 2015. A real series is not a substitute for the nominal series.",
+  "units": "current US$ (computed); constant 2015 US$ (computed)"
 }

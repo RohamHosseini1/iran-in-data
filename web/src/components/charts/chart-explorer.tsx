@@ -20,6 +20,8 @@ import {
   friendlyVariantLabel,
   pickDefaultVariant,
 } from "@/lib/charts/variant-labels";
+import { groupOf, measureGroups } from "@/lib/charts/modality";
+import { reshapeAligned, type Grain, type RangeKey } from "@/lib/charts/period";
 import { formatFull, labelUnitText } from "@/lib/charts/unit-format";
 import {
   formatYearFor,
@@ -49,6 +51,9 @@ interface ChartExplorerProps {
   events?: ChartEventDetail[];
   /** Laws/regulations: the quiet grey annotation layer. */
   laws?: ChartLawDetail[];
+  /** Other measures of this same subject, each a smaller chart. */
+  secondary?: { code: string; label: string; unit: string; svg: string }[];
+  primaryCode?: string;
 }
 
 const STRINGS = {
@@ -128,14 +133,22 @@ export function ChartExplorer({
   ssrSvg,
   events = [],
   laws = [],
+  secondary = [],
+  primaryCode,
 }: ChartExplorerProps) {
   const t = STRINGS[locale];
   const fa = locale === "fa";
   const { resolvedTheme } = useTheme();
 
   const [variantCode, setVariantCode] = useChartVariant(
-    pickDefaultVariant(payload.variants)
+    primaryCode || pickDefaultVariant(payload.variants)
   );
+  const [grain, setGrain] = React.useState<Grain>("daily");
+  const [range, setRange] = React.useState<RangeKey>(() => {
+    const t = payload.subYear?.times;
+    if (!t || t.length < 2) return "all";
+    return t[t.length - 1] - t[0] > 366 * 5 * 86400000 ? "5Y" : "all";
+  });
   const [calendar, setCalendar] = usePref<CalendarSystem>(
     "calendar",
     "gregorian"
@@ -208,8 +221,31 @@ export function ChartExplorer({
   // Sub-year (time-axis) mode: real daily/monthly detail for this measure.
   // Tick labels stay Gregorian below year level (converting month/day into
   // other calendar systems would claim dates we haven't computed).
+  const shownSub = React.useMemo(() => {
+    const sub = payload.subYear;
+    if (!sub) return undefined;
+    const keys: { code: string; iso: string }[] = [];
+    const columns: (number | null)[][] = [];
+    for (const [code, byCountry] of Object.entries(sub.values)) {
+      for (const [iso, arr] of Object.entries(byCountry)) {
+        keys.push({ code, iso });
+        columns.push(arr);
+      }
+    }
+    const shaped = reshapeAligned(sub.times, columns, grain, range);
+    const values: NonNullable<typeof sub>["values"] = {};
+    keys.forEach((k, i) => {
+      (values[k.code] ??= {})[k.iso] = shaped.columns[i];
+    });
+    return {
+      times: shaped.times,
+      labels: shaped.times.map((t) => new Date(t).toISOString().slice(0, 10)),
+      values,
+    };
+  }, [payload.subYear, grain, range]);
+
   const subValues =
-    chartType === "line" ? payload.subYear?.values[variantCode] : undefined;
+    chartType === "line" ? shownSub?.values[variantCode] : undefined;
   const timeMode = !!subValues && Object.keys(subValues).length > 0;
 
   const formatTime = React.useMemo(() => {
@@ -236,9 +272,17 @@ export function ChartExplorer({
     );
   }, [fa, payload.countries]);
 
+  const groups = React.useMemo(
+    () => measureGroups(payload.variants),
+    [payload.variants]
+  );
+  const activeGroup = groupOf(groups, variantCode) ?? groups[0];
+  const dropdownVariants = activeGroup?.variants ?? payload.variants;
+  const iranOnly =
+    payload.countries.length === 1 && payload.countries[0]?.iso === "IRN";
   const variant = payload.variants.find((v) => v.code === variantCode);
   const variantDisplay = variant
-    ? friendlyVariantLabel(variant.label, locale)
+    ? friendlyVariantLabel(variant.label, locale, { iranOnly })
     : "";
 
   // Laws are already sorted strongest-first. A broad law (a VAT act) attaches to many
@@ -312,18 +356,18 @@ export function ChartExplorer({
         year: l.year,
         title: fa ? l.titleFa : l.titleEn || l.titleFa,
       })),
-      subYear: payload.subYear,
+      subYear: shownSub,
       formatTime,
     });
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [payload, variantCode, activeCountries, formatYear, resolvedTheme, mounted, fa, chartType, variant, displayNames, markerEvents, markerLaws, formatTime]);
+  }, [payload, variantCode, activeCountries, formatYear, resolvedTheme, mounted, fa, chartType, variant, displayNames, markerEvents, markerLaws, formatTime, shownSub]);
 
   const zoomExtent = React.useMemo(
     () =>
-      timeMode
-        ? subYearExtent(payload.subYear!, variantCode, activeCountries)
+      timeMode && shownSub
+        ? subYearExtent(shownSub, variantCode, activeCountries)
         : dataExtent(payload, variantCode, activeCountries),
-    [timeMode, payload, variantCode, activeCountries]
+    [timeMode, shownSub, payload, variantCode, activeCountries]
   );
 
   // Event hover card (Overwatch-style: marker hover → details beside chart).
@@ -406,7 +450,41 @@ export function ChartExplorer({
 
       {/* Settings: measure and calendar only — style lives with the view. */}
       <div className="flex flex-wrap items-end gap-x-10 gap-y-4 border-b border-border/60 px-4 py-3.5">
-        {payload.variants.length > 1 && (
+        {payload.subYear ? (
+          <div className="flex flex-col gap-1.5">
+            <span className="data-label">{fa ? "تواتر" : "Frequency"}</span>
+            <div className="flex border border-border/70">
+              {(["daily", "weekly", "monthly"] as const).map((g) => (
+                <button
+                  key={g}
+                  type="button"
+                  onClick={() => setGrain(g)}
+                  className={`data-label px-2 py-1 ${grain === g ? "bg-secondary text-secondary-foreground" : "text-muted-foreground"}`}
+                >
+                  {g === "daily" ? (fa ? "روزانه" : "Daily") : g === "weekly" ? (fa ? "هفتگی" : "Weekly") : fa ? "ماهانه" : "Monthly"}
+                </button>
+              ))}
+            </div>
+          </div>
+        ) : null}
+        {payload.subYear ? (
+          <div className="flex flex-col gap-1.5">
+            <span className="data-label">{fa ? "بازه" : "Range"}</span>
+            <div className="flex border border-border/70">
+              {(["1M", "6M", "1Y", "5Y", "all"] as const).map((r) => (
+                <button
+                  key={r}
+                  type="button"
+                  onClick={() => setRange(r)}
+                  className={`data-label px-2 py-1 ${range === r ? "bg-secondary text-secondary-foreground" : "text-muted-foreground"}`}
+                >
+                  {r === "all" ? (fa ? "همه" : "All") : r}
+                </button>
+              ))}
+            </div>
+          </div>
+        ) : null}
+        {dropdownVariants.length > 1 && (
           <div className="flex flex-col gap-1.5">
             <span className="data-label">{t.measure}</span>
             <Select
@@ -417,9 +495,9 @@ export function ChartExplorer({
                 <SelectValue>{variantDisplay}</SelectValue>
               </SelectTrigger>
               <SelectContent>
-                {payload.variants.map((v) => (
+                {dropdownVariants.map((v) => (
                   <SelectItem key={v.code} value={v.code} className="text-xs">
-                    {friendlyVariantLabel(v.label, locale)}
+                    {friendlyVariantLabel(v.label, locale, { iranOnly })}
                   </SelectItem>
                 ))}
               </SelectContent>
@@ -484,6 +562,52 @@ export function ChartExplorer({
             onEventHover={markerEvents.length ? handleEventHover : undefined}
             onLawHover={markerLaws.length ? handleLawHover : undefined}
           />
+          {variant ? (
+            <p className="data-label px-2 pt-1">
+              {variantDisplay}
+              {variant.unit ? ` · ${variant.unit}` : ""}
+            </p>
+          ) : null}
+          {primaryCode && variantCode !== primaryCode ? (
+            <button
+              type="button"
+              onClick={() => setVariantCode(primaryCode)}
+              className="data-label mx-2 mt-2 border border-border px-2 py-1"
+            >
+              {fa ? "بازگشت به نمودار اصلی" : "Back to the main chart"}
+            </button>
+          ) : null}
+          {secondary.length > 0 ? (
+            <div className="mt-4 grid gap-3 border-t border-border/60 px-2 pt-4 sm:grid-cols-2">
+              {secondary.map((s) => (
+                <figure key={s.code} className="border border-border/70 bg-card/40 p-2">
+                  <figcaption className="mb-1 flex items-start justify-between gap-2">
+                    <span>
+                      <span className="block text-sm">{s.label}</span>
+                      {s.unit ? <span className="data-label">{s.unit}</span> : null}
+                    </span>
+                    <button
+                      type="button"
+                      onClick={() => setVariantCode(s.code)}
+                      className="data-label shrink-0 border border-border px-2 py-1"
+                    >
+                      {variantCode === s.code
+                        ? fa
+                          ? "در حال نمایش"
+                          : "Showing"
+                        : fa
+                          ? "بزرگ‌نمایی"
+                          : "Full size"}
+                    </button>
+                  </figcaption>
+                  <div
+                    className="overflow-hidden"
+                    dangerouslySetInnerHTML={{ __html: s.svg }}
+                  />
+                </figure>
+              ))}
+            </div>
+          ) : null}
           {hoveredLaw && !hovered ? (
             <div
               className="rise-in pointer-events-none absolute top-4 z-10 w-72 max-w-[70%] border bg-card/95 p-3 shadow-lg backdrop-blur-sm"

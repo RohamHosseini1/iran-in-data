@@ -35,5 +35,11 @@
     }
   ],
   "category_fa": "مصرف مواد غذایی",
-  "title_fa": "مصرف سرانه برنج (معادل سفید)"
+  "title_fa": "مصرف سرانه برنج (معادل سفید)",
+  "last_updated": "2013",
+  "data_sha256": "1e40e6c76075ded965da3b9931017a6a3a4cad1500719898ef59288ccd3240e1",
+  "update_cadence": "annually",
+  "source": "faostat-fbs+fbsh",
+  "method": "Nominal figures are the source figures. Constant 2015 US$ (World Bank) is local prices converted at the 2015 exchange rate. US$ adjusted with US CPI-U, base 2015, multiplies a nominal dollar amount by (CPI-U 2015 / CPI-U of that year); CPI-U is the BLS annual average of FRED CPIAUCSL, rebased to 2015=100. Rial and toman series for Iran, when a real series is offered, use the Iranian CPI in data/processed/deflators_annual.json, base 2015. A real series is not a substitute for the nominal series.",
+  "units": "kg/cap; kcal/cap/d"
 }

@@ -1,0 +1,33 @@
+{
+  "chart_id": "pahlavi_hh__dairy_consumption_by_type_1972_1977__low_value_consumption_butter_fat_equivalent_tons",
+  "title": "Low value consumption, butter, Fat equivalent tons",
+  "title_fa": "Low value consumption, butter, Fat equivalent tons",
+  "category": "Household Consumption & Expenditure",
+  "category_fa": "مصرف و هزینه خانوار",
+  "sources": "pahlavi-era-primary-extraction",
+  "n_rows": 2,
+  "year_range": [
+    "1972",
+    "1977"
+  ],
+  "countries": [
+    "IRN"
+  ],
+  "citations": [
+    {
+      "source_org": "International Bank for Reconstruction and Development (World Bank) Agricultural Task Force (IBRD)",
+      "source_url": "https://openknowledge.worldbank.org (World Bank Archives, Iran country documents)",
+      "access_date": "2026-07-13",
+      "time_range": "",
+      "match_confidence": "fuzzy:4tok:wb1974-dairy-consumption-patterns-1972-1977"
+    }
+  ],
+  "split_from": "pahlavi_hh__dairy_consumption_by_type_1972_1977",
+  "split_reason": "Moved off pahlavi_hh__dairy_consumption_by_type_1972_1977: a different good.",
+  "last_updated": "1977",
+  "data_sha256": "93e1eb2b5f405f14d29984edc34d7e4c514d6286f26db758b76d312fb3a47e7c",
+  "update_cadence": "as published",
+  "source": "pahlavi-era-primary-extraction",
+  "method": "Nominal figures are the source figures. Constant 2015 US$ (World Bank) is local prices converted at the 2015 exchange rate. US$ adjusted with US CPI-U, base 2015, multiplies a nominal dollar amount by (CPI-U 2015 / CPI-U of that year); CPI-U is the BLS annual average of FRED CPIAUCSL, rebased to 2015=100. Rial and toman series for Iran, when a real series is offered, use the Iranian CPI in data/processed/deflators_annual.json, base 2015. A real series is not a substitute for the nominal series.",
+  "units": "fat-equivalent tons"
+}

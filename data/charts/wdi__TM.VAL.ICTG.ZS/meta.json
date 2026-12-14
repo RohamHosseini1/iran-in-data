@@ -30,5 +30,11 @@
     }
   ],
   "category_fa": "تجارت (واردات)",
-  "title_fa": "واردات کالاهای فناوری اطلاعات و ارتباطات"
+  "title_fa": "واردات کالاهای فناوری اطلاعات و ارتباطات",
+  "last_updated": "2024",
+  "data_sha256": "fae98cf596cd815c747b79c222a2afb4fddfe4c8cdcfb6dbd5617cb58c85f1de",
+  "update_cadence": "quarterly",
+  "source": "wdi",
+  "method": "Nominal figures are the source figures. Constant 2015 US$ (World Bank) is local prices converted at the 2015 exchange rate. US$ adjusted with US CPI-U, base 2015, multiplies a nominal dollar amount by (CPI-U 2015 / CPI-U of that year); CPI-U is the BLS annual average of FRED CPIAUCSL, rebased to 2015=100. Rial and toman series for Iran, when a real series is offered, use the Iranian CPI in data/processed/deflators_annual.json, base 2015. A real series is not a substitute for the nominal series.",
+  "units": ""
 }

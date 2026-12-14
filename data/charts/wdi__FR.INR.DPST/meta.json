@@ -1,0 +1,38 @@
+{
+  "chart_id": "wdi__FR.INR.DPST",
+  "title": "Deposit interest rate (%)",
+  "title_fa": "Deposit interest rate (%)",
+  "category": "Financial Sector (Interest Rates)",
+  "category_fa": "بخش مالی (نرخ بهره)",
+  "sources": "wdi",
+  "n_rows": 181,
+  "year_range": [
+    "1978",
+    "2025"
+  ],
+  "countries": [
+    "ARG",
+    "IRN",
+    "KOR",
+    "RUS",
+    "TUR",
+    "VEN",
+    "IRQ"
+  ],
+  "citations": [
+    {
+      "source_org": "World Bank, World Development Indicators",
+      "source_url": "https://data.worldbank.org/indicator/FR.INR.RINR",
+      "access_date": "2026-07-13",
+      "time_range": ""
+    }
+  ],
+  "split_from": "wdi__FR.INR",
+  "split_reason": "Split from wdi__FR.INR: a different indicator (FR.INR.DPST).",
+  "last_updated": "2025",
+  "data_sha256": "f3b347b24cbd9ab81b958b3b51e9cc34b0353a72bd3a2cb61170b6a07a9fd30f",
+  "update_cadence": "quarterly",
+  "source": "wdi",
+  "method": "Nominal figures are the source figures. Constant 2015 US$ (World Bank) is local prices converted at the 2015 exchange rate. US$ adjusted with US CPI-U, base 2015, multiplies a nominal dollar amount by (CPI-U 2015 / CPI-U of that year); CPI-U is the BLS annual average of FRED CPIAUCSL, rebased to 2015=100. Rial and toman series for Iran, when a real series is offered, use the Iranian CPI in data/processed/deflators_annual.json, base 2015. A real series is not a substitute for the nominal series.",
+  "units": ""
+}

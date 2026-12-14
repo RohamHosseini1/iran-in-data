@@ -20,5 +20,11 @@
   ],
   "countries": [
     "IRN"
-  ]
+  ],
+  "last_updated": "1976",
+  "data_sha256": "c842d86f8f7081f0cd35f1f2ecc763d4d7c03ed7ee5406b00294938acf1649f2",
+  "update_cadence": "as published",
+  "source": "iran-media-history:iranica-cinema-history",
+  "method": "Nominal figures are the source figures. Constant 2015 US$ (World Bank) is local prices converted at the 2015 exchange rate. US$ adjusted with US CPI-U, base 2015, multiplies a nominal dollar amount by (CPI-U 2015 / CPI-U of that year); CPI-U is the BLS annual average of FRED CPIAUCSL, rebased to 2015=100. Rial and toman series for Iran, when a real series is offered, use the Iranian CPI in data/processed/deflators_annual.json, base 2015. A real series is not a substitute for the nominal series.",
+  "units": "count; rials"
 }

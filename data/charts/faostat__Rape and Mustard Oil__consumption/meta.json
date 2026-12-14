@@ -35,5 +35,11 @@
     }
   ],
   "category_fa": "مصرف مواد غذایی",
-  "title_fa": "مصرف سرانه روغن کلزا و خردل"
+  "title_fa": "مصرف سرانه روغن کلزا و خردل",
+  "last_updated": "2023",
+  "data_sha256": "bf08e405304abb23290fcd19fefd83a6c807d8b4c611ae2a7058fb2a704e608e",
+  "update_cadence": "annually",
+  "source": "faostat-fbs+fbsh",
+  "method": "Nominal figures are the source figures. Constant 2015 US$ (World Bank) is local prices converted at the 2015 exchange rate. US$ adjusted with US CPI-U, base 2015, multiplies a nominal dollar amount by (CPI-U 2015 / CPI-U of that year); CPI-U is the BLS annual average of FRED CPIAUCSL, rebased to 2015=100. Rial and toman series for Iran, when a real series is offered, use the Iranian CPI in data/processed/deflators_annual.json, base 2015. A real series is not a substitute for the nominal series.",
+  "units": "kg/cap; kcal/cap/d"
 }

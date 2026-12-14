@@ -1,0 +1,41 @@
+{
+  "chart_id": "wdi__SI.DST.FRST.20",
+  "title": "Income share held by lowest 20%",
+  "title_fa": "Income share held by lowest 20%",
+  "category": "Poverty & Inequality",
+  "category_fa": "فقر و نابرابری",
+  "sources": "wdi",
+  "n_rows": 268,
+  "year_range": [
+    "1963",
+    "2024"
+  ],
+  "countries": [
+    "ARG",
+    "IRN",
+    "ITA",
+    "KOR",
+    "RUS",
+    "ESP",
+    "TUR",
+    "USA",
+    "VEN",
+    "IRQ"
+  ],
+  "citations": [
+    {
+      "source_org": "World Bank, World Development Indicators",
+      "source_url": "https://data.worldbank.org/indicator/SI.DST.FRST.10",
+      "access_date": "2026-07-13",
+      "time_range": ""
+    }
+  ],
+  "split_from": "wdi__SI.DST.FRST",
+  "split_reason": "Split from wdi__SI.DST.FRST: a different indicator (SI.DST.FRST.20).",
+  "last_updated": "2024",
+  "data_sha256": "2ac9105302e95fe44cf972f459acb3412772eab9ff7b39486ad89a1c85b57806",
+  "update_cadence": "quarterly",
+  "source": "wdi",
+  "method": "Nominal figures are the source figures. Constant 2015 US$ (World Bank) is local prices converted at the 2015 exchange rate. US$ adjusted with US CPI-U, base 2015, multiplies a nominal dollar amount by (CPI-U 2015 / CPI-U of that year); CPI-U is the BLS annual average of FRED CPIAUCSL, rebased to 2015=100. Rial and toman series for Iran, when a real series is offered, use the Iranian CPI in data/processed/deflators_annual.json, base 2015. A real series is not a substitute for the nominal series.",
+  "units": ""
+}

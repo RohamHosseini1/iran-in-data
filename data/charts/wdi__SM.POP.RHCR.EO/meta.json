@@ -1,0 +1,42 @@
+{
+  "chart_id": "wdi__SM.POP.RHCR.EO",
+  "title": "Refugees under the mandate of the UNHCR by country or territory of origin",
+  "title_fa": "Refugees under the mandate of the UNHCR by country or territory of origin",
+  "category": "Migration",
+  "category_fa": "مهاجرت",
+  "sources": "wdi",
+  "n_rows": 462,
+  "year_range": [
+    "1964",
+    "2025"
+  ],
+  "countries": [
+    "ARG",
+    "IRN",
+    "ITA",
+    "KOR",
+    "RUS",
+    "SAU",
+    "ESP",
+    "TUR",
+    "USA",
+    "VEN",
+    "IRQ"
+  ],
+  "citations": [
+    {
+      "source_org": "World Bank, World Development Indicators",
+      "source_url": "https://data.worldbank.org/indicator/SM.POP.RHCR.EA",
+      "access_date": "2026-07-13",
+      "time_range": ""
+    }
+  ],
+  "split_from": "wdi__SM.POP.RHCR",
+  "split_reason": "Split from wdi__SM.POP.RHCR: a different indicator (SM.POP.RHCR.EO).",
+  "last_updated": "2025",
+  "data_sha256": "8ef6f606b853e9adfa63e5f1a663b06e1b03f3bf62735ae2223c67fb0bc7ce9a",
+  "update_cadence": "quarterly",
+  "source": "wdi",
+  "method": "Nominal figures are the source figures. Constant 2015 US$ (World Bank) is local prices converted at the 2015 exchange rate. US$ adjusted with US CPI-U, base 2015, multiplies a nominal dollar amount by (CPI-U 2015 / CPI-U of that year); CPI-U is the BLS annual average of FRED CPIAUCSL, rebased to 2015=100. Rial and toman series for Iran, when a real series is offered, use the Iranian CPI in data/processed/deflators_annual.json, base 2015. A real series is not a substitute for the nominal series.",
+  "units": ""
+}

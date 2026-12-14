@@ -30,5 +30,11 @@
     }
   ],
   "category_fa": "محیط‌زیست (زمین و منابع)",
-  "title_fa": "برداشت سالانه آب شیرین، کشاورزی (درصد از کل برداشت آب شیرین)"
+  "title_fa": "برداشت سالانه آب شیرین، کشاورزی (درصد از کل برداشت آب شیرین)",
+  "last_updated": "2022",
+  "data_sha256": "b570c8ce550a850c46960dc6b77685b6be249358e9684fe23a292338a66d1f80",
+  "update_cadence": "quarterly",
+  "source": "wdi",
+  "method": "Nominal figures are the source figures. Constant 2015 US$ (World Bank) is local prices converted at the 2015 exchange rate. US$ adjusted with US CPI-U, base 2015, multiplies a nominal dollar amount by (CPI-U 2015 / CPI-U of that year); CPI-U is the BLS annual average of FRED CPIAUCSL, rebased to 2015=100. Rial and toman series for Iran, when a real series is offered, use the Iranian CPI in data/processed/deflators_annual.json, base 2015. A real series is not a substitute for the nominal series.",
+  "units": ""
 }

@@ -20,5 +20,11 @@
     }
   ],
   "category_fa": "زیرساخت (حمل‌ونقل) / مالیه دولت",
-  "title_fa": "هزینه تجمعی تأمین مالی راه‌آهن سراسری ایران (1938-39)"
+  "title_fa": "هزینه تجمعی تأمین مالی راه‌آهن سراسری ایران (1938-39)",
+  "last_updated": "1939",
+  "data_sha256": "fb8f41a7fd6a23cc35553fe361567c7446c8e5fb4c048dbd2e8d68758e1be8d5",
+  "update_cadence": "as published",
+  "source": "iran-sugar-tea-history:trans-iranian-railway-financing-context",
+  "method": "Nominal figures are the source figures. Constant 2015 US$ (World Bank) is local prices converted at the 2015 exchange rate. US$ adjusted with US CPI-U, base 2015, multiplies a nominal dollar amount by (CPI-U 2015 / CPI-U of that year); CPI-U is the BLS annual average of FRED CPIAUCSL, rebased to 2015=100. Rial and toman series for Iran, when a real series is offered, use the Iranian CPI in data/processed/deflators_annual.json, base 2015. A real series is not a substitute for the nominal series.",
+  "units": "rials; current US$ (computed); constant 2015 US$ (computed)"
 }

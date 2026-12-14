@@ -21,5 +21,11 @@
     }
   ],
   "category_fa": "مالیه دولت",
-  "title_fa": "شاخص‌های روایی ساختار مالی دولت (1920-1977)"
+  "title_fa": "شاخص‌های روایی ساختار مالی دولت (1920-1977)",
+  "last_updated": "mid-1960s",
+  "data_sha256": "ca6535b7c95f406900a2f583e316e52da5a7c089efa6986bbb09cc648bc7011a",
+  "update_cadence": "as published",
+  "source": "pahlavi-era-primary-extraction",
+  "method": "Nominal figures are the source figures. Constant 2015 US$ (World Bank) is local prices converted at the 2015 exchange rate. US$ adjusted with US CPI-U, base 2015, multiplies a nominal dollar amount by (CPI-U 2015 / CPI-U of that year); CPI-U is the BLS annual average of FRED CPIAUCSL, rebased to 2015=100. Rial and toman series for Iran, when a real series is offered, use the Iranian CPI in data/processed/deflators_annual.json, base 2015. A real series is not a substitute for the nominal series.",
+  "units": "percent; million rials; current US$ (computed); constant 2015 US$ (computed); percent per annum; billion rials (approx. $650m)"
 }

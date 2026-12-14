@@ -20,5 +20,11 @@
     }
   ],
   "category_fa": "صنعت / ارزش افزوده بخشی",
-  "title_fa": "تولید کالاهای مصرفی و صنعتی ساخته‌شده (خودرو، تلویزیون، یخچال، سیمان)"
+  "title_fa": "تولید کالاهای مصرفی و صنعتی ساخته‌شده (خودرو، تلویزیون، یخچال، سیمان)",
+  "last_updated": "n/a",
+  "data_sha256": "7392c5d638d213a9b777834e19a2ce52a282e0a392dd2e760147ce7e0443e949",
+  "update_cadence": "as published",
+  "source": "cia-iran-economy",
+  "method": "Nominal figures are the source figures. Constant 2015 US$ (World Bank) is local prices converted at the 2015 exchange rate. US$ adjusted with US CPI-U, base 2015, multiplies a nominal dollar amount by (CPI-U 2015 / CPI-U of that year); CPI-U is the BLS annual average of FRED CPIAUCSL, rebased to 2015=100. Rial and toman series for Iran, when a real series is offered, use the Iranian CPI in data/processed/deflators_annual.json, base 2015. A real series is not a substitute for the nominal series.",
+  "units": "as labeled in item name; percent; million USD; million USD (about); index; percent (increase over period)"
 }

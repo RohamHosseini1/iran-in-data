@@ -30,5 +30,11 @@
     }
   ],
   "category_fa": "انرژی",
-  "title_fa": "تولید ناخالص داخلی به ازای هر واحد مصرف انرژی (دلار برابری قدرت خرید به ازای هر کیلوگرم معادل نفت)"
+  "title_fa": "تولید ناخالص داخلی به ازای هر واحد مصرف انرژی (دلار برابری قدرت خرید به ازای هر کیلوگرم معادل نفت)",
+  "last_updated": "2024",
+  "data_sha256": "fdd74a3e7de4c1756f0e02d2ba9b944aaab13f441b710c76c4e304933f40c0bc",
+  "update_cadence": "quarterly",
+  "source": "wdi",
+  "method": "Nominal figures are the source figures. Constant 2015 US$ (World Bank) is local prices converted at the 2015 exchange rate. US$ adjusted with US CPI-U, base 2015, multiplies a nominal dollar amount by (CPI-U 2015 / CPI-U of that year); CPI-U is the BLS annual average of FRED CPIAUCSL, rebased to 2015=100. Rial and toman series for Iran, when a real series is offered, use the Iranian CPI in data/processed/deflators_annual.json, base 2015. A real series is not a substitute for the nominal series.",
+  "units": ""
 }

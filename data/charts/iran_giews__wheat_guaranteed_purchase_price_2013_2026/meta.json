@@ -20,5 +20,11 @@
     }
   ],
   "category_fa": "مالیه دولت",
-  "title_fa": "قیمت تضمینی خرید گندم دولتی، معمولی و دوروم (2013-2026)"
+  "title_fa": "قیمت تضمینی خرید گندم دولتی، معمولی و دوروم (2013-2026)",
+  "last_updated": "2026",
+  "data_sha256": "d0982606f2b10b3f6035d3c2668312d2c25122489eea00bc2eeba53b0f6f06ba",
+  "update_cadence": "as published",
+  "source": "fao-giews",
+  "method": "Nominal figures are the source figures. Constant 2015 US$ (World Bank) is local prices converted at the 2015 exchange rate. US$ adjusted with US CPI-U, base 2015, multiplies a nominal dollar amount by (CPI-U 2015 / CPI-U of that year); CPI-U is the BLS annual average of FRED CPIAUCSL, rebased to 2015=100. Rial and toman series for Iran, when a real series is offered, use the Iranian CPI in data/processed/deflators_annual.json, base 2015. A real series is not a substitute for the nominal series.",
+  "units": "IRR/kg"
 }

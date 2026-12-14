@@ -25,5 +25,11 @@
     }
   ],
   "category_fa": "تولید کشاورزی",
-  "title_fa": "سطح زیر کشت سایر توت‌ها و میوه‌های جنس Vaccinium، طبقه‌بندی‌نشده (هکتار)"
+  "title_fa": "سطح زیر کشت سایر توت‌ها و میوه‌های جنس Vaccinium، طبقه‌بندی‌نشده (هکتار)",
+  "last_updated": "2024",
+  "data_sha256": "2bd2a112a18297f3ad9d9bb7d4800a3b6d26d74ea54fe0b1ad1f154634e9d2dd",
+  "update_cadence": "annually",
+  "source": "faostat-qcl",
+  "method": "Nominal figures are the source figures. Constant 2015 US$ (World Bank) is local prices converted at the 2015 exchange rate. US$ adjusted with US CPI-U, base 2015, multiplies a nominal dollar amount by (CPI-U 2015 / CPI-U of that year); CPI-U is the BLS annual average of FRED CPIAUCSL, rebased to 2015=100. Rial and toman series for Iran, when a real series is offered, use the Iranian CPI in data/processed/deflators_annual.json, base 2015. A real series is not a substitute for the nominal series.",
+  "units": "ha"
 }

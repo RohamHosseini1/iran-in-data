@@ -3,20 +3,21 @@
   "title": "Pupils below minimum reading proficiency at end of primary, by sex (%). Low GAML threshold",
   "category": "Education",
   "sources": "wdi",
-  "n_rows": 58,
+  "n_rows": 93,
   "year_range": [
     "2001",
     "2021"
   ],
   "countries": [
     "ARG",
-    "ESP",
     "IRN",
     "ITA",
     "KOR",
     "SAU",
+    "ESP",
     "TUR",
-    "USA"
+    "USA",
+    "RUS"
   ],
   "citations": [
     {
@@ -27,5 +28,11 @@
     }
   ],
   "category_fa": "آموزش",
-  "title_fa": "دانش‌آموزان زیر حداقل مهارت خواندن در پایان دوره ابتدایی، به تفکیک جنسیت (درصد). آستانه پایین GAML"
+  "title_fa": "دانش‌آموزان زیر حداقل مهارت خواندن در پایان دوره ابتدایی، به تفکیک جنسیت (درصد). آستانه پایین GAML",
+  "last_updated": "2021",
+  "data_sha256": "949512c04b82693bc14abe60223610349447729ae18da664e050f4e15589482a",
+  "update_cadence": "quarterly",
+  "source": "wdi",
+  "method": "Nominal figures are the source figures. Constant 2015 US$ (World Bank) is local prices converted at the 2015 exchange rate. US$ adjusted with US CPI-U, base 2015, multiplies a nominal dollar amount by (CPI-U 2015 / CPI-U of that year); CPI-U is the BLS annual average of FRED CPIAUCSL, rebased to 2015=100. Rial and toman series for Iran, when a real series is offered, use the Iranian CPI in data/processed/deflators_annual.json, base 2015. A real series is not a substitute for the nominal series.",
+  "units": ""
 }

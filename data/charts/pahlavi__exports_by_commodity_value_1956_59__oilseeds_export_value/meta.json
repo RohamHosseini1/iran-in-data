@@ -1,0 +1,33 @@
+{
+  "chart_id": "pahlavi__exports_by_commodity_value_1956_59__oilseeds_export_value",
+  "title": "Oilseeds, Export Value",
+  "title_fa": "Oilseeds, Export Value",
+  "category": "Trade (Exports)",
+  "category_fa": "تجارت (صادرات)",
+  "sources": "pahlavi-era-primary-extraction",
+  "n_rows": 3,
+  "year_range": [
+    "1957",
+    "1959"
+  ],
+  "countries": [
+    "IRN"
+  ],
+  "citations": [
+    {
+      "source_org": "International Bank for Reconstruction and Development (World Bank)",
+      "source_url": "https://openknowledge.worldbank.org (World Bank Archives, Iran country documents)",
+      "access_date": "2026-07-12",
+      "time_range": "",
+      "match_confidence": "fuzzy:4tok:wb1960-exports-by-commodities-1956-1959"
+    }
+  ],
+  "split_from": "pahlavi__exports_by_commodity_value_1956_59",
+  "split_reason": "Commodity split from pahlavi__exports_by_commodity_value_1956_59. The combined page is unchanged.",
+  "last_updated": "1958/59",
+  "data_sha256": "2f0b253884177b519475a35bc327af5514855e6f6b158fbabcb3c2b5a9312450",
+  "update_cadence": "as published",
+  "source": "pahlavi-era-primary-extraction",
+  "method": "Nominal figures are the source figures. Constant 2015 US$ (World Bank) is local prices converted at the 2015 exchange rate. US$ adjusted with US CPI-U, base 2015, multiplies a nominal dollar amount by (CPI-U 2015 / CPI-U of that year); CPI-U is the BLS annual average of FRED CPIAUCSL, rebased to 2015=100. Rial and toman series for Iran, when a real series is offered, use the Iranian CPI in data/processed/deflators_annual.json, base 2015. A real series is not a substitute for the nominal series.",
+  "units": "US dollar millions"
+}

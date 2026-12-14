@@ -21,5 +21,11 @@
   ],
   "countries": [
     "IRN"
-  ]
+  ],
+  "last_updated": "1969/70",
+  "data_sha256": "05b75c81030d9dcc26dc24dab0f0a3da44448052068c229d45ee0a132c973c73",
+  "update_cadence": "as published",
+  "source": "pahlavi-era-primary-extraction",
+  "method": "Nominal figures are the source figures. Constant 2015 US$ (World Bank) is local prices converted at the 2015 exchange rate. US$ adjusted with US CPI-U, base 2015, multiplies a nominal dollar amount by (CPI-U 2015 / CPI-U of that year); CPI-U is the BLS annual average of FRED CPIAUCSL, rebased to 2015=100. Rial and toman series for Iran, when a real series is offered, use the Iranian CPI in data/processed/deflators_annual.json, base 2015. A real series is not a substitute for the nominal series.",
+  "units": "billion rials (year-end stock level; 1 US$ = 75.7 rials per report); current US$ (computed); constant 2015 US$ (computed)"
 }

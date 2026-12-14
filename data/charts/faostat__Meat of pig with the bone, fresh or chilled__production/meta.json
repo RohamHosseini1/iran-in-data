@@ -28,5 +28,11 @@
     }
   ],
   "category_fa": "تولید کشاورزی",
-  "title_fa": "تولید گوشت خوک با استخوان، تازه یا سردکرده"
+  "title_fa": "تولید گوشت خوک با استخوان، تازه یا سردکرده",
+  "last_updated": "2024",
+  "data_sha256": "ad9340056eb0d4ad325548b476a97f338e929db97ac769b435c6f4a1b557d075",
+  "update_cadence": "annually",
+  "source": "faostat-qcl",
+  "method": "Nominal figures are the source figures. Constant 2015 US$ (World Bank) is local prices converted at the 2015 exchange rate. US$ adjusted with US CPI-U, base 2015, multiplies a nominal dollar amount by (CPI-U 2015 / CPI-U of that year); CPI-U is the BLS annual average of FRED CPIAUCSL, rebased to 2015=100. Rial and toman series for Iran, when a real series is offered, use the Iranian CPI in data/processed/deflators_annual.json, base 2015. A real series is not a substitute for the nominal series.",
+  "units": "kg/An; t; An"
 }

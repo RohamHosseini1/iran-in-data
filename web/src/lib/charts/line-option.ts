@@ -170,12 +170,29 @@ export function buildLineOption(input: LineOptionInput): EChartsOption {
   // Anchor the y-axis at zero for non-negative data so a floor of "7" never
   // reads as zero, and zooming never dips the axis below zero.
   let seriesMin = Infinity;
+  let seriesMax = -Infinity;
   for (const iso of active) {
     const arr = timeMode ? subValues![iso] : variantValues[iso];
     if (!arr) continue;
-    for (const v of arr) if (v != null && v < seriesMin) seriesMin = v;
+    for (const v of arr) {
+      if (v == null) continue;
+      if (v < seriesMin) seriesMin = v;
+      if (v > seriesMax) seriesMax = v;
+    }
   }
-  const yMin = Number.isFinite(seriesMin) && seriesMin >= 0 ? 0 : undefined;
+  const unitBlob = (unit || "").toLowerCase();
+  const isRate = /%|percent|index|rate|premium|per 1,?000/.test(unitBlob);
+  const narrow =
+    Number.isFinite(seriesMin) &&
+    seriesMax > 0 &&
+    seriesMin >= 0 &&
+    seriesMin / seriesMax >= 0.5;
+  // Levels that grow from a small base stay anchored at zero. Rates and
+  // prices that sit in a narrow band do not.
+  const yMin =
+    !isRate && !narrow && Number.isFinite(seriesMin) && seriesMin >= 0
+      ? 0
+      : undefined;
 
   const series: SeriesOption[] = [];
 

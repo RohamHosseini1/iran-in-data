@@ -30,5 +30,11 @@
     }
   ],
   "category_fa": "جمعیت‌شناسی و جمعیت",
-  "title_fa": "جمعیت گروه سنی 75 تا 79 سال، زنان (درصد از جمعیت زنان)"
+  "title_fa": "جمعیت گروه سنی 75 تا 79 سال، زنان (درصد از جمعیت زنان)",
+  "last_updated": "2025",
+  "data_sha256": "360001c950b13c4ac6bd73b0eab3f15e5d12f9b428c00fc634a660c08ba0ea8c",
+  "update_cadence": "quarterly",
+  "source": "wdi",
+  "method": "Nominal figures are the source figures. Constant 2015 US$ (World Bank) is local prices converted at the 2015 exchange rate. US$ adjusted with US CPI-U, base 2015, multiplies a nominal dollar amount by (CPI-U 2015 / CPI-U of that year); CPI-U is the BLS annual average of FRED CPIAUCSL, rebased to 2015=100. Rial and toman series for Iran, when a real series is offered, use the Iranian CPI in data/processed/deflators_annual.json, base 2015. A real series is not a substitute for the nominal series.",
+  "units": ""
 }

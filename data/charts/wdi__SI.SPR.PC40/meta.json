@@ -3,21 +3,21 @@
   "title": "Annualized average growth rate in per capita real survey mean consumption or income, bottom 40% of population",
   "category": "Poverty & Inequality",
   "sources": "wdi",
-  "n_rows": 9,
+  "n_rows": 27,
   "year_range": [
-    "2012",
+    "2006",
     "2024"
   ],
   "countries": [
     "ARG",
-    "ESP",
     "IRN",
-    "IRQ",
     "ITA",
     "KOR",
     "RUS",
+    "ESP",
     "TUR",
-    "USA"
+    "USA",
+    "IRQ"
   ],
   "citations": [
     {
@@ -28,5 +28,11 @@
     }
   ],
   "category_fa": "فقر و نابرابری",
-  "title_fa": "نرخ رشد سالانه سرانه مصرف یا درآمد واقعی، 40 درصد پایین جمعیت"
+  "title_fa": "نرخ رشد سالانه سرانه مصرف یا درآمد واقعی، 40 درصد پایین جمعیت",
+  "last_updated": "2024",
+  "data_sha256": "7280f09df159ff84dade06062255c78f815cd565b9186156f454d9e31f8f3739",
+  "update_cadence": "quarterly",
+  "source": "wdi",
+  "method": "Nominal figures are the source figures. Constant 2015 US$ (World Bank) is local prices converted at the 2015 exchange rate. US$ adjusted with US CPI-U, base 2015, multiplies a nominal dollar amount by (CPI-U 2015 / CPI-U of that year); CPI-U is the BLS annual average of FRED CPIAUCSL, rebased to 2015=100. Rial and toman series for Iran, when a real series is offered, use the Iranian CPI in data/processed/deflators_annual.json, base 2015. A real series is not a substitute for the nominal series.",
+  "units": ""
 }

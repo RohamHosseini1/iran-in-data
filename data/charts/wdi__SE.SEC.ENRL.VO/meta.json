@@ -1,0 +1,41 @@
+{
+  "chart_id": "wdi__SE.SEC.ENRL.VO",
+  "title": "Secondary education, vocational pupils",
+  "title_fa": "Secondary education, vocational pupils",
+  "category": "Education",
+  "category_fa": "آموزش",
+  "sources": "wdi",
+  "n_rows": 340,
+  "year_range": [
+    "1970",
+    "2018"
+  ],
+  "countries": [
+    "ARG",
+    "IRN",
+    "ITA",
+    "KOR",
+    "RUS",
+    "SAU",
+    "ESP",
+    "TUR",
+    "VEN",
+    "IRQ"
+  ],
+  "citations": [
+    {
+      "source_org": "World Bank, World Development Indicators",
+      "source_url": "https://data.worldbank.org/indicator/SE.SEC.ENRL.GC",
+      "access_date": "2026-07-13",
+      "time_range": ""
+    }
+  ],
+  "split_from": "wdi__SE.SEC.ENRL",
+  "split_reason": "Split from wdi__SE.SEC.ENRL: a different indicator (SE.SEC.ENRL.VO).",
+  "last_updated": "2018",
+  "data_sha256": "c1e4b8f1a2dd2e1cfc7d1fab675077cf376f9d9dcc158f8b2244a453946336f2",
+  "update_cadence": "quarterly",
+  "source": "wdi",
+  "method": "Nominal figures are the source figures. Constant 2015 US$ (World Bank) is local prices converted at the 2015 exchange rate. US$ adjusted with US CPI-U, base 2015, multiplies a nominal dollar amount by (CPI-U 2015 / CPI-U of that year); CPI-U is the BLS annual average of FRED CPIAUCSL, rebased to 2015=100. Rial and toman series for Iran, when a real series is offered, use the Iranian CPI in data/processed/deflators_annual.json, base 2015. A real series is not a substitute for the nominal series.",
+  "units": ""
+}

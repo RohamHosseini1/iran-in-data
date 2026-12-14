@@ -30,5 +30,11 @@
     }
   ],
   "category_fa": "نیروی کار و اشتغال",
-  "title_fa": "نیروی کار با تحصیلات عالی، مردان (درصد از جمعیت مردان در سن کار دارای تحصیلات عالی)"
+  "title_fa": "نیروی کار با تحصیلات عالی، مردان (درصد از جمعیت مردان در سن کار دارای تحصیلات عالی)",
+  "last_updated": "2025",
+  "data_sha256": "a2dd40106c2c6c4de9f3fd434a1aa2065898017fa2807d9e989fb84180bcbfd7",
+  "update_cadence": "quarterly",
+  "source": "wdi",
+  "method": "Nominal figures are the source figures. Constant 2015 US$ (World Bank) is local prices converted at the 2015 exchange rate. US$ adjusted with US CPI-U, base 2015, multiplies a nominal dollar amount by (CPI-U 2015 / CPI-U of that year); CPI-U is the BLS annual average of FRED CPIAUCSL, rebased to 2015=100. Rial and toman series for Iran, when a real series is offered, use the Iranian CPI in data/processed/deflators_annual.json, base 2015. A real series is not a substitute for the nominal series.",
+  "units": ""
 }

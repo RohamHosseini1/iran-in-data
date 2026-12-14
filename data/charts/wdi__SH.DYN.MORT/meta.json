@@ -30,5 +30,11 @@
     }
   ],
   "category_fa": "سلامت",
-  "title_fa": "نرخ مرگ‌ومیر زیر 5 سال، به تفکیک جنسیت"
+  "title_fa": "نرخ مرگ‌ومیر زیر 5 سال، به تفکیک جنسیت",
+  "last_updated": "2024",
+  "data_sha256": "d43af492ecd73a86f45b6384f870a213857ccfb42f998aa71f86d4901a81d9c3",
+  "update_cadence": "quarterly",
+  "source": "wdi",
+  "method": "Nominal figures are the source figures. Constant 2015 US$ (World Bank) is local prices converted at the 2015 exchange rate. US$ adjusted with US CPI-U, base 2015, multiplies a nominal dollar amount by (CPI-U 2015 / CPI-U of that year); CPI-U is the BLS annual average of FRED CPIAUCSL, rebased to 2015=100. Rial and toman series for Iran, when a real series is offered, use the Iranian CPI in data/processed/deflators_annual.json, base 2015. A real series is not a substitute for the nominal series.",
+  "units": ""
 }

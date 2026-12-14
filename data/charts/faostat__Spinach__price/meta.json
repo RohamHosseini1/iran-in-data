@@ -33,5 +33,11 @@
     }
   ],
   "category_fa": "قیمت‌های کشاورزی",
-  "title_fa": "قیمت تولیدکننده اسفناج"
+  "title_fa": "قیمت تولیدکننده اسفناج",
+  "last_updated": "2025",
+  "data_sha256": "b27d95366a26f79e1ee4fce765ad2bf7902630b8847397938de527f39f94e731",
+  "update_cadence": "annually",
+  "source": "faostat-pp+pa",
+  "method": "Nominal figures are the source figures. Constant 2015 US$ (World Bank) is local prices converted at the 2015 exchange rate. US$ adjusted with US CPI-U, base 2015, multiplies a nominal dollar amount by (CPI-U 2015 / CPI-U of that year); CPI-U is the BLS annual average of FRED CPIAUCSL, rebased to 2015=100. Rial and toman series for Iran, when a real series is offered, use the Iranian CPI in data/processed/deflators_annual.json, base 2015. A real series is not a substitute for the nominal series.",
+  "units": "LCU; SLC; USD"
 }

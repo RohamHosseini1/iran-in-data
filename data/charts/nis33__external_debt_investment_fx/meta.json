@@ -21,5 +21,11 @@
     }
   ],
   "category_fa": "بدهی خارجی",
-  "title_fa": "استنادات بدهی خارجی، سرمایه‌گذاری خارجی و ارز"
+  "title_fa": "استنادات بدهی خارجی، سرمایه‌گذاری خارجی و ارز",
+  "last_updated": "n/a",
+  "data_sha256": "c544d72d59a4ea89f63f58c2e6632787f0b1fc9c5e8606fa0285d63293f7a308",
+  "update_cadence": "as published",
+  "source": "cia-iran-economy",
+  "method": "Nominal figures are the source figures. Constant 2015 US$ (World Bank) is local prices converted at the 2015 exchange rate. US$ adjusted with US CPI-U, base 2015, multiplies a nominal dollar amount by (CPI-U 2015 / CPI-U of that year); CPI-U is the BLS annual average of FRED CPIAUCSL, rebased to 2015=100. Rial and toman series for Iran, when a real series is offered, use the Iranian CPI in data/processed/deflators_annual.json, base 2015. A real series is not a substitute for the nominal series.",
+  "units": "percent; million USD/year; percent (about); rials per US dollar; billion USD; million USD"
 }

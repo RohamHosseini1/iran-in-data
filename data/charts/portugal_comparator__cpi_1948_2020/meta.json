@@ -18,5 +18,11 @@
     }
   ],
   "category_fa": "مقایسه‌ای: قیمت‌ها و تورم",
-  "title_fa": "شاخص قیمت مصرف‌کننده پرتغال، سطح و درصد تغییر سالانه (سری بلندمدت INE/BdP)"
+  "title_fa": "شاخص قیمت مصرف‌کننده پرتغال، سطح و درصد تغییر سالانه (سری بلندمدت INE/BdP)",
+  "last_updated": "",
+  "data_sha256": "13586e6153e09fbe47241f11b6e554906e01d0bebdf98a0ddba2164fe4b3a408",
+  "update_cadence": "as published",
+  "source": "ine-portugal:slep2020",
+  "method": "Nominal figures are the source figures. Constant 2015 US$ (World Bank) is local prices converted at the 2015 exchange rate. US$ adjusted with US CPI-U, base 2015, multiplies a nominal dollar amount by (CPI-U 2015 / CPI-U of that year); CPI-U is the BLS annual average of FRED CPIAUCSL, rebased to 2015=100. Rial and toman series for Iran, when a real series is offered, use the Iranian CPI in data/processed/deflators_annual.json, base 2015. A real series is not a substitute for the nominal series.",
+  "units": ""
 }

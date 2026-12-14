@@ -21,5 +21,11 @@
     }
   ],
   "category_fa": "بخش مالی (پولی)",
-  "title_fa": "بدهی‌های نقدشونده نسبت به تولید ناخالص داخلی (GFDD بانک جهانی)"
+  "title_fa": "بدهی‌های نقدشونده نسبت به تولید ناخالص داخلی (GFDD بانک جهانی)",
+  "last_updated": "2016",
+  "data_sha256": "1f021463f27e3963fb566d55f6a61e4dc5bfb7fd5bea586484ca003d7b0b395e",
+  "update_cadence": "as published",
+  "source": "worldbank-gfdd-via-fred",
+  "method": "Nominal figures are the source figures. Constant 2015 US$ (World Bank) is local prices converted at the 2015 exchange rate. US$ adjusted with US CPI-U, base 2015, multiplies a nominal dollar amount by (CPI-U 2015 / CPI-U of that year); CPI-U is the BLS annual average of FRED CPIAUCSL, rebased to 2015=100. Rial and toman series for Iran, when a real series is offered, use the Iranian CPI in data/processed/deflators_annual.json, base 2015. A real series is not a substitute for the nominal series.",
+  "units": "percent"
 }

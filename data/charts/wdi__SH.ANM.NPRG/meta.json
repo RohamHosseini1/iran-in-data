@@ -30,5 +30,11 @@
     }
   ],
   "category_fa": "سلامت",
-  "title_fa": "شیوع کم‌خونی در میان زنان غیرباردار (درصد از زنان 15 تا 49 ساله)"
+  "title_fa": "شیوع کم‌خونی در میان زنان غیرباردار (درصد از زنان 15 تا 49 ساله)",
+  "last_updated": "2023",
+  "data_sha256": "a96a2a26891250cf2944475900710b1203eead7a665ba054376e13ed232312c8",
+  "update_cadence": "quarterly",
+  "source": "wdi",
+  "method": "Nominal figures are the source figures. Constant 2015 US$ (World Bank) is local prices converted at the 2015 exchange rate. US$ adjusted with US CPI-U, base 2015, multiplies a nominal dollar amount by (CPI-U 2015 / CPI-U of that year); CPI-U is the BLS annual average of FRED CPIAUCSL, rebased to 2015=100. Rial and toman series for Iran, when a real series is offered, use the Iranian CPI in data/processed/deflators_annual.json, base 2015. A real series is not a substitute for the nominal series.",
+  "units": ""
 }

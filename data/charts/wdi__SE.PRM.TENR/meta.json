@@ -3,23 +3,23 @@
   "title": "Adjusted net enrollment rate, primary, by sex (% of primary school age children)",
   "category": "Education",
   "sources": "wdi",
-  "n_rows": 294,
+  "n_rows": 552,
   "year_range": [
     "1970",
     "2018"
   ],
   "countries": [
     "ARG",
-    "ESP",
     "IRN",
-    "IRQ",
     "ITA",
     "KOR",
     "RUS",
     "SAU",
+    "ESP",
     "TUR",
     "USA",
-    "VEN"
+    "VEN",
+    "IRQ"
   ],
   "citations": [
     {
@@ -30,5 +30,11 @@
     }
   ],
   "category_fa": "آموزش",
-  "title_fa": "نرخ خالص ثبت‌نام تعدیل‌شده، دوره ابتدایی، به تفکیک جنسیت (درصد از کودکان در سن ابتدایی)"
+  "title_fa": "نرخ خالص ثبت‌نام تعدیل‌شده، دوره ابتدایی، به تفکیک جنسیت (درصد از کودکان در سن ابتدایی)",
+  "last_updated": "2018",
+  "data_sha256": "882ceef081041b2b2554ffc639d7a067cd9ea61b87e837afb28d99ee10f58f42",
+  "update_cadence": "quarterly",
+  "source": "wdi",
+  "method": "Nominal figures are the source figures. Constant 2015 US$ (World Bank) is local prices converted at the 2015 exchange rate. US$ adjusted with US CPI-U, base 2015, multiplies a nominal dollar amount by (CPI-U 2015 / CPI-U of that year); CPI-U is the BLS annual average of FRED CPIAUCSL, rebased to 2015=100. Rial and toman series for Iran, when a real series is offered, use the Iranian CPI in data/processed/deflators_annual.json, base 2015. A real series is not a substitute for the nominal series.",
+  "units": ""
 }

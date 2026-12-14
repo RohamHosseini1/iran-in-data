@@ -1,0 +1,42 @@
+{
+  "chart_id": "wdi__EN.URB.MCTY",
+  "title": "Population in urban agglomerations of more than 1 million",
+  "title_fa": "Population in urban agglomerations of more than 1 million",
+  "category": "Environment",
+  "category_fa": "محیط‌زیست",
+  "sources": "wdi",
+  "n_rows": 726,
+  "year_range": [
+    "1960",
+    "2025"
+  ],
+  "countries": [
+    "ARG",
+    "IRN",
+    "ITA",
+    "KOR",
+    "RUS",
+    "SAU",
+    "ESP",
+    "TUR",
+    "USA",
+    "VEN",
+    "IRQ"
+  ],
+  "citations": [
+    {
+      "source_org": "World Bank, World Development Indicators",
+      "source_url": "https://data.worldbank.org/indicator/EN.URB.MCTY",
+      "access_date": "2026-07-13",
+      "time_range": ""
+    }
+  ],
+  "split_from": "wdi__EN.URB",
+  "split_reason": "Split from wdi__EN.URB: a different indicator (EN.URB.MCTY).",
+  "last_updated": "2025",
+  "data_sha256": "c2e26a3845a0a99be596b311390c67f220b927f392365a1f08c380bc6622725e",
+  "update_cadence": "quarterly",
+  "source": "wdi",
+  "method": "Nominal figures are the source figures. Constant 2015 US$ (World Bank) is local prices converted at the 2015 exchange rate. US$ adjusted with US CPI-U, base 2015, multiplies a nominal dollar amount by (CPI-U 2015 / CPI-U of that year); CPI-U is the BLS annual average of FRED CPIAUCSL, rebased to 2015=100. Rial and toman series for Iran, when a real series is offered, use the Iranian CPI in data/processed/deflators_annual.json, base 2015. A real series is not a substitute for the nominal series.",
+  "units": ""
+}

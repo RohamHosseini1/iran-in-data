@@ -20,5 +20,11 @@
     }
   ],
   "category_fa": "دریانوردی و کشتیرانی",
-  "title_fa": "ظرفیت باربری ناوگان تجاری تحت پرچم ملی به تفکیک نوع کشتی (2005-2024)"
+  "title_fa": "ظرفیت باربری ناوگان تجاری تحت پرچم ملی به تفکیک نوع کشتی (2005-2024)",
+  "last_updated": "2024",
+  "data_sha256": "3a923bcae1281379b6dc8fa7f2ce79e299e3775187080186ba497cbe2557f18b",
+  "update_cadence": "as published",
+  "source": "unctad-maritime",
+  "method": "Nominal figures are the source figures. Constant 2015 US$ (World Bank) is local prices converted at the 2015 exchange rate. US$ adjusted with US CPI-U, base 2015, multiplies a nominal dollar amount by (CPI-U 2015 / CPI-U of that year); CPI-U is the BLS annual average of FRED CPIAUCSL, rebased to 2015=100. Rial and toman series for Iran, when a real series is offered, use the Iranian CPI in data/processed/deflators_annual.json, base 2015. A real series is not a substitute for the nominal series.",
+  "units": "thousand DWT"
 }

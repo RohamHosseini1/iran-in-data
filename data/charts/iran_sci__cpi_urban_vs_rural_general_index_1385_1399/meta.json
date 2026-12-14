@@ -5,23 +5,19 @@
   "category": "Prices & Inflation",
   "category_fa": "",
   "sources": "sci-amar",
-  "n_rows": 573,
+  "n_rows": 14,
   "year_range": [
-    "1960",
-    "2025"
+    "2007",
+    "2021"
   ],
   "countries": [
-    "ARG",
-    "ESP",
-    "IRN",
-    "IRQ",
-    "ITA",
-    "KOR",
-    "RUS",
-    "SAU",
-    "TUR",
-    "USA",
-    "VEN"
+    "IRN"
   ],
-  "citations": []
+  "citations": [],
+  "last_updated": "2021",
+  "data_sha256": "38b234c9ab932b25516047dbe41bb125886af8e76109af3c4e3cfc6ef8e0e458",
+  "update_cadence": "as published",
+  "source": "sci-amar",
+  "method": "Nominal figures are the source figures. Constant 2015 US$ (World Bank) is local prices converted at the 2015 exchange rate. US$ adjusted with US CPI-U, base 2015, multiplies a nominal dollar amount by (CPI-U 2015 / CPI-U of that year); CPI-U is the BLS annual average of FRED CPIAUCSL, rebased to 2015=100. Rial and toman series for Iran, when a real series is offered, use the Iranian CPI in data/processed/deflators_annual.json, base 2015. A real series is not a substitute for the nominal series.",
+  "units": "index"
 }
