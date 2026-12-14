@@ -28,5 +28,11 @@
     }
   ],
   "category_fa": "بخش مالی (پولی)",
-  "title_fa": "نسبت نقدینگی به کل ذخایر"
+  "title_fa": "نسبت نقدینگی به کل ذخایر",
+  "last_updated": "2025",
+  "data_sha256": "78289a05572a6b394c601dd393753d844c0eaa66275b293fe67db7b4d2c65f6e",
+  "update_cadence": "quarterly",
+  "source": "wdi",
+  "method": "Nominal figures are the source figures. Constant 2015 US$ (World Bank) is local prices converted at the 2015 exchange rate. US$ adjusted with US CPI-U, base 2015, multiplies a nominal dollar amount by (CPI-U 2015 / CPI-U of that year); CPI-U is the BLS annual average of FRED CPIAUCSL, rebased to 2015=100. Rial and toman series for Iran, when a real series is offered, use the Iranian CPI in data/processed/deflators_annual.json, base 2015. A real series is not a substitute for the nominal series.",
+  "units": ""
 }

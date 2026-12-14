@@ -3,23 +3,23 @@
   "title": "Human capital index plus (HCI+): health pillar score, male (scale 0, 50)",
   "category": "Human Capital",
   "sources": "wdi",
-  "n_rows": 132,
+  "n_rows": 44,
   "year_range": [
     "2010",
     "2025"
   ],
   "countries": [
     "ARG",
-    "ESP",
     "IRN",
-    "IRQ",
     "ITA",
     "KOR",
     "RUS",
     "SAU",
+    "ESP",
     "TUR",
     "USA",
-    "VEN"
+    "VEN",
+    "IRQ"
   ],
   "citations": [
     {
@@ -30,5 +30,11 @@
     }
   ],
   "category_fa": "سرمایه انسانی",
-  "title_fa": "شاخص سرمایه انسانی به‌علاوه (HCI+): امتیاز رکن سلامت، مردان (مقیاس 0 تا 50)"
+  "title_fa": "شاخص سرمایه انسانی به‌علاوه (HCI+): امتیاز رکن سلامت، مردان (مقیاس 0 تا 50)",
+  "last_updated": "2025",
+  "data_sha256": "064991a02676310496620f3da9bfaf26ea35845156ed4529cf20bb9d6c9b92fd",
+  "update_cadence": "quarterly",
+  "source": "wdi",
+  "method": "Nominal figures are the source figures. Constant 2015 US$ (World Bank) is local prices converted at the 2015 exchange rate. US$ adjusted with US CPI-U, base 2015, multiplies a nominal dollar amount by (CPI-U 2015 / CPI-U of that year); CPI-U is the BLS annual average of FRED CPIAUCSL, rebased to 2015=100. Rial and toman series for Iran, when a real series is offered, use the Iranian CPI in data/processed/deflators_annual.json, base 2015. A real series is not a substitute for the nominal series.",
+  "units": ""
 }

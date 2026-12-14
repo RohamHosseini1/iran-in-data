@@ -1,0 +1,42 @@
+{
+  "chart_id": "wdi__IS.AIR.DPRT",
+  "title": "Air transport, registered carrier departures worldwide",
+  "title_fa": "حمل‌ونقل هوایی، پروازهای ثبت‌شده",
+  "category": "Infrastructure (Transport)",
+  "category_fa": "زیرساخت (حمل‌ونقل)",
+  "sources": "wdi",
+  "n_rows": 555,
+  "year_range": [
+    "1970",
+    "2023"
+  ],
+  "countries": [
+    "ARG",
+    "IRN",
+    "ITA",
+    "KOR",
+    "RUS",
+    "SAU",
+    "ESP",
+    "TUR",
+    "USA",
+    "VEN",
+    "IRQ"
+  ],
+  "citations": [
+    {
+      "source_org": "World Bank, World Development Indicators",
+      "source_url": "https://data.worldbank.org/indicator/IS.AIR.PSGR",
+      "access_date": "2026-07-13",
+      "time_range": ""
+    }
+  ],
+  "split_from": "wdi__IS.AIR",
+  "split_reason": "Split from wdi__IS.AIR: a different indicator (IS.AIR.DPRT).",
+  "last_updated": "2023",
+  "data_sha256": "6d0116e051c4c2344e7d2873e3e01881eda02fff3d4a6d52863a9ff08ebe8067",
+  "update_cadence": "quarterly",
+  "source": "wdi",
+  "method": "Nominal figures are the source figures. Constant 2015 US$ (World Bank) is local prices converted at the 2015 exchange rate. US$ adjusted with US CPI-U, base 2015, multiplies a nominal dollar amount by (CPI-U 2015 / CPI-U of that year); CPI-U is the BLS annual average of FRED CPIAUCSL, rebased to 2015=100. Rial and toman series for Iran, when a real series is offered, use the Iranian CPI in data/processed/deflators_annual.json, base 2015. A real series is not a substitute for the nominal series.",
+  "units": ""
+}

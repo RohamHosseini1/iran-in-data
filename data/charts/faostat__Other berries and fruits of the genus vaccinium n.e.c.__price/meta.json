@@ -31,5 +31,11 @@
     }
   ],
   "category_fa": "قیمت‌های کشاورزی",
-  "title_fa": "قیمت تولیدکننده سایر انواع توت و میوه جنس ویاکسینیوم"
+  "title_fa": "قیمت تولیدکننده سایر انواع توت و میوه جنس ویاکسینیوم",
+  "last_updated": "2025",
+  "data_sha256": "0dfda8e2d203e28d80aa64d1b790dbc126ee4058e4a409571325d055a35ef370",
+  "update_cadence": "annually",
+  "source": "faostat-pp+pa",
+  "method": "Nominal figures are the source figures. Constant 2015 US$ (World Bank) is local prices converted at the 2015 exchange rate. US$ adjusted with US CPI-U, base 2015, multiplies a nominal dollar amount by (CPI-U 2015 / CPI-U of that year); CPI-U is the BLS annual average of FRED CPIAUCSL, rebased to 2015=100. Rial and toman series for Iran, when a real series is offered, use the Iranian CPI in data/processed/deflators_annual.json, base 2015. A real series is not a substitute for the nominal series.",
+  "units": "LCU"
 }

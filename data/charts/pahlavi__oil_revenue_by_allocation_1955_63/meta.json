@@ -21,5 +21,11 @@
     }
   ],
   "category_fa": "مالیه دولت",
-  "title_fa": "درآمد نفت به تفکیک محل تخصیص (بودجه/NIOC/سازمان برنامه/B.P.C.)، 1955/56-1962/63"
+  "title_fa": "درآمد نفت به تفکیک محل تخصیص (بودجه/NIOC/سازمان برنامه/B.P.C.)، 1955/56-1962/63",
+  "last_updated": "Sub-total (estimates)",
+  "data_sha256": "ddc1b6733839a18f9dd6fe09d0c79cc349c80fa643971446d8d8d8f482df53fd",
+  "update_cadence": "as published",
+  "source": "pahlavi-era-primary-extraction",
+  "method": "Nominal figures are the source figures. Constant 2015 US$ (World Bank) is local prices converted at the 2015 exchange rate. US$ adjusted with US CPI-U, base 2015, multiplies a nominal dollar amount by (CPI-U 2015 / CPI-U of that year); CPI-U is the BLS annual average of FRED CPIAUCSL, rebased to 2015=100. Rial and toman series for Iran, when a real series is offered, use the Iranian CPI in data/processed/deflators_annual.json, base 2015. A real series is not a substitute for the nominal series.",
+  "units": "million US dollars"
 }

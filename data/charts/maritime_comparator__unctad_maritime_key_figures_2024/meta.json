@@ -81,5 +81,11 @@
     }
   ],
   "category_fa": "مقایسه‌ای: دریانوردی و کشتیرانی",
-  "title_fa": "شاخص‌های کلیدی دریانوردی کشورهای مقایسه‌ای (ناوگان، توقف کشتی در بندر، دریانوردان)"
+  "title_fa": "شاخص‌های کلیدی دریانوردی کشورهای مقایسه‌ای (ناوگان، توقف کشتی در بندر، دریانوردان)",
+  "last_updated": "2024",
+  "data_sha256": "22946f801fb78f6dee9ffd74c710d19f9d4fa1f52dee818cc86e0d3b68504017",
+  "update_cadence": "as published",
+  "source": "unctad-maritime",
+  "method": "Nominal figures are the source figures. Constant 2015 US$ (World Bank) is local prices converted at the 2015 exchange rate. US$ adjusted with US CPI-U, base 2015, multiplies a nominal dollar amount by (CPI-U 2015 / CPI-U of that year); CPI-U is the BLS annual average of FRED CPIAUCSL, rebased to 2015=100. Rial and toman series for Iran, when a real series is offered, use the Iranian CPI in data/processed/deflators_annual.json, base 2015. A real series is not a substitute for the nominal series.",
+  "units": "millions; millions current US$; km2; %; thousand DWT; ships"
 }

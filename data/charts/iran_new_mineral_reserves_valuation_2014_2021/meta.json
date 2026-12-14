@@ -17,5 +17,11 @@
     }
   ],
   "category_fa": "تولید معدن و مواد معدنی",
-  "title_fa": "ارزش‌گذاری ذخایر معدنی تازه‌کشف‌شده به تفکیک کالا (IMIDRO)"
+  "title_fa": "ارزش‌گذاری ذخایر معدنی تازه‌کشف‌شده به تفکیک کالا (IMIDRO)",
+  "last_updated": "2014-2021 (cumulative new reserves period)",
+  "data_sha256": "215517c3b16c9568e5fab9f113a821fc28bf5ed9bde9af97cde4363cfcce44ce",
+  "update_cadence": "as published",
+  "source": "imidro-iran:annual-report-2021-22-extraction",
+  "method": "Nominal figures are the source figures. Constant 2015 US$ (World Bank) is local prices converted at the 2015 exchange rate. US$ adjusted with US CPI-U, base 2015, multiplies a nominal dollar amount by (CPI-U 2015 / CPI-U of that year); CPI-U is the BLS annual average of FRED CPIAUCSL, rebased to 2015=100. Rial and toman series for Iran, when a real series is offered, use the Iranian CPI in data/processed/deflators_annual.json, base 2015. A real series is not a substitute for the nominal series.",
+  "units": "tons; USD; percent; million tons"
 }

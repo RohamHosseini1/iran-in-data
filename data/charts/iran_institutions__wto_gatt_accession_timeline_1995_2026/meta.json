@@ -21,5 +21,11 @@
     }
   ],
   "category_fa": "نهادهای تجاری و تاریخچه سیاست‌گذاری",
-  "title_fa": "روند الحاق ایران به WTO/GATT: پس از سه دهه همچنان ناتمام (1995-2026)"
+  "title_fa": "روند الحاق ایران به WTO/GATT: پس از سه دهه همچنان ناتمام (1995-2026)",
+  "last_updated": "2026",
+  "data_sha256": "3a14abc361d74a333f88a8a8328d33d2fca8e2a00e85c7ba99ba05968e737f94",
+  "update_cadence": "as published",
+  "source": "iran-wto-gatt-accession",
+  "method": "Nominal figures are the source figures. Constant 2015 US$ (World Bank) is local prices converted at the 2015 exchange rate. US$ adjusted with US CPI-U, base 2015, multiplies a nominal dollar amount by (CPI-U 2015 / CPI-U of that year); CPI-U is the BLS annual average of FRED CPIAUCSL, rebased to 2015=100. Rial and toman series for Iran, when a real series is offered, use the Iranian CPI in data/processed/deflators_annual.json, base 2015. A real series is not a substitute for the nominal series.",
+  "units": ""
 }

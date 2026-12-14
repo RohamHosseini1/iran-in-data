@@ -29,5 +29,11 @@
     }
   ],
   "category_fa": "آموزش",
-  "title_fa": "نرخ باسوادی بزرگسالان، کل (درصد از افراد 15 سال به بالا)"
+  "title_fa": "نرخ باسوادی بزرگسالان، کل (درصد از افراد 15 سال به بالا)",
+  "last_updated": "2024",
+  "data_sha256": "d95fa4fa5ae3dd115b18cdd8577246d576a833a58d301e5dd6f94b73e16a0d0d",
+  "update_cadence": "quarterly",
+  "source": "wdi",
+  "method": "Nominal figures are the source figures. Constant 2015 US$ (World Bank) is local prices converted at the 2015 exchange rate. US$ adjusted with US CPI-U, base 2015, multiplies a nominal dollar amount by (CPI-U 2015 / CPI-U of that year); CPI-U is the BLS annual average of FRED CPIAUCSL, rebased to 2015=100. Rial and toman series for Iran, when a real series is offered, use the Iranian CPI in data/processed/deflators_annual.json, base 2015. A real series is not a substitute for the nominal series.",
+  "units": ""
 }

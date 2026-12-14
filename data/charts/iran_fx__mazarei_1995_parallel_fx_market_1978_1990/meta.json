@@ -18,5 +18,11 @@
     }
   ],
   "category_fa": "نرخ ارز (بازار موازی/آزاد)",
-  "title_fa": "نوسان نرخ ارز ریال/دلار در بازار موازی: آمار توصیفی (1978-1990)"
+  "title_fa": "نوسان نرخ ارز ریال/دلار در بازار موازی: آمار توصیفی (1978-1990)",
+  "last_updated": "1978-1990 (parallel-market study period)",
+  "data_sha256": "5e1f307bd13cd1943e31873e671b3fe15b47f46065917748b1000af2c0c5424c",
+  "update_cadence": "daily",
+  "source": "imf-mazarei-1995",
+  "method": "Nominal figures are the source figures. Constant 2015 US$ (World Bank) is local prices converted at the 2015 exchange rate. US$ adjusted with US CPI-U, base 2015, multiplies a nominal dollar amount by (CPI-U 2015 / CPI-U of that year); CPI-U is the BLS annual average of FRED CPIAUCSL, rebased to 2015=100. Rial and toman series for Iran, when a real series is offered, use the Iranian CPI in data/processed/deflators_annual.json, base 2015. A real series is not a substitute for the nominal series.",
+  "units": "percent; ratio; qualitative; billion_USD; count"
 }

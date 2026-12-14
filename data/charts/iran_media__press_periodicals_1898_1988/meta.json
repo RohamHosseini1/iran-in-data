@@ -20,5 +20,11 @@
     }
   ],
   "category_fa": "رسانه و فرهنگ",
-  "title_fa": "تعداد روزنامه و نشریات، باسوادی بزرگسالان به تفکیک جنسیت (1898-1988)"
+  "title_fa": "تعداد روزنامه و نشریات، باسوادی بزرگسالان به تفکیک جنسیت (1898-1988)",
+  "last_updated": "1988",
+  "data_sha256": "9e8ff22adf12dd9fd5418da8318ccf2fd87f58c9fea827f7c6ae79a3eac8ad94",
+  "update_cadence": "as published",
+  "source": "iran-media-history:iranica-press-newspapers",
+  "method": "Nominal figures are the source figures. Constant 2015 US$ (World Bank) is local prices converted at the 2015 exchange rate. US$ adjusted with US CPI-U, base 2015, multiplies a nominal dollar amount by (CPI-U 2015 / CPI-U of that year); CPI-U is the BLS annual average of FRED CPIAUCSL, rebased to 2015=100. Rial and toman series for Iran, when a real series is offered, use the Iranian CPI in data/processed/deflators_annual.json, base 2015. A real series is not a substitute for the nominal series.",
+  "units": "event; count; percent"
 }

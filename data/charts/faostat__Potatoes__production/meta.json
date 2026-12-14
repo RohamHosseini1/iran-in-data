@@ -30,5 +30,11 @@
     }
   ],
   "category_fa": "تولید کشاورزی",
-  "title_fa": "تولید سیب‌زمینی"
+  "title_fa": "تولید سیب‌زمینی",
+  "last_updated": "2024",
+  "data_sha256": "9d98dc662626144511463daffd7a37a8ba309901e30dafe8336c6027339f1add",
+  "update_cadence": "annually",
+  "source": "faostat-qcl",
+  "method": "Nominal figures are the source figures. Constant 2015 US$ (World Bank) is local prices converted at the 2015 exchange rate. US$ adjusted with US CPI-U, base 2015, multiplies a nominal dollar amount by (CPI-U 2015 / CPI-U of that year); CPI-U is the BLS annual average of FRED CPIAUCSL, rebased to 2015=100. Rial and toman series for Iran, when a real series is offered, use the Iranian CPI in data/processed/deflators_annual.json, base 2015. A real series is not a substitute for the nominal series.",
+  "units": "ha; kg/ha; t"
 }

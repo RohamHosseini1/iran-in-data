@@ -21,5 +21,11 @@
     }
   ],
   "category_fa": "انرژی / تولید و تجارت نفت",
-  "title_fa": "تولید، پالایش و تجارت نفت در جریان بحران ملی‌شدن نفت و آبادان"
+  "title_fa": "تولید، پالایش و تجارت نفت در جریان بحران ملی‌شدن نفت و آبادان",
+  "last_updated": "1975 (projection)",
+  "data_sha256": "c10076d2f710700179b4d64602c3b1afdad4b3654cb66498dd73c61ced475905",
+  "update_cadence": "as published",
+  "source": "frus-iran",
+  "method": "Nominal figures are the source figures. Constant 2015 US$ (World Bank) is local prices converted at the 2015 exchange rate. US$ adjusted with US CPI-U, base 2015, multiplies a nominal dollar amount by (CPI-U 2015 / CPI-U of that year); CPI-U is the BLS annual average of FRED CPIAUCSL, rebased to 2015=100. Rial and toman series for Iran, when a real series is offered, use the Iranian CPI in data/processed/deflators_annual.json, base 2015. A real series is not a substitute for the nominal series.",
+  "units": "percent; barrels/day; percent of 85000 bbl/day capacity; metric tons; percent each; barrels/day (low end of 100,000-150,000 range)"
 }

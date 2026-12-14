@@ -29,5 +29,11 @@
     }
   ],
   "category_fa": "بازارهای سرمایه",
-  "title_fa": "شرکت‌های داخلی پذیرفته‌شده در بورس، کل"
+  "title_fa": "شرکت‌های داخلی پذیرفته‌شده در بورس، کل",
+  "last_updated": "2025",
+  "data_sha256": "5cc2243018c942b5134bb668d365f5af994cb3385aae91d7e272b5aaa49fe077",
+  "update_cadence": "quarterly",
+  "source": "wdi",
+  "method": "Nominal figures are the source figures. Constant 2015 US$ (World Bank) is local prices converted at the 2015 exchange rate. US$ adjusted with US CPI-U, base 2015, multiplies a nominal dollar amount by (CPI-U 2015 / CPI-U of that year); CPI-U is the BLS annual average of FRED CPIAUCSL, rebased to 2015=100. Rial and toman series for Iran, when a real series is offered, use the Iranian CPI in data/processed/deflators_annual.json, base 2015. A real series is not a substitute for the nominal series.",
+  "units": ""
 }

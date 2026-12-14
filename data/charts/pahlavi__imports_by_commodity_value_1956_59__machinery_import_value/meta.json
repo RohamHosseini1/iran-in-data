@@ -1,0 +1,33 @@
+{
+  "chart_id": "pahlavi__imports_by_commodity_value_1956_59__machinery_import_value",
+  "title": "Machinery, Import Value",
+  "title_fa": "واردات ماشین‌آلات، ارزش به دلار آمریکا",
+  "category": "Trade (Imports)",
+  "category_fa": "تجارت (واردات)",
+  "sources": "pahlavi-era-primary-extraction",
+  "n_rows": 3,
+  "year_range": [
+    "1957",
+    "1959"
+  ],
+  "countries": [
+    "IRN"
+  ],
+  "citations": [
+    {
+      "source_org": "International Bank for Reconstruction and Development (World Bank)",
+      "source_url": "https://openknowledge.worldbank.org (World Bank Archives, Iran country documents)",
+      "access_date": "2026-07-12",
+      "time_range": "",
+      "match_confidence": "fuzzy:4tok:wb1960-imports-by-commodities-1956-1959"
+    }
+  ],
+  "split_from": "pahlavi__imports_by_commodity_value_1956_59",
+  "split_reason": "Commodity split from pahlavi__imports_by_commodity_value_1956_59. The combined page is unchanged.",
+  "last_updated": "1958/59",
+  "data_sha256": "5e234fccb560e10fd4c3cb3c44121187eaadadd503b175aeec8bbc1add18e853",
+  "update_cadence": "as published",
+  "source": "pahlavi-era-primary-extraction",
+  "method": "Nominal figures are the source figures. Constant 2015 US$ (World Bank) is local prices converted at the 2015 exchange rate. US$ adjusted with US CPI-U, base 2015, multiplies a nominal dollar amount by (CPI-U 2015 / CPI-U of that year); CPI-U is the BLS annual average of FRED CPIAUCSL, rebased to 2015=100. Rial and toman series for Iran, when a real series is offered, use the Iranian CPI in data/processed/deflators_annual.json, base 2015. A real series is not a substitute for the nominal series.",
+  "units": "US dollar millions"
+}

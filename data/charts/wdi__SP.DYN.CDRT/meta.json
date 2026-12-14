@@ -30,5 +30,11 @@
     }
   ],
   "category_fa": "جمعیت‌شناسی و جمعیت",
-  "title_fa": "نرخ خام مرگ‌ومیر"
+  "title_fa": "نرخ خام مرگ‌ومیر",
+  "last_updated": "2024",
+  "data_sha256": "4cff80031600c5e897ba5ae3c62f311c80e185ac5dea1febc9b6633f4ff59350",
+  "update_cadence": "quarterly",
+  "source": "wdi",
+  "method": "Nominal figures are the source figures. Constant 2015 US$ (World Bank) is local prices converted at the 2015 exchange rate. US$ adjusted with US CPI-U, base 2015, multiplies a nominal dollar amount by (CPI-U 2015 / CPI-U of that year); CPI-U is the BLS annual average of FRED CPIAUCSL, rebased to 2015=100. Rial and toman series for Iran, when a real series is offered, use the Iranian CPI in data/processed/deflators_annual.json, base 2015. A real series is not a substitute for the nominal series.",
+  "units": ""
 }

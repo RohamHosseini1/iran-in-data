@@ -3,23 +3,23 @@
   "title": "WBL: Legal Framework Index",
   "category": "Gender / Legal Rights",
   "sources": "wdi",
-  "n_rows": 32,
+  "n_rows": 11,
   "year_range": [
     "2025",
     "2025"
   ],
   "countries": [
     "ARG",
-    "ESP",
     "IRN",
-    "IRQ",
     "ITA",
     "KOR",
     "RUS",
     "SAU",
+    "ESP",
     "TUR",
     "USA",
-    "VEN"
+    "VEN",
+    "IRQ"
   ],
   "citations": [
     {
@@ -30,5 +30,11 @@
     }
   ],
   "category_fa": "جنسیت / حقوق قانونی",
-  "title_fa": "شاخص چارچوب حقوقی زنان، تجارت و قانون"
+  "title_fa": "شاخص چارچوب حقوقی زنان، تجارت و قانون",
+  "last_updated": "2025",
+  "data_sha256": "9f92da8efee849c777a1ab4a540e9a86840e8eff350237df933691ab3a7763fc",
+  "update_cadence": "quarterly",
+  "source": "wdi",
+  "method": "Nominal figures are the source figures. Constant 2015 US$ (World Bank) is local prices converted at the 2015 exchange rate. US$ adjusted with US CPI-U, base 2015, multiplies a nominal dollar amount by (CPI-U 2015 / CPI-U of that year); CPI-U is the BLS annual average of FRED CPIAUCSL, rebased to 2015=100. Rial and toman series for Iran, when a real series is offered, use the Iranian CPI in data/processed/deflators_annual.json, base 2015. A real series is not a substitute for the nominal series.",
+  "units": ""
 }

@@ -36,5 +36,11 @@
     }
   ],
   "category_fa": "مصرف مواد غذایی",
-  "title_fa": "مصرف سرانه گوشت خوک"
+  "title_fa": "مصرف سرانه گوشت خوک",
+  "last_updated": "2023",
+  "data_sha256": "2bc58b2c5c9864ef6f6c466b327f88ffbf203aa81b7e0fbfcd4bc91625167fbe",
+  "update_cadence": "annually",
+  "source": "faostat-fbs+fbsh",
+  "method": "Nominal figures are the source figures. Constant 2015 US$ (World Bank) is local prices converted at the 2015 exchange rate. US$ adjusted with US CPI-U, base 2015, multiplies a nominal dollar amount by (CPI-U 2015 / CPI-U of that year); CPI-U is the BLS annual average of FRED CPIAUCSL, rebased to 2015=100. Rial and toman series for Iran, when a real series is offered, use the Iranian CPI in data/processed/deflators_annual.json, base 2015. A real series is not a substitute for the nominal series.",
+  "units": "kg/cap; kcal/cap/d"
 }

@@ -36,5 +36,11 @@
     }
   ],
   "category_fa": "تجارت کشاورزی",
-  "title_fa": "صادرات و واردات ماهیان آب شیرین"
+  "title_fa": "صادرات و واردات ماهیان آب شیرین",
+  "last_updated": "2023",
+  "data_sha256": "5c0e2040ae750d8a6e040e0a745664d5ddc3e8d7277e2f3e4828b37ec89068fb",
+  "update_cadence": "annually",
+  "source": "faostat-fbs+fbsh",
+  "method": "Nominal figures are the source figures. Constant 2015 US$ (World Bank) is local prices converted at the 2015 exchange rate. US$ adjusted with US CPI-U, base 2015, multiplies a nominal dollar amount by (CPI-U 2015 / CPI-U of that year); CPI-U is the BLS annual average of FRED CPIAUCSL, rebased to 2015=100. Rial and toman series for Iran, when a real series is offered, use the Iranian CPI in data/processed/deflators_annual.json, base 2015. A real series is not a substitute for the nominal series.",
+  "units": "1000 t"
 }

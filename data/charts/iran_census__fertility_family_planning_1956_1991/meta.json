@@ -21,5 +21,11 @@
     }
   ],
   "category_fa": "سلامت",
-  "title_fa": "باروری، تنظیم خانواده و توزیع وسایل پیشگیری از بارداری (1956-1991)"
+  "title_fa": "باروری، تنظیم خانواده و توزیع وسایل پیشگیری از بارداری (1956-1991)",
+  "last_updated": "c.1990s",
+  "data_sha256": "d6f0802551da4f287e06e085e048174a817a60518d5c023151e61be2fbc5b71f",
+  "update_cadence": "as published",
+  "source": "iranica-online",
+  "method": "Nominal figures are the source figures. Constant 2015 US$ (World Bank) is local prices converted at the 2015 exchange rate. US$ adjusted with US CPI-U, base 2015, multiplies a nominal dollar amount by (CPI-U 2015 / CPI-U of that year); CPI-U is the BLS annual average of FRED CPIAUCSL, rebased to 2015=100. Rial and toman series for Iran, when a real series is offered, use the Iranian CPI in data/processed/deflators_annual.json, base 2015. A real series is not a substitute for the nominal series.",
+  "units": "children per woman; sets; percent; million people/year"
 }

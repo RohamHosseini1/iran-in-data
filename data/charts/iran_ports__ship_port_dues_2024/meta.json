@@ -20,5 +20,11 @@
     }
   ],
   "category_fa": "زیرساخت و فناوری",
-  "title_fa": "بنادر جنوبی ایران: عوارض بندری کشتی به ازای هر تن ظرفیت ناخالص (تجاری در برابر نفتکش)"
+  "title_fa": "بنادر جنوبی ایران: عوارض بندری کشتی به ازای هر تن ظرفیت ناخالص (تجاری در برابر نفتکش)",
+  "last_updated": "2024",
+  "data_sha256": "4f1b6effdacab5ee21885ace8e7dcb68e2e8821b57899fb4e64546f4710ac83a",
+  "update_cadence": "as published",
+  "source": "iran-ports-maritime-org",
+  "method": "Nominal figures are the source figures. Constant 2015 US$ (World Bank) is local prices converted at the 2015 exchange rate. US$ adjusted with US CPI-U, base 2015, multiplies a nominal dollar amount by (CPI-U 2015 / CPI-U of that year); CPI-U is the BLS annual average of FRED CPIAUCSL, rebased to 2015=100. Rial and toman series for Iran, when a real series is offered, use the Iranian CPI in data/processed/deflators_annual.json, base 2015. A real series is not a substitute for the nominal series.",
+  "units": "USD_cents_per_GT; USD_cents_per_ton; USD_cents_per_GT_per_hour"
 }

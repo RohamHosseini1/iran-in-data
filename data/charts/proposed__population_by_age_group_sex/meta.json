@@ -29,5 +29,11 @@
       "access_date": "2026-07-13",
       "time_range": ""
     }
-  ]
+  ],
+  "last_updated": "2025",
+  "data_sha256": "5d5020c882fd33558204b1ca603b5fc003fcb7bda2424454f21b6e08773b0acd",
+  "update_cadence": "as published",
+  "source": "wdi",
+  "method": "Nominal figures are the source figures. Constant 2015 US$ (World Bank) is local prices converted at the 2015 exchange rate. US$ adjusted with US CPI-U, base 2015, multiplies a nominal dollar amount by (CPI-U 2015 / CPI-U of that year); CPI-U is the BLS annual average of FRED CPIAUCSL, rebased to 2015=100. Rial and toman series for Iran, when a real series is offered, use the Iranian CPI in data/processed/deflators_annual.json, base 2015. A real series is not a substitute for the nominal series.",
+  "units": ""
 }

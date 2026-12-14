@@ -20,5 +20,11 @@
     }
   ],
   "category_fa": "جمعیت‌شناسی و جمعیت",
-  "title_fa": "تعداد خانوار و بعد متوسط خانوار به تفکیک محل سکونت شهری/روستایی (1976-2016)"
+  "title_fa": "تعداد خانوار و بعد متوسط خانوار به تفکیک محل سکونت شهری/روستایی (1976-2016)",
+  "last_updated": "2016",
+  "data_sha256": "cea4e22fa0b2fc018c163428b8efc8aa0c63c39381db1e8b81e7029bc9455e88",
+  "update_cadence": "as published",
+  "source": "sci-iran-census",
+  "method": "Nominal figures are the source figures. Constant 2015 US$ (World Bank) is local prices converted at the 2015 exchange rate. US$ adjusted with US CPI-U, base 2015, multiplies a nominal dollar amount by (CPI-U 2015 / CPI-U of that year); CPI-U is the BLS annual average of FRED CPIAUCSL, rebased to 2015=100. Rial and toman series for Iran, when a real series is offered, use the Iranian CPI in data/processed/deflators_annual.json, base 2015. A real series is not a substitute for the nominal series.",
+  "units": "count; persons"
 }

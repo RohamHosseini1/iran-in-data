@@ -17,5 +17,11 @@
     }
   ],
   "category_fa": "آمار اجتماعی (ازدواج و ثبت احوال)",
-  "title_fa": "نرخ طلاق و قیمت واقعی سکه طلا: آمار توصیفی (1980-2014)"
+  "title_fa": "نرخ طلاق و قیمت واقعی سکه طلا: آمار توصیفی (1980-2014)",
+  "last_updated": "1986-2011",
+  "data_sha256": "4b24f128f69355879d571f8237977e16eb737833cc2628f75ade2b5c0b75f673",
+  "update_cadence": "as published",
+  "source": "farzanegan-gholipour-2018",
+  "method": "Nominal figures are the source figures. Constant 2015 US$ (World Bank) is local prices converted at the 2015 exchange rate. US$ adjusted with US CPI-U, base 2015, multiplies a nominal dollar amount by (CPI-U 2015 / CPI-U of that year); CPI-U is the BLS annual average of FRED CPIAUCSL, rebased to 2015=100. Rial and toman series for Iran, when a real series is offered, use the Iranian CPI in data/processed/deflators_annual.json, base 2015. A real series is not a substitute for the nominal series.",
+  "units": "per_1000_population; 1000_rials; share_0_to_1; index_0_100; percent; years"
 }

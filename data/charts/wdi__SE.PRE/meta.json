@@ -3,23 +3,22 @@
   "title": "Preprimary education, duration",
   "category": "Education",
   "sources": "wdi",
-  "n_rows": 637,
+  "n_rows": 227,
   "year_range": [
-    "1970",
+    "1998",
     "2025"
   ],
   "countries": [
     "ARG",
-    "ESP",
     "IRN",
-    "IRQ",
     "ITA",
     "KOR",
     "RUS",
     "SAU",
+    "ESP",
     "TUR",
-    "USA",
-    "VEN"
+    "VEN",
+    "IRQ"
   ],
   "citations": [
     {
@@ -30,5 +29,11 @@
     }
   ],
   "category_fa": "آموزش",
-  "title_fa": "مدت آموزش پیش‌دبستانی"
+  "title_fa": "مدت آموزش پیش‌دبستانی",
+  "last_updated": "2025",
+  "data_sha256": "5b009392844d484cfa8d561e5a175aa8ab059d6798cf68b5cd6272090f1d097a",
+  "update_cadence": "quarterly",
+  "source": "wdi",
+  "method": "Nominal figures are the source figures. Constant 2015 US$ (World Bank) is local prices converted at the 2015 exchange rate. US$ adjusted with US CPI-U, base 2015, multiplies a nominal dollar amount by (CPI-U 2015 / CPI-U of that year); CPI-U is the BLS annual average of FRED CPIAUCSL, rebased to 2015=100. Rial and toman series for Iran, when a real series is offered, use the Iranian CPI in data/processed/deflators_annual.json, base 2015. A real series is not a substitute for the nominal series.",
+  "units": ""
 }

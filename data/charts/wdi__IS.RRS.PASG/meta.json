@@ -30,5 +30,11 @@
     }
   ],
   "category_fa": "زیرساخت (حمل‌ونقل)",
-  "title_fa": "راه‌آهن، مسافران جابه‌جاشده (میلیون مسافر-کیلومتر)"
+  "title_fa": "راه‌آهن، مسافران جابه‌جاشده (میلیون مسافر-کیلومتر)",
+  "last_updated": "2021",
+  "data_sha256": "f65b82f6f238a5b86d0a5cccb86a08e504773e4542b4c200a23a7baa89bf52f5",
+  "update_cadence": "quarterly",
+  "source": "wdi",
+  "method": "Nominal figures are the source figures. Constant 2015 US$ (World Bank) is local prices converted at the 2015 exchange rate. US$ adjusted with US CPI-U, base 2015, multiplies a nominal dollar amount by (CPI-U 2015 / CPI-U of that year); CPI-U is the BLS annual average of FRED CPIAUCSL, rebased to 2015=100. Rial and toman series for Iran, when a real series is offered, use the Iranian CPI in data/processed/deflators_annual.json, base 2015. A real series is not a substitute for the nominal series.",
+  "units": ""
 }

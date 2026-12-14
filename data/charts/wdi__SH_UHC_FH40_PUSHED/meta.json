@@ -1,0 +1,39 @@
+{
+  "chart_id": "wdi__SH_UHC_FH40_PUSHED",
+  "title": "Proportion of population pushed into poverty (based on the societal poverty line) due to out-of-pocket health expenditure (%)",
+  "title_fa": "جمعیتی که هزینه درمان آن‌ها را به فقر می‌راند (درصد)",
+  "category": "Health",
+  "category_fa": "سلامت",
+  "sources": "wdi",
+  "n_rows": 91,
+  "year_range": [
+    "1996",
+    "2023"
+  ],
+  "countries": [
+    "ARG",
+    "IRN",
+    "ITA",
+    "RUS",
+    "ESP",
+    "TUR",
+    "USA",
+    "IRQ"
+  ],
+  "citations": [
+    {
+      "source_org": "World Bank, World Development Indicators",
+      "source_url": "https://data.worldbank.org/indicator/SH_UHC_FH40_PUSHED",
+      "access_date": "2026-07-13",
+      "time_range": ""
+    }
+  ],
+  "split_from": "wdi__SH_UHC_FH40",
+  "split_reason": "Split from wdi__SH_UHC_FH40: a different indicator (SH_UHC_FH40_PUSHED).",
+  "last_updated": "2023",
+  "data_sha256": "ced88e18ba4fa7b9ff316145d995fe583ac508d4756abb1060c64a418bcfe71d",
+  "update_cadence": "quarterly",
+  "source": "wdi",
+  "method": "Nominal figures are the source figures. Constant 2015 US$ (World Bank) is local prices converted at the 2015 exchange rate. US$ adjusted with US CPI-U, base 2015, multiplies a nominal dollar amount by (CPI-U 2015 / CPI-U of that year); CPI-U is the BLS annual average of FRED CPIAUCSL, rebased to 2015=100. Rial and toman series for Iran, when a real series is offered, use the Iranian CPI in data/processed/deflators_annual.json, base 2015. A real series is not a substitute for the nominal series.",
+  "units": ""
+}

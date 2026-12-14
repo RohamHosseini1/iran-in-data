@@ -20,5 +20,11 @@
     }
   ],
   "category_fa": "هزینه‌های نظامی",
-  "title_fa": "گاه‌شمار ارزیابی CIA از رشد تولید ناخالص ملی شوروی و بار هزینه‌های دفاعی"
+  "title_fa": "گاه‌شمار ارزیابی CIA از رشد تولید ناخالص ملی شوروی و بار هزینه‌های دفاعی",
+  "last_updated": "undated (pre-1989)",
+  "data_sha256": "d4cf9cf0b62ec3d71c1185f10c7031b4ef734ddddd74368a2b259a2f1ef2ebb4",
+  "update_cadence": "as published",
+  "source": "ussr-russia-historical:cia-soviet-economy-assessments",
+  "method": "Nominal figures are the source figures. Constant 2015 US$ (World Bank) is local prices converted at the 2015 exchange rate. US$ adjusted with US CPI-U, base 2015, multiplies a nominal dollar amount by (CPI-U 2015 / CPI-U of that year); CPI-U is the BLS annual average of FRED CPIAUCSL, rebased to 2015=100. Rial and toman series for Iran, when a real series is offered, use the Iranian CPI in data/processed/deflators_annual.json, base 2015. A real series is not a substitute for the nominal series.",
+  "units": ""
 }

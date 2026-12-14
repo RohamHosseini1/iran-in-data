@@ -30,5 +30,11 @@
     }
   ],
   "category_fa": "کشاورزی و توسعه روستایی",
-  "title_fa": "زمین‌های زیر کشت دائمی (درصد از مساحت زمین)"
+  "title_fa": "زمین‌های زیر کشت دائمی (درصد از مساحت زمین)",
+  "last_updated": "2023",
+  "data_sha256": "f348d84ed47684de60b7f92d7f665af88c74d64c079d0fc15eabc633eb0fadd0",
+  "update_cadence": "quarterly",
+  "source": "wdi",
+  "method": "Nominal figures are the source figures. Constant 2015 US$ (World Bank) is local prices converted at the 2015 exchange rate. US$ adjusted with US CPI-U, base 2015, multiplies a nominal dollar amount by (CPI-U 2015 / CPI-U of that year); CPI-U is the BLS annual average of FRED CPIAUCSL, rebased to 2015=100. Rial and toman series for Iran, when a real series is offered, use the Iranian CPI in data/processed/deflators_annual.json, base 2015. A real series is not a substitute for the nominal series.",
+  "units": ""
 }

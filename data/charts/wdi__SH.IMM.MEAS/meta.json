@@ -1,0 +1,42 @@
+{
+  "chart_id": "wdi__SH.IMM.MEAS",
+  "title": "Immunization, measles (% of children ages 12-23 months)",
+  "title_fa": "واکسیناسیون، سرخک (درصد کودکان ۱۲ تا ۲۳ ماهه)",
+  "category": "Health",
+  "category_fa": "سلامت",
+  "sources": "wdi",
+  "n_rows": 472,
+  "year_range": [
+    "1980",
+    "2024"
+  ],
+  "countries": [
+    "ARG",
+    "IRN",
+    "ITA",
+    "KOR",
+    "RUS",
+    "SAU",
+    "ESP",
+    "TUR",
+    "USA",
+    "VEN",
+    "IRQ"
+  ],
+  "citations": [
+    {
+      "source_org": "World Bank, World Development Indicators",
+      "source_url": "https://data.worldbank.org/indicator/SH.IMM.IDPT",
+      "access_date": "2026-07-13",
+      "time_range": ""
+    }
+  ],
+  "split_from": "wdi__SH.IMM",
+  "split_reason": "Split from wdi__SH.IMM: a different indicator (SH.IMM.MEAS).",
+  "last_updated": "2024",
+  "data_sha256": "9af94e3259b4c744fa7bf9e974acbf70aa544fb80073fa18d1064f7cd8c703b7",
+  "update_cadence": "quarterly",
+  "source": "wdi",
+  "method": "Nominal figures are the source figures. Constant 2015 US$ (World Bank) is local prices converted at the 2015 exchange rate. US$ adjusted with US CPI-U, base 2015, multiplies a nominal dollar amount by (CPI-U 2015 / CPI-U of that year); CPI-U is the BLS annual average of FRED CPIAUCSL, rebased to 2015=100. Rial and toman series for Iran, when a real series is offered, use the Iranian CPI in data/processed/deflators_annual.json, base 2015. A real series is not a substitute for the nominal series.",
+  "units": ""
+}

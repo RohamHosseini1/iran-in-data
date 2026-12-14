@@ -21,5 +21,11 @@
     }
   ],
   "category_fa": "تجارت (کالاها)",
-  "title_fa": "تناژ تجارت دریایی، به استثنای نفت، 1950/51-1959/60"
+  "title_fa": "تناژ تجارت دریایی، به استثنای نفت، 1950/51-1959/60",
+  "last_updated": "1959/60",
+  "data_sha256": "cb2dbb5687188ef1f0618f78bf8150bb37d66c8904ddc4060a793f65eb12fa2b",
+  "update_cadence": "as published",
+  "source": "pahlavi-era-primary-extraction",
+  "method": "Nominal figures are the source figures. Constant 2015 US$ (World Bank) is local prices converted at the 2015 exchange rate. US$ adjusted with US CPI-U, base 2015, multiplies a nominal dollar amount by (CPI-U 2015 / CPI-U of that year); CPI-U is the BLS annual average of FRED CPIAUCSL, rebased to 2015=100. Rial and toman series for Iran, when a real series is offered, use the Iranian CPI in data/processed/deflators_annual.json, base 2015. A real series is not a substitute for the nominal series.",
+  "units": "1000 metric tons"
 }

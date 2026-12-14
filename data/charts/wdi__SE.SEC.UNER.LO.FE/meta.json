@@ -30,5 +30,11 @@
     }
   ],
   "category_fa": "آموزش",
-  "title_fa": "نوجوانان بازمانده از تحصیل، زنان (درصد از دختران سن متوسطه اول)"
+  "title_fa": "نوجوانان بازمانده از تحصیل، زنان (درصد از دختران سن متوسطه اول)",
+  "last_updated": "2024",
+  "data_sha256": "00b9075fa269285e49cce8b9c9b280c1ca247b809a83f46edbe0d25c73c5e793",
+  "update_cadence": "quarterly",
+  "source": "wdi",
+  "method": "Nominal figures are the source figures. Constant 2015 US$ (World Bank) is local prices converted at the 2015 exchange rate. US$ adjusted with US CPI-U, base 2015, multiplies a nominal dollar amount by (CPI-U 2015 / CPI-U of that year); CPI-U is the BLS annual average of FRED CPIAUCSL, rebased to 2015=100. Rial and toman series for Iran, when a real series is offered, use the Iranian CPI in data/processed/deflators_annual.json, base 2015. A real series is not a substitute for the nominal series.",
+  "units": ""
 }

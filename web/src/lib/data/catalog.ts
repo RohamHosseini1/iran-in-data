@@ -3,6 +3,8 @@ import "server-only";
 import fs from "node:fs";
 import path from "node:path";
 
+import { cropYear } from "@/lib/charts/period";
+import { appendRealSeries } from "./real-series";
 import type {
   ChartIndexEntry,
   ChartMeta,
@@ -26,7 +28,11 @@ export function getCatalog(): ChartIndexEntry[] {
       "utf-8"
     );
     const all = JSON.parse(raw) as ChartIndexEntry[];
-    catalogCache = all.filter((e) => e.materialized && e.status !== "merged");
+    // Merged charts that name a parent are redirected. Merged charts with no
+    // parent still have a file, and that URL has to resolve.
+    catalogCache = all.filter(
+      (e) => e.materialized && (e.status !== "merged" || !e.merged_into)
+    );
   }
   return catalogCache;
 }
@@ -54,7 +60,7 @@ export function getChartData(chartId: string): DataRow[] {
     path.join(DATA_ROOT, "data", "charts", chartDir(chartId), "data.csv"),
     "utf-8"
   );
-  return parseCsv(raw);
+  return appendRealSeries(parseCsv(raw));
 }
 
 export function getCategories(): { name: string; nameFa: string; count: number }[] {
@@ -137,7 +143,11 @@ function parseCsv(text: string): DataRow[] {
 
   const rows: DataRow[] = [];
   for (const r of records) {
-    const year = Number(r[iYear]);
+    let year = Number(r[iYear]);
+    if (!Number.isFinite(year) && iPeriod >= 0) {
+      const fromCrop = cropYear(r[iPeriod]);
+      if (fromCrop != null) year = fromCrop;
+    }
     const value = Number(r[iValue]);
     if (!Number.isFinite(year) || !Number.isFinite(value)) continue;
     rows.push({

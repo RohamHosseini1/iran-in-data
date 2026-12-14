@@ -22,5 +22,11 @@
     }
   ],
   "category_fa": "هزینه‌های نظامی",
-  "title_fa": "معاملات تسلیحاتی آمریکا و ایران و زنجیره افزایش هزینه برنامه‌های تسلیحاتی"
+  "title_fa": "معاملات تسلیحاتی آمریکا و ایران و زنجیره افزایش هزینه برنامه‌های تسلیحاتی",
+  "last_updated": "through FY1973 (cumulative)",
+  "data_sha256": "505fdb4adb8973c6e514c34d194637c89686a0bcfa8425c3e965a917f7cbb161",
+  "update_cadence": "as published",
+  "source": "frus-iran",
+  "method": "Nominal figures are the source figures. Constant 2015 US$ (World Bank) is local prices converted at the 2015 exchange rate. US$ adjusted with US CPI-U, base 2015, multiplies a nominal dollar amount by (CPI-U 2015 / CPI-U of that year); CPI-U is the BLS annual average of FRED CPIAUCSL, rebased to 2015=100. Rial and toman series for Iran, when a real series is offered, use the Iranian CPI in data/processed/deflators_annual.json, base 2015. A real series is not a substitute for the nominal series.",
+  "units": "count; million USD; billion USD; persons/year; count (principals); billion USD/year"
 }

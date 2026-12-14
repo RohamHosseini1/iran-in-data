@@ -3,23 +3,23 @@
   "title": "UHC service coverage index",
   "category": "Health",
   "sources": "wdi",
-  "n_rows": 358,
+  "n_rows": 264,
   "year_range": [
-    "1996",
+    "2000",
     "2023"
   ],
   "countries": [
     "ARG",
-    "ESP",
     "IRN",
-    "IRQ",
     "ITA",
     "KOR",
     "RUS",
     "SAU",
+    "ESP",
     "TUR",
     "USA",
-    "VEN"
+    "VEN",
+    "IRQ"
   ],
   "citations": [
     {
@@ -30,5 +30,11 @@
     }
   ],
   "category_fa": "سلامت",
-  "title_fa": "شاخص پوشش خدمات سلامت همگانی (UHC)"
+  "title_fa": "شاخص پوشش خدمات سلامت همگانی (UHC)",
+  "last_updated": "2023",
+  "data_sha256": "0e4c7f8de83af65ba554da677770f84b69dd3846fc0c97f3bd3d3374bbaa1ca7",
+  "update_cadence": "quarterly",
+  "source": "wdi",
+  "method": "Nominal figures are the source figures. Constant 2015 US$ (World Bank) is local prices converted at the 2015 exchange rate. US$ adjusted with US CPI-U, base 2015, multiplies a nominal dollar amount by (CPI-U 2015 / CPI-U of that year); CPI-U is the BLS annual average of FRED CPIAUCSL, rebased to 2015=100. Rial and toman series for Iran, when a real series is offered, use the Iranian CPI in data/processed/deflators_annual.json, base 2015. A real series is not a substitute for the nominal series.",
+  "units": ""
 }

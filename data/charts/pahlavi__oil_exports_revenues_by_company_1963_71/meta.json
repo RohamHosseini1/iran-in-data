@@ -21,5 +21,11 @@
     }
   ],
   "category_fa": "انرژی",
-  "title_fa": "حجم صادرات و درآمد نفت به تفکیک شرکت پرداخت‌کننده، 1963/64-1970/71"
+  "title_fa": "حجم صادرات و درآمد نفت به تفکیک شرکت پرداخت‌کننده، 1963/64-1970/71",
+  "last_updated": "1970/71 (preliminary estimate)",
+  "data_sha256": "ec61356511f5547565ec31236017ad371511489ce3f06efd4d6705554b7efe59",
+  "update_cadence": "as published",
+  "source": "pahlavi-era-primary-extraction",
+  "method": "Nominal figures are the source figures. Constant 2015 US$ (World Bank) is local prices converted at the 2015 exchange rate. US$ adjusted with US CPI-U, base 2015, multiplies a nominal dollar amount by (CPI-U 2015 / CPI-U of that year); CPI-U is the BLS annual average of FRED CPIAUCSL, rebased to 2015=100. Rial and toman series for Iran, when a real series is offered, use the Iranian CPI in data/processed/deflators_annual.json, base 2015. A real series is not a substitute for the nominal series.",
+  "units": "million metric tons; million US dollars; US dollars per ton"
 }

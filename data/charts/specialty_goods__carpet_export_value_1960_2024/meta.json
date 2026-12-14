@@ -21,5 +21,11 @@
     }
   ],
   "category_fa": "تجارت (صادرات)",
-  "title_fa": "ارزش صادرات فرش دستباف ایران، 1960-2024"
+  "title_fa": "ارزش صادرات فرش دستباف ایران، 1960-2024",
+  "last_updated": "2024",
+  "data_sha256": "d6f37c803a31e258e8edf422dbdcd73bbe4e9802de1161c041a2144a7c4f2a83",
+  "update_cadence": "as published",
+  "source": "iran-carpet-exports",
+  "method": "Nominal figures are the source figures. Constant 2015 US$ (World Bank) is local prices converted at the 2015 exchange rate. US$ adjusted with US CPI-U, base 2015, multiplies a nominal dollar amount by (CPI-U 2015 / CPI-U of that year); CPI-U is the BLS annual average of FRED CPIAUCSL, rebased to 2015=100. Rial and toman series for Iran, when a real series is offered, use the Iranian CPI in data/processed/deflators_annual.json, base 2015. A real series is not a substitute for the nominal series.",
+  "units": "million rials; current US$ (computed); constant 2015 US$ (computed); million USD; million rials (AS PRINTED - see notes); tonnes"
 }

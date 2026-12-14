@@ -3,21 +3,20 @@
   "title": "Real interest rate",
   "category": "Financial Sector (Interest Rates)",
   "sources": "wdi",
-  "n_rows": 776,
+  "n_rows": 231,
   "year_range": [
-    "1960",
+    "1961",
     "2025"
   ],
   "countries": [
     "ARG",
     "IRN",
-    "IRQ",
     "ITA",
     "KOR",
     "RUS",
-    "TUR",
     "USA",
-    "VEN"
+    "VEN",
+    "IRQ"
   ],
   "citations": [
     {
@@ -28,5 +27,11 @@
     }
   ],
   "category_fa": "بخش مالی (نرخ بهره)",
-  "title_fa": "نرخ بهره واقعی"
+  "title_fa": "نرخ بهره واقعی",
+  "last_updated": "2025",
+  "data_sha256": "c5f50a2c807e3d5f2068de2caf9f441cfe28d1d0c52396e28575a4e4f40e6e57",
+  "update_cadence": "quarterly",
+  "source": "wdi",
+  "method": "Nominal figures are the source figures. Constant 2015 US$ (World Bank) is local prices converted at the 2015 exchange rate. US$ adjusted with US CPI-U, base 2015, multiplies a nominal dollar amount by (CPI-U 2015 / CPI-U of that year); CPI-U is the BLS annual average of FRED CPIAUCSL, rebased to 2015=100. Rial and toman series for Iran, when a real series is offered, use the Iranian CPI in data/processed/deflators_annual.json, base 2015. A real series is not a substitute for the nominal series.",
+  "units": ""
 }

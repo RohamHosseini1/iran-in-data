@@ -3,22 +3,22 @@
   "title": "Gini index",
   "category": "Poverty & Inequality",
   "sources": "wdi",
-  "n_rows": 1709,
+  "n_rows": 268,
   "year_range": [
     "1963",
     "2024"
   ],
   "countries": [
     "ARG",
-    "ESP",
     "IRN",
-    "IRQ",
     "ITA",
     "KOR",
     "RUS",
+    "ESP",
     "TUR",
     "USA",
-    "VEN"
+    "VEN",
+    "IRQ"
   ],
   "citations": [
     {
@@ -29,5 +29,11 @@
     }
   ],
   "category_fa": "فقر و نابرابری",
-  "title_fa": "ضریب جینی"
+  "title_fa": "ضریب جینی",
+  "last_updated": "2024",
+  "data_sha256": "5b9250ff1372ec76933d42c2983744fbc223f302b5119f63299557a966ce1023",
+  "update_cadence": "quarterly",
+  "source": "wdi",
+  "method": "Nominal figures are the source figures. Constant 2015 US$ (World Bank) is local prices converted at the 2015 exchange rate. US$ adjusted with US CPI-U, base 2015, multiplies a nominal dollar amount by (CPI-U 2015 / CPI-U of that year); CPI-U is the BLS annual average of FRED CPIAUCSL, rebased to 2015=100. Rial and toman series for Iran, when a real series is offered, use the Iranian CPI in data/processed/deflators_annual.json, base 2015. A real series is not a substitute for the nominal series.",
+  "units": ""
 }

@@ -32,5 +32,11 @@
     }
   ],
   "category_fa": "قیمت‌های کشاورزی",
-  "title_fa": "قیمت تولیدکننده سایر مرکبات"
+  "title_fa": "قیمت تولیدکننده سایر مرکبات",
+  "last_updated": "2025",
+  "data_sha256": "d0182fa7bf7529cddc108321522123cba11613b34a78de325031138be9e9f527",
+  "update_cadence": "annually",
+  "source": "faostat-pp+pa",
+  "method": "Nominal figures are the source figures. Constant 2015 US$ (World Bank) is local prices converted at the 2015 exchange rate. US$ adjusted with US CPI-U, base 2015, multiplies a nominal dollar amount by (CPI-U 2015 / CPI-U of that year); CPI-U is the BLS annual average of FRED CPIAUCSL, rebased to 2015=100. Rial and toman series for Iran, when a real series is offered, use the Iranian CPI in data/processed/deflators_annual.json, base 2015. A real series is not a substitute for the nominal series.",
+  "units": "LCU; SLC; USD"
 }

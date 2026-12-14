@@ -27,5 +27,11 @@
     }
   ],
   "category_fa": "تولید کشاورزی",
-  "title_fa": "تولید شیر بدون چربی و پودر آب‌پنیر"
+  "title_fa": "تولید شیر بدون چربی و پودر آب‌پنیر",
+  "last_updated": "2023",
+  "data_sha256": "049168f27733d1ea406e6b2c7b835bd3ea93971e685762157abbaf25153f4751",
+  "update_cadence": "annually",
+  "source": "faostat-qcl",
+  "method": "Nominal figures are the source figures. Constant 2015 US$ (World Bank) is local prices converted at the 2015 exchange rate. US$ adjusted with US CPI-U, base 2015, multiplies a nominal dollar amount by (CPI-U 2015 / CPI-U of that year); CPI-U is the BLS annual average of FRED CPIAUCSL, rebased to 2015=100. Rial and toman series for Iran, when a real series is offered, use the Iranian CPI in data/processed/deflators_annual.json, base 2015. A real series is not a substitute for the nominal series.",
+  "units": "t"
 }

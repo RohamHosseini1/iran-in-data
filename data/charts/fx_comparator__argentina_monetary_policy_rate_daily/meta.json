@@ -20,5 +20,11 @@
     }
   ],
   "category_fa": "مقایسه‌ای: ارز و نرخ‌های آرژانتین",
-  "title_fa": "نرخ سیاست پولی آرژانتین، روزانه"
+  "title_fa": "نرخ سیاست پولی آرژانتین، روزانه",
+  "last_updated": "2025-07-10",
+  "data_sha256": "62226a4e9fa3e864a675f489fea4093463df287bc7691ad0e17c217ca1edb929",
+  "update_cadence": "as published",
+  "source": "bcra-argentina",
+  "method": "Nominal figures are the source figures. Constant 2015 US$ (World Bank) is local prices converted at the 2015 exchange rate. US$ adjusted with US CPI-U, base 2015, multiplies a nominal dollar amount by (CPI-U 2015 / CPI-U of that year); CPI-U is the BLS annual average of FRED CPIAUCSL, rebased to 2015=100. Rial and toman series for Iran, when a real series is offered, use the Iranian CPI in data/processed/deflators_annual.json, base 2015. A real series is not a substitute for the nominal series.",
+  "units": "Monetary policy interest rate, percent"
 }

@@ -20,5 +20,11 @@
     }
   ],
   "category_fa": "صنعت / ارزش افزوده بخشی",
-  "title_fa": "بولتن روزانه MIMT: مجوزها، پروانه‌ها و پنل تراکنش‌های تجارت الکترونیک (5 روز)"
+  "title_fa": "بولتن روزانه MIMT: مجوزها، پروانه‌ها و پنل تراکنش‌های تجارت الکترونیک (5 روز)",
+  "last_updated": "1399-11-21",
+  "data_sha256": "1a6d037b1382e5059b2071d533ad76828421cc19fb0c139d66ad3c46ec26c0b9",
+  "update_cadence": "as published",
+  "source": "mimt-iran",
+  "method": "Nominal figures are the source figures. Constant 2015 US$ (World Bank) is local prices converted at the 2015 exchange rate. US$ adjusted with US CPI-U, base 2015, multiplies a nominal dollar amount by (CPI-U 2015 / CPI-U of that year); CPI-U is the BLS annual average of FRED CPIAUCSL, rebased to 2015=100. Rial and toman series for Iran, when a real series is offered, use the Iranian CPI in data/processed/deflators_annual.json, base 2015. A real series is not a substitute for the nominal series.",
+  "units": ""
 }

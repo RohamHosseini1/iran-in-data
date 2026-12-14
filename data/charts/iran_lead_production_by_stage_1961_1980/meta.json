@@ -25,5 +25,11 @@
     }
   ],
   "category_fa": "تولید معدن و مواد معدنی",
-  "title_fa": "تولید سرب به تفکیک استخراج معدنی و تولید ذوب/شمش"
+  "title_fa": "تولید سرب به تفکیک استخراج معدنی و تولید ذوب/شمش",
+  "last_updated": "2023",
+  "data_sha256": "3aa1c74a30f7ba169c55c619f6aeddd9c8902fce139b9060ce8efe528a2b0160",
+  "update_cadence": "as published",
+  "source": "usgs_iran_mineral_production_1961_1980.csv (rows: commodity contains 'Lead')",
+  "method": "Nominal figures are the source figures. Constant 2015 US$ (World Bank) is local prices converted at the 2015 exchange rate. US$ adjusted with US CPI-U, base 2015, multiplies a nominal dollar amount by (CPI-U 2015 / CPI-U of that year); CPI-U is the BLS annual average of FRED CPIAUCSL, rebased to 2015=100. Rial and toman series for Iran, when a real series is offered, use the Iranian CPI in data/processed/deflators_annual.json, base 2015. A real series is not a substitute for the nominal series.",
+  "units": "metric tons"
 }

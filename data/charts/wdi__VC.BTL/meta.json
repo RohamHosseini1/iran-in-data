@@ -29,5 +29,11 @@
     }
   ],
   "category_fa": "درگیری و خشونت",
-  "title_fa": "مرگ‌ومیر ناشی از درگیری‌های نظامی (تعداد نفرات)"
+  "title_fa": "مرگ‌ومیر ناشی از درگیری‌های نظامی (تعداد نفرات)",
+  "last_updated": "2024",
+  "data_sha256": "aa959562349f11ada7c58ead52c23ee7908631218a3b70a67bf53887fd7aa708",
+  "update_cadence": "quarterly",
+  "source": "wdi",
+  "method": "Nominal figures are the source figures. Constant 2015 US$ (World Bank) is local prices converted at the 2015 exchange rate. US$ adjusted with US CPI-U, base 2015, multiplies a nominal dollar amount by (CPI-U 2015 / CPI-U of that year); CPI-U is the BLS annual average of FRED CPIAUCSL, rebased to 2015=100. Rial and toman series for Iran, when a real series is offered, use the Iranian CPI in data/processed/deflators_annual.json, base 2015. A real series is not a substitute for the nominal series.",
+  "units": ""
 }

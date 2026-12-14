@@ -1,3 +1,5 @@
+import { pickPrimaryCode, type VariantRef } from "@/lib/charts/modality";
+import { sliceLabel } from "@/lib/charts/slice-labels";
 import type { Locale } from "@/lib/i18n/config";
 
 /**
@@ -31,13 +33,13 @@ const RULES: {
   },
   {
     pattern: /Producer Price \(LCU\/tonne\)/i,
-    en: "Producer price, local currency per tonne",
-    fa: "قیمت تولیدکننده، ریال بر تن",
+    en: "Producer price, local currency per tonne (same series as SLC for Iran)",
+    fa: "قیمت تولیدکننده، ریال بر تن (همان سری SLC برای ایران)",
   },
   {
     pattern: /Producer Price \(SLC\/tonne\)/i,
-    en: "Producer price, standardised local currency per tonne",
-    fa: "قیمت تولیدکننده، پول ملی استاندارد بر تن",
+    en: "Producer price, local currency per tonne (same series as LCU for Iran)",
+    fa: "قیمت تولیدکننده، ریال بر تن (همان سری LCU برای ایران)",
   },
   {
     pattern: /Producer Price \(USD\/tonne\)/i,
@@ -91,8 +93,8 @@ const RULES: {
     // Methodology (build_currency_variants.py): deflated by the country's
     // OWN price index, then expressed in base-year dollars — never US CPI.
     pattern: /constant\s+(\d{4}\s+)?(international\s+)?US?\$|constant.*U\.?S\.? dollars/i,
-    en: "US dollars, adjusted for inflation",
-    fa: "دلار آمریکا، تعدیل‌شده با تورم",
+    en: "constant US$ (World Bank)",
+    fa: "دلار ثابت (بانک جهانی)",
     appendBaseYear: true,
   },
   {
@@ -128,9 +130,32 @@ const LABELS_MAP: Record<string, { fa?: string; en?: string }> =
   (labelsMapJson as { labels?: Record<string, { fa?: string; en?: string }> })
     .labels ?? {};
 
-export function friendlyVariantLabel(rawLabel: string, locale: Locale): string {
+export function friendlyVariantLabel(
+  rawLabel: string,
+  locale: Locale,
+  opts?: { iranOnly?: boolean }
+): string {
+  const iranOnly = opts?.iranOnly ?? false;
+  const sliced = sliceLabel(rawLabel, locale);
+  if (sliced) return sliced;
   for (const rule of RULES) {
     if (rule.pattern.test(rawLabel)) {
+      if (rule.appendBaseYear && /constant US\$ \(World Bank\)|دلار ثابت/.test(rule[locale])) {
+        const year = rawLabel.match(/constant\s+(\d{4})/i)?.[1] ?? "2015";
+        return locale === "fa"
+          ? `دلار ثابت ${year} (بانک جهانی)`
+          : `constant ${year} US$ (World Bank)`;
+      }
+      if (/constant\s+LCU/i.test(rawLabel)) {
+        const year = rawLabel.match(/constant\s+(\d{4})/i)?.[1];
+        const base = year ? `, constant ${year}` : "";
+        if (locale === "fa") return iranOnly ? `ریال، تعدیل‌شده با تورم ایران${year ? `، ${year}` : ""}` : `پول ملی${base}`;
+        return iranOnly ? `rial, Iran CPI${base}` : `local currency${base}`;
+      }
+      if (/current\s+LCU/i.test(rawLabel)) {
+        if (locale === "fa") return iranOnly ? "ریال، اسمی" : "پول ملی، اسمی";
+        return iranOnly ? "rial, nominal" : "local currency, nominal";
+      }
       return (
         rule[locale] + (rule.appendBaseYear ? baseYearSuffix(rawLabel, locale) : "")
       );
@@ -152,10 +177,11 @@ export function friendlyVariantLabel(rawLabel: string, locale: Locale): string {
  * official rate whenever present.
  */
 export function pickDefaultVariant(
-  variants: { code: string; label: string }[]
+  variants: VariantRef[],
+  title = ""
 ): string {
-  const parallel = variants.find((v) =>
-    /parallel|black[\s_-]?market|بازار\s*آزاد/i.test(`${v.code} ${v.label}`)
+  return pickPrimaryCode(
+    variants.map((v) => ({ code: v.code, label: v.label, unit: v.unit ?? "" })),
+    title
   );
-  return (parallel ?? variants[0])?.code ?? "";
 }

@@ -1,0 +1,65 @@
+name: Refresh exchange rates
+
+on:
+  schedule:
+    # Every day at 12:30 UTC, after the Tehran close.
+    - cron: "30 12 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    outputs:
+      has_changes: ${{ steps.commit.outputs.has_changes }}
+      sha: ${{ steps.commit.outputs.sha }}
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: main
+          fetch-depth: 0
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Collect
+        env:
+          NAVASAN_KEY: ${{ secrets.NAVASAN_KEY }}
+          BRSAPI_KEY: ${{ secrets.BRSAPI_KEY }}
+        run: |
+          if [ -z "$NAVASAN_KEY" ]; then echo "SKIP: NAVASAN_KEY is not set"; fi
+          if [ -z "$BRSAPI_KEY" ]; then echo "SKIP: BRSAPI_KEY is not set"; fi
+          python3 scripts/collect_iran_market_daily.py
+
+      - name: Validate
+        run: python3 scripts/validate_refresh.py data/processed/iran_api_market_series/*.csv
+
+      - name: Add the new points to the existing charts
+        run: python3 scripts/analysis/integrate_market_api_sources.py
+
+      - name: Commit to main
+        id: commit
+        run: |
+          git config user.email "actions@github.com"
+          git config user.name "data-refresh"
+          git add data/processed/iran_api_market_series data/charts data/processed/CHART_REGISTRY.csv || true
+          if git diff --cached --quiet; then
+            echo "No FX changes"
+            echo "has_changes=false" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          git commit -m "Refresh daily FX and gold"
+          git push origin HEAD:main
+          echo "has_changes=true" >> "$GITHUB_OUTPUT"
+          echo "sha=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
+
+  # A push made with GITHUB_TOKEN does not start the push-triggered deploy.
+  # Call it. This job does not run when validation failed, and it does not
+  # run when there was nothing new to publish.
+  deploy:
+    needs: refresh
+    if: needs.refresh.outputs.has_changes == 'true'
+    uses: ./.github/workflows/pages-deployment.yaml
+    secrets: inherit
+    with:
+      ref: ${{ needs.refresh.outputs.sha }}

@@ -20,5 +20,11 @@
     }
   ],
   "category_fa": "صنعت / صنایع سبک",
-  "title_fa": "تولید سیگار"
+  "title_fa": "تولید سیگار",
+  "last_updated": "1958/59",
+  "data_sha256": "d92f9d1e3ab12c34ddc26842566f2e0d464b7de9198bf32d199936cb1669c488",
+  "update_cadence": "as published",
+  "source": "pahlavi-era-primary-extraction:wb1960-industrial-production-1954-1959",
+  "method": "Nominal figures are the source figures. Constant 2015 US$ (World Bank) is local prices converted at the 2015 exchange rate. US$ adjusted with US CPI-U, base 2015, multiplies a nominal dollar amount by (CPI-U 2015 / CPI-U of that year); CPI-U is the BLS annual average of FRED CPIAUCSL, rebased to 2015=100. Rial and toman series for Iran, when a real series is offered, use the Iranian CPI in data/processed/deflators_annual.json, base 2015. A real series is not a substitute for the nominal series.",
+  "units": "million Nos"
 }

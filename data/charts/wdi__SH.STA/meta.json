@@ -3,23 +3,18 @@
   "title": "Diarrhea treatment (% of children under 5 who received ORS packet)",
   "category": "Health",
   "sources": "wdi",
-  "n_rows": 458,
+  "n_rows": 29,
   "year_range": [
-    "1985",
-    "2023"
+    "1986",
+    "2020"
   ],
   "countries": [
     "ARG",
-    "ESP",
     "IRN",
-    "IRQ",
-    "ITA",
-    "KOR",
-    "RUS",
     "SAU",
     "TUR",
-    "USA",
-    "VEN"
+    "VEN",
+    "IRQ"
   ],
   "citations": [
     {
@@ -30,5 +25,11 @@
     }
   ],
   "category_fa": "سلامت",
-  "title_fa": "درمان اسهال (درصد از کودکان زیر 5 سال دریافت‌کننده پاکت ORS)"
+  "title_fa": "درمان اسهال (درصد از کودکان زیر 5 سال دریافت‌کننده پاکت ORS)",
+  "last_updated": "2020",
+  "data_sha256": "bcfcbc15aca256d961dc99f2993acac112e66a81ebc138d5605462baf39605d2",
+  "update_cadence": "quarterly",
+  "source": "wdi",
+  "method": "Nominal figures are the source figures. Constant 2015 US$ (World Bank) is local prices converted at the 2015 exchange rate. US$ adjusted with US CPI-U, base 2015, multiplies a nominal dollar amount by (CPI-U 2015 / CPI-U of that year); CPI-U is the BLS annual average of FRED CPIAUCSL, rebased to 2015=100. Rial and toman series for Iran, when a real series is offered, use the Iranian CPI in data/processed/deflators_annual.json, base 2015. A real series is not a substitute for the nominal series.",
+  "units": ""
 }

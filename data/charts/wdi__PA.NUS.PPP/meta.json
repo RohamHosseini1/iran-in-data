@@ -1,0 +1,42 @@
+{
+  "chart_id": "wdi__PA.NUS.PPP",
+  "title": "PPP conversion factor, GDP (LCU per international $)",
+  "title_fa": "ضریب برابری قدرت خرید، تولید ناخالص داخلی",
+  "category": "Purchasing Power Parity",
+  "category_fa": "برابری قدرت خرید",
+  "sources": "wdi",
+  "n_rows": 377,
+  "year_range": [
+    "1990",
+    "2025"
+  ],
+  "countries": [
+    "ARG",
+    "IRN",
+    "ITA",
+    "KOR",
+    "RUS",
+    "SAU",
+    "ESP",
+    "TUR",
+    "USA",
+    "VEN",
+    "IRQ"
+  ],
+  "citations": [
+    {
+      "source_org": "World Bank, World Development Indicators",
+      "source_url": "https://data.worldbank.org/indicator/PA.NUS.FCRF",
+      "access_date": "2026-07-13",
+      "time_range": ""
+    }
+  ],
+  "split_from": "wdi__PA.NUS",
+  "split_reason": "Split from wdi__PA.NUS: a different indicator (PA.NUS.PPP).",
+  "last_updated": "2025",
+  "data_sha256": "e7c3f779be7a531f915fceb52be9a1b675023b11d7c0bfaab5ab1df25859467e",
+  "update_cadence": "quarterly",
+  "source": "wdi",
+  "method": "Nominal figures are the source figures. Constant 2015 US$ (World Bank) is local prices converted at the 2015 exchange rate. US$ adjusted with US CPI-U, base 2015, multiplies a nominal dollar amount by (CPI-U 2015 / CPI-U of that year); CPI-U is the BLS annual average of FRED CPIAUCSL, rebased to 2015=100. Rial and toman series for Iran, when a real series is offered, use the Iranian CPI in data/processed/deflators_annual.json, base 2015. A real series is not a substitute for the nominal series.",
+  "units": ""
+}

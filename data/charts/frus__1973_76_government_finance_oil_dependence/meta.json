@@ -22,5 +22,11 @@
     }
   ],
   "category_fa": "مالیه دولت",
-  "title_fa": "استنادات مربوط به درآمد دولت و وابستگی به درآمد نفت در ایران/عراق"
+  "title_fa": "استنادات مربوط به درآمد دولت و وابستگی به درآمد نفت در ایران/عراق",
+  "last_updated": "this year (1973)",
+  "data_sha256": "08b8de48afa5c1ef20a85166af071c898d941724cd085c6481147937b0a8529a",
+  "update_cadence": "as published",
+  "source": "frus-iran",
+  "method": "Nominal figures are the source figures. Constant 2015 US$ (World Bank) is local prices converted at the 2015 exchange rate. US$ adjusted with US CPI-U, base 2015, multiplies a nominal dollar amount by (CPI-U 2015 / CPI-U of that year); CPI-U is the BLS annual average of FRED CPIAUCSL, rebased to 2015=100. Rial and toman series for Iran, when a real series is offered, use the Iranian CPI in data/processed/deflators_annual.json, base 2015. A real series is not a substitute for the nominal series.",
+  "units": "percent; billion USD; billion barrels (total, not per year); million USD; million/billion USD; million USD/year"
 }

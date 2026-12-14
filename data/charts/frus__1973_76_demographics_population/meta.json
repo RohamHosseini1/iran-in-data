@@ -22,5 +22,11 @@
     }
   ],
   "category_fa": "جمعیت‌شناسی و جمعیت",
-  "title_fa": "استنادات جمعیت، باسوادی و سهم روستانشینی ایران به‌همراه شمار مقیمان عراق/آمریکا"
+  "title_fa": "استنادات جمعیت، باسوادی و سهم روستانشینی ایران به‌همراه شمار مقیمان عراق/آمریکا",
+  "last_updated": "undated (mid-1970s)",
+  "data_sha256": "0b3e6e33802be057583ed7ec9a0528d04e605c1670db0c6efdcc41c740c02b73",
+  "update_cadence": "as published",
+  "source": "frus-iran",
+  "method": "Nominal figures are the source figures. Constant 2015 US$ (World Bank) is local prices converted at the 2015 exchange rate. US$ adjusted with US CPI-U, base 2015, multiplies a nominal dollar amount by (CPI-U 2015 / CPI-U of that year); CPI-U is the BLS annual average of FRED CPIAUCSL, rebased to 2015=100. Rial and toman series for Iran, when a real series is offered, use the Iranian CPI in data/processed/deflators_annual.json, base 2015. A real series is not a substitute for the nominal series.",
+  "units": "percent; count; million; percent/year; count and percent"
 }

@@ -30,5 +30,11 @@
     }
   ],
   "category_fa": "زیرساخت و فناوری",
-  "title_fa": "اشتراک‌های تلفن ثابت"
+  "title_fa": "اشتراک‌های تلفن ثابت",
+  "last_updated": "2024",
+  "data_sha256": "f9c8d368d96f8a9c5379194f99709bfaa3f8922d9cc979f9801b52e1194fd225",
+  "update_cadence": "quarterly",
+  "source": "wdi",
+  "method": "Nominal figures are the source figures. Constant 2015 US$ (World Bank) is local prices converted at the 2015 exchange rate. US$ adjusted with US CPI-U, base 2015, multiplies a nominal dollar amount by (CPI-U 2015 / CPI-U of that year); CPI-U is the BLS annual average of FRED CPIAUCSL, rebased to 2015=100. Rial and toman series for Iran, when a real series is offered, use the Iranian CPI in data/processed/deflators_annual.json, base 2015. A real series is not a substitute for the nominal series.",
+  "units": ""
 }

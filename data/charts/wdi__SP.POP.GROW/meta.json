@@ -1,0 +1,42 @@
+{
+  "chart_id": "wdi__SP.POP.GROW",
+  "title": "Population growth (annual %)",
+  "title_fa": "رشد جمعیت (درصد سالانه)",
+  "category": "Demographics & Population",
+  "category_fa": "جمعیت‌شناسی و جمعیت",
+  "sources": "wdi",
+  "n_rows": 715,
+  "year_range": [
+    "1961",
+    "2025"
+  ],
+  "countries": [
+    "ARG",
+    "IRN",
+    "ITA",
+    "KOR",
+    "RUS",
+    "SAU",
+    "ESP",
+    "TUR",
+    "USA",
+    "VEN",
+    "IRQ"
+  ],
+  "citations": [
+    {
+      "source_org": "World Bank, World Development Indicators",
+      "source_url": "https://data.worldbank.org/indicator/SP.POP.DPND",
+      "access_date": "2026-07-13",
+      "time_range": ""
+    }
+  ],
+  "split_from": "wdi__SP.POP",
+  "split_reason": "Split from wdi__SP.POP: a different indicator (SP.POP.GROW).",
+  "last_updated": "2025",
+  "data_sha256": "3eb582ce041d688867e82e11f3ded2b7337987e9d3f076f035ad75a4340207e0",
+  "update_cadence": "quarterly",
+  "source": "wdi",
+  "method": "Nominal figures are the source figures. Constant 2015 US$ (World Bank) is local prices converted at the 2015 exchange rate. US$ adjusted with US CPI-U, base 2015, multiplies a nominal dollar amount by (CPI-U 2015 / CPI-U of that year); CPI-U is the BLS annual average of FRED CPIAUCSL, rebased to 2015=100. Rial and toman series for Iran, when a real series is offered, use the Iranian CPI in data/processed/deflators_annual.json, base 2015. A real series is not a substitute for the nominal series.",
+  "units": ""
+}

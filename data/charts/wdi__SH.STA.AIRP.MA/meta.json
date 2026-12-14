@@ -30,5 +30,11 @@
     }
   ],
   "category_fa": "سلامت",
-  "title_fa": "نرخ مرگ‌ومیر ناشی از آلودگی هوای خانگی و محیطی، استانداردشده بر اساس سن، مردان (به ازای هر 100000 نفر جمعیت مرد)"
+  "title_fa": "نرخ مرگ‌ومیر ناشی از آلودگی هوای خانگی و محیطی، استانداردشده بر اساس سن، مردان (به ازای هر 100000 نفر جمعیت مرد)",
+  "last_updated": "2019",
+  "data_sha256": "f78dbc8171d030011b04697d3dec39380374c8a1459940df814ddace77d9b90c",
+  "update_cadence": "quarterly",
+  "source": "wdi",
+  "method": "Nominal figures are the source figures. Constant 2015 US$ (World Bank) is local prices converted at the 2015 exchange rate. US$ adjusted with US CPI-U, base 2015, multiplies a nominal dollar amount by (CPI-U 2015 / CPI-U of that year); CPI-U is the BLS annual average of FRED CPIAUCSL, rebased to 2015=100. Rial and toman series for Iran, when a real series is offered, use the Iranian CPI in data/processed/deflators_annual.json, base 2015. A real series is not a substitute for the nominal series.",
+  "units": ""
 }

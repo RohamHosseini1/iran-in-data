@@ -26,5 +26,11 @@
     }
   ],
   "category_fa": "جمعیت‌شناسی و جمعیت",
-  "title_fa": "روسیه تزاری در برابر سایر قدرت‌های بزرگ، جمعیت (آمار رسمی دوران تزاری)"
+  "title_fa": "روسیه تزاری در برابر سایر قدرت‌های بزرگ، جمعیت (آمار رسمی دوران تزاری)",
+  "last_updated": "1910 comparison",
+  "data_sha256": "042c93c3affbcad977c3682b337cfdc58be93d537e96c108814fc5a508e88b7b",
+  "update_cadence": "as published",
+  "source": "ussr-russia-historical:imperial-russia-statistical-yearbook",
+  "method": "Nominal figures are the source figures. Constant 2015 US$ (World Bank) is local prices converted at the 2015 exchange rate. US$ adjusted with US CPI-U, base 2015, multiplies a nominal dollar amount by (CPI-U 2015 / CPI-U of that year); CPI-U is the BLS annual average of FRED CPIAUCSL, rebased to 2015=100. Rial and toman series for Iran, when a real series is offered, use the Iranian CPI in data/processed/deflators_annual.json, base 2015. A real series is not a substitute for the nominal series.",
+  "units": "thousands"
 }

@@ -1813,7 +1813,7 @@
     "title_fa": "صادرات و واردات سایر فرآورده‌های آبزی",
     "category": "Agriculture Trade",
     "category_fa": "تجارت کشاورزی",
-    "description": "FAO publishes this commodity's food-balance elements in two domains with different methodologies (historic 1961-2013 vs current 2010-2023); they disagree materially where they overlap, so both are kept as separate labelled series rather than spliced.",
+    "description": "Duplicate of faostat__Aquatic Plants__trade.",
     "year_range": [
       "1961",
       "2023"
@@ -1848,8 +1848,8 @@
     ],
     "data_path": "data/charts/faostat__Aquatic Products, Other__trade/data.csv",
     "row_count": 938,
-    "status": "new",
-    "merged_into": null,
+    "status": "merged",
+    "merged_into": "faostat__Aquatic Plants__trade",
     "materialized": true
   },
   {
@@ -4036,7 +4036,7 @@
       }
     ],
     "data_path": "data/charts/faostat__Buffalo fat, unrendered__production/data.csv",
-    "row_count": 520,
+    "row_count": 257,
     "status": "new",
     "merged_into": null,
     "materialized": true
@@ -5305,7 +5305,7 @@
       }
     ],
     "data_path": "data/charts/faostat__Cattle fat, unrendered__production/data.csv",
-    "row_count": 1332,
+    "row_count": 659,
     "status": "new",
     "merged_into": null,
     "materialized": true
@@ -9087,7 +9087,7 @@
       }
     ],
     "data_path": "data/charts/faostat__Edible offal of buffalo, fresh, chilled or frozen__production/data.csv",
-    "row_count": 520,
+    "row_count": 257,
     "status": "new",
     "merged_into": null,
     "materialized": true
@@ -9193,7 +9193,7 @@
       }
     ],
     "data_path": "data/charts/faostat__Edible offal of cattle, fresh, chilled or frozen__production/data.csv",
-    "row_count": 1332,
+    "row_count": 659,
     "status": "new",
     "merged_into": null,
     "materialized": true
@@ -9310,7 +9310,7 @@
       }
     ],
     "data_path": "data/charts/faostat__Edible offal of goat, fresh, chilled or frozen__production/data.csv",
-    "row_count": 1270,
+    "row_count": 627,
     "status": "new",
     "merged_into": null,
     "materialized": true
@@ -9425,7 +9425,7 @@
       }
     ],
     "data_path": "data/charts/faostat__Edible offal of pigs, fresh, chilled or frozen__production/data.csv",
-    "row_count": 999,
+    "row_count": 479,
     "status": "new",
     "merged_into": null,
     "materialized": true
@@ -9538,7 +9538,7 @@
       }
     ],
     "data_path": "data/charts/faostat__Edible offal of sheep, fresh, chilled or frozen__production/data.csv",
-    "row_count": 1332,
+    "row_count": 659,
     "status": "new",
     "merged_into": null,
     "materialized": true
@@ -9649,7 +9649,7 @@
       }
     ],
     "data_path": "data/charts/faostat__Edible offals of camels and other camelids, fresh, chilled or frozen__production/data.csv",
-    "row_count": 551,
+    "row_count": 274,
     "status": "new",
     "merged_into": null,
     "materialized": true
@@ -10267,7 +10267,7 @@
       }
     ],
     "data_path": "data/charts/faostat__Fat of camels__production/data.csv",
-    "row_count": 551,
+    "row_count": 274,
     "status": "new",
     "merged_into": null,
     "materialized": true
@@ -10370,7 +10370,7 @@
       }
     ],
     "data_path": "data/charts/faostat__Fat of pigs__production/data.csv",
-    "row_count": 999,
+    "row_count": 479,
     "status": "new",
     "merged_into": null,
     "materialized": true
@@ -20176,7 +20176,7 @@
     "title_fa": "صادرات و واردات احشا",
     "category": "Agriculture Trade",
     "category_fa": "تجارت کشاورزی",
-    "description": "FAO publishes this commodity's food-balance elements in two domains with different methodologies (historic 1961-2013 vs current 2010-2023); they disagree materially where they overlap, so both are kept as separate labelled series rather than spliced.",
+    "description": "Duplicate of faostat__Offals, Edible__trade.",
     "year_range": [
       "1961",
       "2023"
@@ -20211,8 +20211,8 @@
     ],
     "data_path": "data/charts/faostat__Offals__trade/data.csv",
     "row_count": 942,
-    "status": "new",
-    "merged_into": null,
+    "status": "merged",
+    "merged_into": "faostat__Offals, Edible__trade",
     "materialized": true
   },
   {
@@ -24612,7 +24612,7 @@
     "title_fa": "سطح زیر کشت نخود فرنگی، خشک (هکتار)",
     "category": "Agriculture Production",
     "category_fa": "تولید کشاورزی",
-    "description": "Split from faostat__Peas, dry__production by 2026-07-14 quality audit",
+    "description": "Duplicate of faostat__Peas, dry__production.",
     "year_range": [
       "1961",
       "2024"
@@ -24640,7 +24640,7 @@
     "data_path": "data/charts/faostat__Peas, dry__production__area_harvested/data.csv",
     "row_count": 485,
     "status": "merged",
-    "merged_into": null,
+    "merged_into": "faostat__Peas, dry__production",
     "materialized": true
   },
   {
@@ -24649,7 +24649,7 @@
     "title_fa": "تولید نخود فرنگی، خشک (تن)",
     "category": "Agriculture Production",
     "category_fa": "تولید کشاورزی",
-    "description": "Split from faostat__Peas, dry__production by 2026-07-14 quality audit",
+    "description": "Duplicate of faostat__Peas, dry__production.",
     "year_range": [
       "1961",
       "2024"
@@ -24677,7 +24677,7 @@
     "data_path": "data/charts/faostat__Peas, dry__production__production/data.csv",
     "row_count": 485,
     "status": "merged",
-    "merged_into": null,
+    "merged_into": "faostat__Peas, dry__production",
     "materialized": true
   },
   {
@@ -24686,7 +24686,7 @@
     "title_fa": "عملکرد نخود فرنگی، خشک (کیلوگرم بر هکتار)",
     "category": "Agriculture Production",
     "category_fa": "تولید کشاورزی",
-    "description": "Split from faostat__Peas, dry__production by 2026-07-14 quality audit",
+    "description": "Duplicate of faostat__Peas, dry__production.",
     "year_range": [
       "1961",
       "2024"
@@ -24713,7 +24713,7 @@
     "data_path": "data/charts/faostat__Peas, dry__production__yield/data.csv",
     "row_count": 479,
     "status": "merged",
-    "merged_into": null,
+    "merged_into": "faostat__Peas, dry__production",
     "materialized": true
   },
   {
@@ -27937,7 +27937,7 @@
       }
     ],
     "data_path": "data/charts/faostat__Raw hides and skins of buffaloes__production/data.csv",
-    "row_count": 776,
+    "row_count": 513,
     "status": "new",
     "merged_into": null,
     "materialized": true
@@ -28076,7 +28076,7 @@
       }
     ],
     "data_path": "data/charts/faostat__Raw hides and skins of cattle__production/data.csv",
-    "row_count": 1991,
+    "row_count": 1318,
     "status": "new",
     "merged_into": null,
     "materialized": true
@@ -28232,7 +28232,7 @@
       }
     ],
     "data_path": "data/charts/faostat__Raw hides and skins of goats or kids__production/data.csv",
-    "row_count": 1897,
+    "row_count": 1254,
     "status": "new",
     "merged_into": null,
     "materialized": true
@@ -28388,7 +28388,7 @@
       }
     ],
     "data_path": "data/charts/faostat__Raw hides and skins of sheep or lambs__production/data.csv",
-    "row_count": 1991,
+    "row_count": 1318,
     "status": "new",
     "merged_into": null,
     "materialized": true
@@ -31229,7 +31229,7 @@
       }
     ],
     "data_path": "data/charts/faostat__Sheep fat, unrendered__production/data.csv",
-    "row_count": 1332,
+    "row_count": 659,
     "status": "new",
     "merged_into": null,
     "materialized": true
@@ -35617,7 +35617,7 @@
     "title_fa": "صادرات و واردات آجیل درختی",
     "category": "Agriculture Trade",
     "category_fa": "تجارت کشاورزی",
-    "description": "FAO publishes this commodity's food-balance elements in two domains with different methodologies (historic 1961-2013 vs current 2010-2023); they disagree materially where they overlap, so both are kept as separate labelled series rather than spliced.",
+    "description": "Duplicate of faostat__Nuts and products__trade.",
     "year_range": [
       "1961",
       "2023"
@@ -35652,8 +35652,8 @@
     ],
     "data_path": "data/charts/faostat__Treenuts__trade/data.csv",
     "row_count": 954,
-    "status": "new",
-    "merged_into": null,
+    "status": "merged",
+    "merged_into": "faostat__Nuts and products__trade",
     "materialized": true
   },
   {
@@ -40601,8 +40601,8 @@
     "category_fa": "بخش مالی / بیمه",
     "description": "Same GFDD.DI.09 (life) / GFDD.DI.10 (non-life) insurance-premium-to-GDP comparator series as the earned-premium chart above, attached separately to this direct-premium-written chart since it is a distinct Iran chart_id (shorter window, 1379-1384/2000-2005, gross direct premium rather than earned premium).",
     "year_range": [
-      "1980",
-      "2020"
+      "2000",
+      "2005"
     ],
     "countries": [
       "ARG",
@@ -40626,7 +40626,7 @@
       }
     ],
     "data_path": "data/charts/iran_insurance__market_direct_premium_1379_1384/data.csv",
-    "row_count": 792,
+    "row_count": 12,
     "status": "new",
     "merged_into": null,
     "materialized": true
@@ -41067,21 +41067,11 @@
     "category_fa": null,
     "description": "Quarterly total government debt to CBI, split into excl.-government-corporations and government-corporations-only sub-components, billion rials.",
     "year_range": [
-      "1960",
-      "2025"
+      "1978",
+      "2016"
     ],
     "countries": [
-      "ARG",
-      "ESP",
-      "IRN",
-      "IRQ",
-      "ITA",
-      "KOR",
-      "RUS",
-      "SAU",
-      "TUR",
-      "USA",
-      "VEN"
+      "IRN"
     ],
     "primary_source": "iran-data-portal",
     "citations": [
@@ -41094,7 +41084,7 @@
       }
     ],
     "data_path": "data/charts/iran_monetary__government_debt_to_central_bank_1978_2016/data.csv",
-    "row_count": 997,
+    "row_count": 462,
     "status": "new",
     "merged_into": null,
     "materialized": true
@@ -41107,19 +41097,11 @@
     "category_fa": null,
     "description": "Central Bank of Iran's own primary annual figures for Liquidity (M2, 23/23 years) and Monetary Base (growth rate 19/23 years, level 5/23 years), transcribed by a prior session (2026-07-13) from 23 CBI Annual Review PDFs recovered via Wayback Machine (cbi.ir itself geo-blocks direct access; the Wayback route worked).",
     "year_range": [
-      "1960",
-      "2025"
+      "2001",
+      "2023"
     ],
     "countries": [
-      "ARG",
-      "IRN",
-      "IRQ",
-      "KOR",
-      "RUS",
-      "SAU",
-      "TUR",
-      "USA",
-      "VEN"
+      "IRN"
     ],
     "primary_source": "cbi-iran",
     "citations": [
@@ -41132,7 +41114,7 @@
       }
     ],
     "data_path": "data/charts/iran_monetary__liquidity_m2_monetary_base_2000_2023/data.csv",
-    "row_count": 544,
+    "row_count": 56,
     "status": "new",
     "merged_into": null,
     "materialized": true
@@ -42057,21 +42039,11 @@
     "category_fa": "قیمت‌ها و تورم",
     "description": "Consumer Price Index by COICOP Group (1395=100, SH1390-1399)",
     "year_range": [
-      "1960",
-      "2025"
+      "2011",
+      "2020"
     ],
     "countries": [
-      "ARG",
-      "ESP",
-      "IRN",
-      "IRQ",
-      "ITA",
-      "KOR",
-      "RUS",
-      "SAU",
-      "TUR",
-      "USA",
-      "VEN"
+      "IRN"
     ],
     "primary_source": "sci-amar",
     "citations": [
@@ -42084,7 +42056,7 @@
       }
     ],
     "data_path": "data/charts/iran_sci1399__cpi_by_coicop_group_1390_1399/data.csv",
-    "row_count": 637,
+    "row_count": 78,
     "status": "new",
     "merged_into": null,
     "materialized": true
@@ -42215,26 +42187,16 @@
     "category_fa": null,
     "description": "Consumer Price Index, Urban vs Rural",
     "year_range": [
-      "1960",
-      "2025"
+      "2007",
+      "2021"
     ],
     "countries": [
-      "ARG",
-      "ESP",
-      "IRN",
-      "IRQ",
-      "ITA",
-      "KOR",
-      "RUS",
-      "SAU",
-      "TUR",
-      "USA",
-      "VEN"
+      "IRN"
     ],
     "primary_source": "sci-amar",
     "citations": [],
     "data_path": "data/charts/iran_sci__cpi_urban_vs_rural_general_index_1385_1399/data.csv",
-    "row_count": 573,
+    "row_count": 14,
     "status": "new",
     "merged_into": null,
     "materialized": true
@@ -43915,6 +43877,456 @@
     "materialized": true
   },
   {
+    "chart_id": "pahlavi__exports_by_commodity_value_1956_59__animal_casings_export_value",
+    "title": "Animal casings, Export Value",
+    "title_fa": "صادرات روده، ارزش به دلار آمریکا",
+    "category": "Trade (Exports)",
+    "category_fa": "تجارت (صادرات)",
+    "description": "Commodity split from pahlavi__exports_by_commodity_value_1956_59.",
+    "year_range": [
+      "1957",
+      "1959"
+    ],
+    "countries": [
+      "IRN"
+    ],
+    "primary_source": "pahlavi-era-primary-extraction",
+    "citations": [
+      {
+        "source_org": "International Bank for Reconstruction and Development (World Bank)",
+        "source_url": "https://openknowledge.worldbank.org (World Bank Archives, Iran country documents)",
+        "access_date": "2026-07-12",
+        "time_range": "",
+        "match_confidence": "fuzzy:4tok:wb1960-exports-by-commodities-1956-1959"
+      }
+    ],
+    "data_path": "data/charts/pahlavi__exports_by_commodity_value_1956_59__animal_casings_export_value/data.csv",
+    "row_count": 3,
+    "status": "new",
+    "merged_into": null,
+    "materialized": true
+  },
+  {
+    "chart_id": "pahlavi__exports_by_commodity_value_1956_59__carpets_export_value",
+    "title": "Carpets, Export Value",
+    "title_fa": "صادرات فرش، ارزش به دلار آمریکا",
+    "category": "Trade (Exports)",
+    "category_fa": "تجارت (صادرات)",
+    "description": "Commodity split from pahlavi__exports_by_commodity_value_1956_59.",
+    "year_range": [
+      "1957",
+      "1959"
+    ],
+    "countries": [
+      "IRN"
+    ],
+    "primary_source": "pahlavi-era-primary-extraction",
+    "citations": [
+      {
+        "source_org": "International Bank for Reconstruction and Development (World Bank)",
+        "source_url": "https://openknowledge.worldbank.org (World Bank Archives, Iran country documents)",
+        "access_date": "2026-07-12",
+        "time_range": "",
+        "match_confidence": "fuzzy:4tok:wb1960-exports-by-commodities-1956-1959"
+      }
+    ],
+    "data_path": "data/charts/pahlavi__exports_by_commodity_value_1956_59__carpets_export_value/data.csv",
+    "row_count": 3,
+    "status": "new",
+    "merged_into": null,
+    "materialized": true
+  },
+  {
+    "chart_id": "pahlavi__exports_by_commodity_value_1956_59__cumin_seeds_export_value",
+    "title": "Cumin seeds, Export Value",
+    "title_fa": "صادرات زیره، ارزش به دلار آمریکا",
+    "category": "Trade (Exports)",
+    "category_fa": "تجارت (صادرات)",
+    "description": "Commodity split from pahlavi__exports_by_commodity_value_1956_59.",
+    "year_range": [
+      "1957",
+      "1959"
+    ],
+    "countries": [
+      "IRN"
+    ],
+    "primary_source": "pahlavi-era-primary-extraction",
+    "citations": [
+      {
+        "source_org": "International Bank for Reconstruction and Development (World Bank)",
+        "source_url": "https://openknowledge.worldbank.org (World Bank Archives, Iran country documents)",
+        "access_date": "2026-07-12",
+        "time_range": "",
+        "match_confidence": "fuzzy:4tok:wb1960-exports-by-commodities-1956-1959"
+      }
+    ],
+    "data_path": "data/charts/pahlavi__exports_by_commodity_value_1956_59__cumin_seeds_export_value/data.csv",
+    "row_count": 3,
+    "status": "new",
+    "merged_into": null,
+    "materialized": true
+  },
+  {
+    "chart_id": "pahlavi__exports_by_commodity_value_1956_59__fruits_export_value",
+    "title": "Fruits, Export Value",
+    "title_fa": "صادرات میوه، ارزش به دلار آمریکا",
+    "category": "Trade (Exports)",
+    "category_fa": "تجارت (صادرات)",
+    "description": "Commodity split from pahlavi__exports_by_commodity_value_1956_59.",
+    "year_range": [
+      "1957",
+      "1959"
+    ],
+    "countries": [
+      "IRN"
+    ],
+    "primary_source": "pahlavi-era-primary-extraction",
+    "citations": [
+      {
+        "source_org": "International Bank for Reconstruction and Development (World Bank)",
+        "source_url": "https://openknowledge.worldbank.org (World Bank Archives, Iran country documents)",
+        "access_date": "2026-07-12",
+        "time_range": "",
+        "match_confidence": "fuzzy:4tok:wb1960-exports-by-commodities-1956-1959"
+      }
+    ],
+    "data_path": "data/charts/pahlavi__exports_by_commodity_value_1956_59__fruits_export_value/data.csv",
+    "row_count": 3,
+    "status": "new",
+    "merged_into": null,
+    "materialized": true
+  },
+  {
+    "chart_id": "pahlavi__exports_by_commodity_value_1956_59__gums_export_value",
+    "title": "Gums, Export Value",
+    "title_fa": "صادرات صمغ، ارزش به دلار آمریکا",
+    "category": "Trade (Exports)",
+    "category_fa": "تجارت (صادرات)",
+    "description": "Commodity split from pahlavi__exports_by_commodity_value_1956_59.",
+    "year_range": [
+      "1957",
+      "1959"
+    ],
+    "countries": [
+      "IRN"
+    ],
+    "primary_source": "pahlavi-era-primary-extraction",
+    "citations": [
+      {
+        "source_org": "International Bank for Reconstruction and Development (World Bank)",
+        "source_url": "https://openknowledge.worldbank.org (World Bank Archives, Iran country documents)",
+        "access_date": "2026-07-12",
+        "time_range": "",
+        "match_confidence": "fuzzy:4tok:wb1960-exports-by-commodities-1956-1959"
+      }
+    ],
+    "data_path": "data/charts/pahlavi__exports_by_commodity_value_1956_59__gums_export_value/data.csv",
+    "row_count": 3,
+    "status": "new",
+    "merged_into": null,
+    "materialized": true
+  },
+  {
+    "chart_id": "pahlavi__exports_by_commodity_value_1956_59__hair_export_value",
+    "title": "Hair, Export Value",
+    "title_fa": "صادرات مو، ارزش به دلار آمریکا",
+    "category": "Trade (Exports)",
+    "category_fa": "تجارت (صادرات)",
+    "description": "Commodity split from pahlavi__exports_by_commodity_value_1956_59.",
+    "year_range": [
+      "1957",
+      "1959"
+    ],
+    "countries": [
+      "IRN"
+    ],
+    "primary_source": "pahlavi-era-primary-extraction",
+    "citations": [
+      {
+        "source_org": "International Bank for Reconstruction and Development (World Bank)",
+        "source_url": "https://openknowledge.worldbank.org (World Bank Archives, Iran country documents)",
+        "access_date": "2026-07-12",
+        "time_range": "",
+        "match_confidence": "fuzzy:4tok:wb1960-exports-by-commodities-1956-1959"
+      }
+    ],
+    "data_path": "data/charts/pahlavi__exports_by_commodity_value_1956_59__hair_export_value/data.csv",
+    "row_count": 3,
+    "status": "new",
+    "merged_into": null,
+    "materialized": true
+  },
+  {
+    "chart_id": "pahlavi__exports_by_commodity_value_1956_59__hides_and_skins_export_value",
+    "title": "Hides and skins, Export Value",
+    "title_fa": "صادرات پوست و چرم خام، ارزش به دلار آمریکا",
+    "category": "Trade (Exports)",
+    "category_fa": "تجارت (صادرات)",
+    "description": "Commodity split from pahlavi__exports_by_commodity_value_1956_59.",
+    "year_range": [
+      "1957",
+      "1959"
+    ],
+    "countries": [
+      "IRN"
+    ],
+    "primary_source": "pahlavi-era-primary-extraction",
+    "citations": [
+      {
+        "source_org": "International Bank for Reconstruction and Development (World Bank)",
+        "source_url": "https://openknowledge.worldbank.org (World Bank Archives, Iran country documents)",
+        "access_date": "2026-07-12",
+        "time_range": "",
+        "match_confidence": "fuzzy:4tok:wb1960-exports-by-commodities-1956-1959"
+      }
+    ],
+    "data_path": "data/charts/pahlavi__exports_by_commodity_value_1956_59__hides_and_skins_export_value/data.csv",
+    "row_count": 3,
+    "status": "new",
+    "merged_into": null,
+    "materialized": true
+  },
+  {
+    "chart_id": "pahlavi__exports_by_commodity_value_1956_59__minerals_export_value",
+    "title": "Minerals, Export Value",
+    "title_fa": "صادرات مواد معدنی، ارزش به دلار آمریکا",
+    "category": "Trade (Exports)",
+    "category_fa": "تجارت (صادرات)",
+    "description": "Commodity split from pahlavi__exports_by_commodity_value_1956_59.",
+    "year_range": [
+      "1957",
+      "1959"
+    ],
+    "countries": [
+      "IRN"
+    ],
+    "primary_source": "pahlavi-era-primary-extraction",
+    "citations": [
+      {
+        "source_org": "International Bank for Reconstruction and Development (World Bank)",
+        "source_url": "https://openknowledge.worldbank.org (World Bank Archives, Iran country documents)",
+        "access_date": "2026-07-12",
+        "time_range": "",
+        "match_confidence": "fuzzy:4tok:wb1960-exports-by-commodities-1956-1959"
+      }
+    ],
+    "data_path": "data/charts/pahlavi__exports_by_commodity_value_1956_59__minerals_export_value/data.csv",
+    "row_count": 3,
+    "status": "new",
+    "merged_into": null,
+    "materialized": true
+  },
+  {
+    "chart_id": "pahlavi__exports_by_commodity_value_1956_59__oilseeds_export_value",
+    "title": "Oilseeds, Export Value",
+    "title_fa": "صادرات دانه‌های روغنی، ارزش به دلار آمریکا",
+    "category": "Trade (Exports)",
+    "category_fa": "تجارت (صادرات)",
+    "description": "Commodity split from pahlavi__exports_by_commodity_value_1956_59.",
+    "year_range": [
+      "1957",
+      "1959"
+    ],
+    "countries": [
+      "IRN"
+    ],
+    "primary_source": "pahlavi-era-primary-extraction",
+    "citations": [
+      {
+        "source_org": "International Bank for Reconstruction and Development (World Bank)",
+        "source_url": "https://openknowledge.worldbank.org (World Bank Archives, Iran country documents)",
+        "access_date": "2026-07-12",
+        "time_range": "",
+        "match_confidence": "fuzzy:4tok:wb1960-exports-by-commodities-1956-1959"
+      }
+    ],
+    "data_path": "data/charts/pahlavi__exports_by_commodity_value_1956_59__oilseeds_export_value/data.csv",
+    "row_count": 3,
+    "status": "new",
+    "merged_into": null,
+    "materialized": true
+  },
+  {
+    "chart_id": "pahlavi__exports_by_commodity_value_1956_59__other_export_value",
+    "title": "Other, Export Value",
+    "title_fa": "صادرات سایر کالاها، ارزش به دلار آمریکا",
+    "category": "Trade (Exports)",
+    "category_fa": "تجارت (صادرات)",
+    "description": "Commodity split from pahlavi__exports_by_commodity_value_1956_59.",
+    "year_range": [
+      "1957",
+      "1959"
+    ],
+    "countries": [
+      "IRN"
+    ],
+    "primary_source": "pahlavi-era-primary-extraction",
+    "citations": [
+      {
+        "source_org": "International Bank for Reconstruction and Development (World Bank)",
+        "source_url": "https://openknowledge.worldbank.org (World Bank Archives, Iran country documents)",
+        "access_date": "2026-07-12",
+        "time_range": "",
+        "match_confidence": "fuzzy:4tok:wb1960-exports-by-commodities-1956-1959"
+      }
+    ],
+    "data_path": "data/charts/pahlavi__exports_by_commodity_value_1956_59__other_export_value/data.csv",
+    "row_count": 3,
+    "status": "new",
+    "merged_into": null,
+    "materialized": true
+  },
+  {
+    "chart_id": "pahlavi__exports_by_commodity_value_1956_59__raw_cotton_export_value",
+    "title": "Raw cotton, Export Value",
+    "title_fa": "صادرات پنبه خام، ارزش به دلار آمریکا",
+    "category": "Trade (Exports)",
+    "category_fa": "تجارت (صادرات)",
+    "description": "Commodity split from pahlavi__exports_by_commodity_value_1956_59.",
+    "year_range": [
+      "1957",
+      "1959"
+    ],
+    "countries": [
+      "IRN"
+    ],
+    "primary_source": "pahlavi-era-primary-extraction",
+    "citations": [
+      {
+        "source_org": "International Bank for Reconstruction and Development (World Bank)",
+        "source_url": "https://openknowledge.worldbank.org (World Bank Archives, Iran country documents)",
+        "access_date": "2026-07-12",
+        "time_range": "",
+        "match_confidence": "fuzzy:4tok:wb1960-exports-by-commodities-1956-1959"
+      }
+    ],
+    "data_path": "data/charts/pahlavi__exports_by_commodity_value_1956_59__raw_cotton_export_value/data.csv",
+    "row_count": 3,
+    "status": "new",
+    "merged_into": null,
+    "materialized": true
+  },
+  {
+    "chart_id": "pahlavi__exports_by_commodity_value_1956_59__rice_export_value",
+    "title": "Rice, Export Value",
+    "title_fa": "صادرات برنج، ارزش به دلار آمریکا",
+    "category": "Trade (Exports)",
+    "category_fa": "تجارت (صادرات)",
+    "description": "Commodity split from pahlavi__exports_by_commodity_value_1956_59.",
+    "year_range": [
+      "1957",
+      "1959"
+    ],
+    "countries": [
+      "IRN"
+    ],
+    "primary_source": "pahlavi-era-primary-extraction",
+    "citations": [
+      {
+        "source_org": "International Bank for Reconstruction and Development (World Bank)",
+        "source_url": "https://openknowledge.worldbank.org (World Bank Archives, Iran country documents)",
+        "access_date": "2026-07-12",
+        "time_range": "",
+        "match_confidence": "fuzzy:4tok:wb1960-exports-by-commodities-1956-1959"
+      }
+    ],
+    "data_path": "data/charts/pahlavi__exports_by_commodity_value_1956_59__rice_export_value/data.csv",
+    "row_count": 3,
+    "status": "new",
+    "merged_into": null,
+    "materialized": true
+  },
+  {
+    "chart_id": "pahlavi__exports_by_commodity_value_1956_59__timber_export_value",
+    "title": "Timber, Export Value",
+    "title_fa": "صادرات چوب، ارزش به دلار آمریکا",
+    "category": "Trade (Exports)",
+    "category_fa": "تجارت (صادرات)",
+    "description": "Commodity split from pahlavi__exports_by_commodity_value_1956_59.",
+    "year_range": [
+      "1957",
+      "1959"
+    ],
+    "countries": [
+      "IRN"
+    ],
+    "primary_source": "pahlavi-era-primary-extraction",
+    "citations": [
+      {
+        "source_org": "International Bank for Reconstruction and Development (World Bank)",
+        "source_url": "https://openknowledge.worldbank.org (World Bank Archives, Iran country documents)",
+        "access_date": "2026-07-12",
+        "time_range": "",
+        "match_confidence": "fuzzy:4tok:wb1960-exports-by-commodities-1956-1959"
+      }
+    ],
+    "data_path": "data/charts/pahlavi__exports_by_commodity_value_1956_59__timber_export_value/data.csv",
+    "row_count": 3,
+    "status": "new",
+    "merged_into": null,
+    "materialized": true
+  },
+  {
+    "chart_id": "pahlavi__exports_by_commodity_value_1956_59__total_export_value",
+    "title": "Total, Export Value",
+    "title_fa": "صادرات کالا، جمع ارزش به دلار آمریکا",
+    "category": "Trade (Exports)",
+    "category_fa": "تجارت (صادرات)",
+    "description": "Commodity split from pahlavi__exports_by_commodity_value_1956_59.",
+    "year_range": [
+      "1957",
+      "1959"
+    ],
+    "countries": [
+      "IRN"
+    ],
+    "primary_source": "pahlavi-era-primary-extraction",
+    "citations": [
+      {
+        "source_org": "International Bank for Reconstruction and Development (World Bank)",
+        "source_url": "https://openknowledge.worldbank.org (World Bank Archives, Iran country documents)",
+        "access_date": "2026-07-12",
+        "time_range": "",
+        "match_confidence": "fuzzy:4tok:wb1960-exports-by-commodities-1956-1959"
+      }
+    ],
+    "data_path": "data/charts/pahlavi__exports_by_commodity_value_1956_59__total_export_value/data.csv",
+    "row_count": 3,
+    "status": "new",
+    "merged_into": null,
+    "materialized": true
+  },
+  {
+    "chart_id": "pahlavi__exports_by_commodity_value_1956_59__wool_export_value",
+    "title": "Wool, Export Value",
+    "title_fa": "صادرات پشم، ارزش به دلار آمریکا",
+    "category": "Trade (Exports)",
+    "category_fa": "تجارت (صادرات)",
+    "description": "Commodity split from pahlavi__exports_by_commodity_value_1956_59.",
+    "year_range": [
+      "1957",
+      "1959"
+    ],
+    "countries": [
+      "IRN"
+    ],
+    "primary_source": "pahlavi-era-primary-extraction",
+    "citations": [
+      {
+        "source_org": "International Bank for Reconstruction and Development (World Bank)",
+        "source_url": "https://openknowledge.worldbank.org (World Bank Archives, Iran country documents)",
+        "access_date": "2026-07-12",
+        "time_range": "",
+        "match_confidence": "fuzzy:4tok:wb1960-exports-by-commodities-1956-1959"
+      }
+    ],
+    "data_path": "data/charts/pahlavi__exports_by_commodity_value_1956_59__wool_export_value/data.csv",
+    "row_count": 3,
+    "status": "new",
+    "merged_into": null,
+    "materialized": true
+  },
+  {
     "chart_id": "pahlavi__fiscal_system_narrative_indicators_1921_79",
     "title": "Fiscal-Structure Narrative Indicators (1920-1977)",
     "title_fa": "شاخص‌های روایی ساختار مالی دولت (1920-1977)",
@@ -44039,6 +44451,606 @@
     ],
     "data_path": "data/charts/pahlavi__imports_by_commodity_value_1956_59/data.csv",
     "row_count": 60,
+    "status": "new",
+    "merged_into": null,
+    "materialized": true
+  },
+  {
+    "chart_id": "pahlavi__imports_by_commodity_value_1956_59__automotive_and_spare_parts_import_value",
+    "title": "Automotive and spare parts, Import Value",
+    "title_fa": "واردات خودرو و قطعات، ارزش به دلار آمریکا",
+    "category": "Trade (Imports)",
+    "category_fa": "تجارت (واردات)",
+    "description": "Commodity split from pahlavi__imports_by_commodity_value_1956_59.",
+    "year_range": [
+      "1957",
+      "1959"
+    ],
+    "countries": [
+      "IRN"
+    ],
+    "primary_source": "pahlavi-era-primary-extraction",
+    "citations": [
+      {
+        "source_org": "International Bank for Reconstruction and Development (World Bank)",
+        "source_url": "https://openknowledge.worldbank.org (World Bank Archives, Iran country documents)",
+        "access_date": "2026-07-12",
+        "time_range": "",
+        "match_confidence": "fuzzy:4tok:wb1960-imports-by-commodities-1956-1959"
+      }
+    ],
+    "data_path": "data/charts/pahlavi__imports_by_commodity_value_1956_59__automotive_and_spare_parts_import_value/data.csv",
+    "row_count": 3,
+    "status": "new",
+    "merged_into": null,
+    "materialized": true
+  },
+  {
+    "chart_id": "pahlavi__imports_by_commodity_value_1956_59__chemicals_and_drugs_import_value",
+    "title": "Chemicals and drugs, Import Value",
+    "title_fa": "واردات مواد شیمیایی و دارو، ارزش به دلار آمریکا",
+    "category": "Trade (Imports)",
+    "category_fa": "تجارت (واردات)",
+    "description": "Commodity split from pahlavi__imports_by_commodity_value_1956_59.",
+    "year_range": [
+      "1957",
+      "1959"
+    ],
+    "countries": [
+      "IRN"
+    ],
+    "primary_source": "pahlavi-era-primary-extraction",
+    "citations": [
+      {
+        "source_org": "International Bank for Reconstruction and Development (World Bank)",
+        "source_url": "https://openknowledge.worldbank.org (World Bank Archives, Iran country documents)",
+        "access_date": "2026-07-12",
+        "time_range": "",
+        "match_confidence": "fuzzy:4tok:wb1960-imports-by-commodities-1956-1959"
+      }
+    ],
+    "data_path": "data/charts/pahlavi__imports_by_commodity_value_1956_59__chemicals_and_drugs_import_value/data.csv",
+    "row_count": 3,
+    "status": "new",
+    "merged_into": null,
+    "materialized": true
+  },
+  {
+    "chart_id": "pahlavi__imports_by_commodity_value_1956_59__cotton_textiles_import_value",
+    "title": "Cotton textiles, Import Value",
+    "title_fa": "واردات منسوجات پنبه‌ای، ارزش به دلار آمریکا",
+    "category": "Trade (Imports)",
+    "category_fa": "تجارت (واردات)",
+    "description": "Commodity split from pahlavi__imports_by_commodity_value_1956_59.",
+    "year_range": [
+      "1957",
+      "1959"
+    ],
+    "countries": [
+      "IRN"
+    ],
+    "primary_source": "pahlavi-era-primary-extraction",
+    "citations": [
+      {
+        "source_org": "International Bank for Reconstruction and Development (World Bank)",
+        "source_url": "https://openknowledge.worldbank.org (World Bank Archives, Iran country documents)",
+        "access_date": "2026-07-12",
+        "time_range": "",
+        "match_confidence": "fuzzy:4tok:wb1960-imports-by-commodities-1956-1959"
+      }
+    ],
+    "data_path": "data/charts/pahlavi__imports_by_commodity_value_1956_59__cotton_textiles_import_value/data.csv",
+    "row_count": 3,
+    "status": "new",
+    "merged_into": null,
+    "materialized": true
+  },
+  {
+    "chart_id": "pahlavi__imports_by_commodity_value_1956_59__dyes_import_value",
+    "title": "Dyes, Import Value",
+    "title_fa": "واردات رنگ، ارزش به دلار آمریکا",
+    "category": "Trade (Imports)",
+    "category_fa": "تجارت (واردات)",
+    "description": "Commodity split from pahlavi__imports_by_commodity_value_1956_59.",
+    "year_range": [
+      "1957",
+      "1959"
+    ],
+    "countries": [
+      "IRN"
+    ],
+    "primary_source": "pahlavi-era-primary-extraction",
+    "citations": [
+      {
+        "source_org": "International Bank for Reconstruction and Development (World Bank)",
+        "source_url": "https://openknowledge.worldbank.org (World Bank Archives, Iran country documents)",
+        "access_date": "2026-07-12",
+        "time_range": "",
+        "match_confidence": "fuzzy:4tok:wb1960-imports-by-commodities-1956-1959"
+      }
+    ],
+    "data_path": "data/charts/pahlavi__imports_by_commodity_value_1956_59__dyes_import_value/data.csv",
+    "row_count": 3,
+    "status": "new",
+    "merged_into": null,
+    "materialized": true
+  },
+  {
+    "chart_id": "pahlavi__imports_by_commodity_value_1956_59__edible_oils_and_fats_import_value",
+    "title": "Edible oils and fats, Import Value",
+    "title_fa": "واردات روغن و چربی خوراکی، ارزش به دلار آمریکا",
+    "category": "Trade (Imports)",
+    "category_fa": "تجارت (واردات)",
+    "description": "Commodity split from pahlavi__imports_by_commodity_value_1956_59.",
+    "year_range": [
+      "1957",
+      "1959"
+    ],
+    "countries": [
+      "IRN"
+    ],
+    "primary_source": "pahlavi-era-primary-extraction",
+    "citations": [
+      {
+        "source_org": "International Bank for Reconstruction and Development (World Bank)",
+        "source_url": "https://openknowledge.worldbank.org (World Bank Archives, Iran country documents)",
+        "access_date": "2026-07-12",
+        "time_range": "",
+        "match_confidence": "fuzzy:4tok:wb1960-imports-by-commodities-1956-1959"
+      }
+    ],
+    "data_path": "data/charts/pahlavi__imports_by_commodity_value_1956_59__edible_oils_and_fats_import_value/data.csv",
+    "row_count": 3,
+    "status": "new",
+    "merged_into": null,
+    "materialized": true
+  },
+  {
+    "chart_id": "pahlavi__imports_by_commodity_value_1956_59__glassware_import_value",
+    "title": "Glassware, Import Value",
+    "title_fa": "واردات شیشه، ارزش به دلار آمریکا",
+    "category": "Trade (Imports)",
+    "category_fa": "تجارت (واردات)",
+    "description": "Commodity split from pahlavi__imports_by_commodity_value_1956_59.",
+    "year_range": [
+      "1957",
+      "1959"
+    ],
+    "countries": [
+      "IRN"
+    ],
+    "primary_source": "pahlavi-era-primary-extraction",
+    "citations": [
+      {
+        "source_org": "International Bank for Reconstruction and Development (World Bank)",
+        "source_url": "https://openknowledge.worldbank.org (World Bank Archives, Iran country documents)",
+        "access_date": "2026-07-12",
+        "time_range": "",
+        "match_confidence": "fuzzy:4tok:wb1960-imports-by-commodities-1956-1959"
+      }
+    ],
+    "data_path": "data/charts/pahlavi__imports_by_commodity_value_1956_59__glassware_import_value/data.csv",
+    "row_count": 3,
+    "status": "new",
+    "merged_into": null,
+    "materialized": true
+  },
+  {
+    "chart_id": "pahlavi__imports_by_commodity_value_1956_59__hats_umbrellas_and_shoes_import_value",
+    "title": "Hats, umbrellas and shoes, Import Value",
+    "title_fa": "واردات کلاه، چتر و کفش، ارزش به دلار آمریکا",
+    "category": "Trade (Imports)",
+    "category_fa": "تجارت (واردات)",
+    "description": "Commodity split from pahlavi__imports_by_commodity_value_1956_59.",
+    "year_range": [
+      "1957",
+      "1959"
+    ],
+    "countries": [
+      "IRN"
+    ],
+    "primary_source": "pahlavi-era-primary-extraction",
+    "citations": [
+      {
+        "source_org": "International Bank for Reconstruction and Development (World Bank)",
+        "source_url": "https://openknowledge.worldbank.org (World Bank Archives, Iran country documents)",
+        "access_date": "2026-07-12",
+        "time_range": "",
+        "match_confidence": "fuzzy:4tok:wb1960-imports-by-commodities-1956-1959"
+      }
+    ],
+    "data_path": "data/charts/pahlavi__imports_by_commodity_value_1956_59__hats_umbrellas_and_shoes_import_value/data.csv",
+    "row_count": 3,
+    "status": "new",
+    "merged_into": null,
+    "materialized": true
+  },
+  {
+    "chart_id": "pahlavi__imports_by_commodity_value_1956_59__iron_and_steel_import_value",
+    "title": "Iron and steel, Import Value",
+    "title_fa": "واردات آهن و فولاد، ارزش به دلار آمریکا",
+    "category": "Trade (Imports)",
+    "category_fa": "تجارت (واردات)",
+    "description": "Commodity split from pahlavi__imports_by_commodity_value_1956_59.",
+    "year_range": [
+      "1957",
+      "1959"
+    ],
+    "countries": [
+      "IRN"
+    ],
+    "primary_source": "pahlavi-era-primary-extraction",
+    "citations": [
+      {
+        "source_org": "International Bank for Reconstruction and Development (World Bank)",
+        "source_url": "https://openknowledge.worldbank.org (World Bank Archives, Iran country documents)",
+        "access_date": "2026-07-12",
+        "time_range": "",
+        "match_confidence": "fuzzy:4tok:wb1960-imports-by-commodities-1956-1959"
+      }
+    ],
+    "data_path": "data/charts/pahlavi__imports_by_commodity_value_1956_59__iron_and_steel_import_value/data.csv",
+    "row_count": 3,
+    "status": "new",
+    "merged_into": null,
+    "materialized": true
+  },
+  {
+    "chart_id": "pahlavi__imports_by_commodity_value_1956_59__leather_goods_import_value",
+    "title": "Leather goods, Import Value",
+    "title_fa": "واردات چرم، ارزش به دلار آمریکا",
+    "category": "Trade (Imports)",
+    "category_fa": "تجارت (واردات)",
+    "description": "Commodity split from pahlavi__imports_by_commodity_value_1956_59.",
+    "year_range": [
+      "1957",
+      "1959"
+    ],
+    "countries": [
+      "IRN"
+    ],
+    "primary_source": "pahlavi-era-primary-extraction",
+    "citations": [
+      {
+        "source_org": "International Bank for Reconstruction and Development (World Bank)",
+        "source_url": "https://openknowledge.worldbank.org (World Bank Archives, Iran country documents)",
+        "access_date": "2026-07-12",
+        "time_range": "",
+        "match_confidence": "fuzzy:4tok:wb1960-imports-by-commodities-1956-1959"
+      }
+    ],
+    "data_path": "data/charts/pahlavi__imports_by_commodity_value_1956_59__leather_goods_import_value/data.csv",
+    "row_count": 3,
+    "status": "new",
+    "merged_into": null,
+    "materialized": true
+  },
+  {
+    "chart_id": "pahlavi__imports_by_commodity_value_1956_59__lubricants_import_value",
+    "title": "Lubricants, Import Value",
+    "title_fa": "واردات روغن صنعتی، ارزش به دلار آمریکا",
+    "category": "Trade (Imports)",
+    "category_fa": "تجارت (واردات)",
+    "description": "Commodity split from pahlavi__imports_by_commodity_value_1956_59.",
+    "year_range": [
+      "1957",
+      "1959"
+    ],
+    "countries": [
+      "IRN"
+    ],
+    "primary_source": "pahlavi-era-primary-extraction",
+    "citations": [
+      {
+        "source_org": "International Bank for Reconstruction and Development (World Bank)",
+        "source_url": "https://openknowledge.worldbank.org (World Bank Archives, Iran country documents)",
+        "access_date": "2026-07-12",
+        "time_range": "",
+        "match_confidence": "fuzzy:4tok:wb1960-imports-by-commodities-1956-1959"
+      }
+    ],
+    "data_path": "data/charts/pahlavi__imports_by_commodity_value_1956_59__lubricants_import_value/data.csv",
+    "row_count": 3,
+    "status": "new",
+    "merged_into": null,
+    "materialized": true
+  },
+  {
+    "chart_id": "pahlavi__imports_by_commodity_value_1956_59__machinery_import_value",
+    "title": "Machinery, Import Value",
+    "title_fa": "واردات ماشین‌آلات، ارزش به دلار آمریکا",
+    "category": "Trade (Imports)",
+    "category_fa": "تجارت (واردات)",
+    "description": "Commodity split from pahlavi__imports_by_commodity_value_1956_59.",
+    "year_range": [
+      "1957",
+      "1959"
+    ],
+    "countries": [
+      "IRN"
+    ],
+    "primary_source": "pahlavi-era-primary-extraction",
+    "citations": [
+      {
+        "source_org": "International Bank for Reconstruction and Development (World Bank)",
+        "source_url": "https://openknowledge.worldbank.org (World Bank Archives, Iran country documents)",
+        "access_date": "2026-07-12",
+        "time_range": "",
+        "match_confidence": "fuzzy:4tok:wb1960-imports-by-commodities-1956-1959"
+      }
+    ],
+    "data_path": "data/charts/pahlavi__imports_by_commodity_value_1956_59__machinery_import_value/data.csv",
+    "row_count": 3,
+    "status": "new",
+    "merged_into": null,
+    "materialized": true
+  },
+  {
+    "chart_id": "pahlavi__imports_by_commodity_value_1956_59__other_import_value",
+    "title": "Other, Import Value",
+    "title_fa": "واردات سایر کالاها، ارزش به دلار آمریکا",
+    "category": "Trade (Imports)",
+    "category_fa": "تجارت (واردات)",
+    "description": "Commodity split from pahlavi__imports_by_commodity_value_1956_59.",
+    "year_range": [
+      "1957",
+      "1959"
+    ],
+    "countries": [
+      "IRN"
+    ],
+    "primary_source": "pahlavi-era-primary-extraction",
+    "citations": [
+      {
+        "source_org": "International Bank for Reconstruction and Development (World Bank)",
+        "source_url": "https://openknowledge.worldbank.org (World Bank Archives, Iran country documents)",
+        "access_date": "2026-07-12",
+        "time_range": "",
+        "match_confidence": "fuzzy:4tok:wb1960-imports-by-commodities-1956-1959"
+      }
+    ],
+    "data_path": "data/charts/pahlavi__imports_by_commodity_value_1956_59__other_import_value/data.csv",
+    "row_count": 3,
+    "status": "new",
+    "merged_into": null,
+    "materialized": true
+  },
+  {
+    "chart_id": "pahlavi__imports_by_commodity_value_1956_59__paper_products_import_value",
+    "title": "Paper products, Import Value",
+    "title_fa": "واردات کاغذ، ارزش به دلار آمریکا",
+    "category": "Trade (Imports)",
+    "category_fa": "تجارت (واردات)",
+    "description": "Commodity split from pahlavi__imports_by_commodity_value_1956_59.",
+    "year_range": [
+      "1957",
+      "1959"
+    ],
+    "countries": [
+      "IRN"
+    ],
+    "primary_source": "pahlavi-era-primary-extraction",
+    "citations": [
+      {
+        "source_org": "International Bank for Reconstruction and Development (World Bank)",
+        "source_url": "https://openknowledge.worldbank.org (World Bank Archives, Iran country documents)",
+        "access_date": "2026-07-12",
+        "time_range": "",
+        "match_confidence": "fuzzy:4tok:wb1960-imports-by-commodities-1956-1959"
+      }
+    ],
+    "data_path": "data/charts/pahlavi__imports_by_commodity_value_1956_59__paper_products_import_value/data.csv",
+    "row_count": 3,
+    "status": "new",
+    "merged_into": null,
+    "materialized": true
+  },
+  {
+    "chart_id": "pahlavi__imports_by_commodity_value_1956_59__radios_import_value",
+    "title": "Radios, Import Value",
+    "title_fa": "واردات رادیو، ارزش به دلار آمریکا",
+    "category": "Trade (Imports)",
+    "category_fa": "تجارت (واردات)",
+    "description": "Commodity split from pahlavi__imports_by_commodity_value_1956_59.",
+    "year_range": [
+      "1957",
+      "1959"
+    ],
+    "countries": [
+      "IRN"
+    ],
+    "primary_source": "pahlavi-era-primary-extraction",
+    "citations": [
+      {
+        "source_org": "International Bank for Reconstruction and Development (World Bank)",
+        "source_url": "https://openknowledge.worldbank.org (World Bank Archives, Iran country documents)",
+        "access_date": "2026-07-12",
+        "time_range": "",
+        "match_confidence": "fuzzy:4tok:wb1960-imports-by-commodities-1956-1959"
+      }
+    ],
+    "data_path": "data/charts/pahlavi__imports_by_commodity_value_1956_59__radios_import_value/data.csv",
+    "row_count": 3,
+    "status": "new",
+    "merged_into": null,
+    "materialized": true
+  },
+  {
+    "chart_id": "pahlavi__imports_by_commodity_value_1956_59__silk_textiles_import_value",
+    "title": "Silk textiles, Import Value",
+    "title_fa": "واردات منسوجات ابریشمی، ارزش به دلار آمریکا",
+    "category": "Trade (Imports)",
+    "category_fa": "تجارت (واردات)",
+    "description": "Commodity split from pahlavi__imports_by_commodity_value_1956_59.",
+    "year_range": [
+      "1957",
+      "1959"
+    ],
+    "countries": [
+      "IRN"
+    ],
+    "primary_source": "pahlavi-era-primary-extraction",
+    "citations": [
+      {
+        "source_org": "International Bank for Reconstruction and Development (World Bank)",
+        "source_url": "https://openknowledge.worldbank.org (World Bank Archives, Iran country documents)",
+        "access_date": "2026-07-12",
+        "time_range": "",
+        "match_confidence": "fuzzy:4tok:wb1960-imports-by-commodities-1956-1959"
+      }
+    ],
+    "data_path": "data/charts/pahlavi__imports_by_commodity_value_1956_59__silk_textiles_import_value/data.csv",
+    "row_count": 3,
+    "status": "new",
+    "merged_into": null,
+    "materialized": true
+  },
+  {
+    "chart_id": "pahlavi__imports_by_commodity_value_1956_59__sugar_import_value",
+    "title": "Sugar, Import Value",
+    "title_fa": "واردات شکر، ارزش به دلار آمریکا",
+    "category": "Trade (Imports)",
+    "category_fa": "تجارت (واردات)",
+    "description": "Commodity split from pahlavi__imports_by_commodity_value_1956_59.",
+    "year_range": [
+      "1957",
+      "1959"
+    ],
+    "countries": [
+      "IRN"
+    ],
+    "primary_source": "pahlavi-era-primary-extraction",
+    "citations": [
+      {
+        "source_org": "International Bank for Reconstruction and Development (World Bank)",
+        "source_url": "https://openknowledge.worldbank.org (World Bank Archives, Iran country documents)",
+        "access_date": "2026-07-12",
+        "time_range": "",
+        "match_confidence": "fuzzy:4tok:wb1960-imports-by-commodities-1956-1959"
+      }
+    ],
+    "data_path": "data/charts/pahlavi__imports_by_commodity_value_1956_59__sugar_import_value/data.csv",
+    "row_count": 3,
+    "status": "new",
+    "merged_into": null,
+    "materialized": true
+  },
+  {
+    "chart_id": "pahlavi__imports_by_commodity_value_1956_59__tea_import_value",
+    "title": "Tea, Import Value",
+    "title_fa": "واردات چای، ارزش به دلار آمریکا",
+    "category": "Trade (Imports)",
+    "category_fa": "تجارت (واردات)",
+    "description": "Commodity split from pahlavi__imports_by_commodity_value_1956_59.",
+    "year_range": [
+      "1957",
+      "1959"
+    ],
+    "countries": [
+      "IRN"
+    ],
+    "primary_source": "pahlavi-era-primary-extraction",
+    "citations": [
+      {
+        "source_org": "International Bank for Reconstruction and Development (World Bank)",
+        "source_url": "https://openknowledge.worldbank.org (World Bank Archives, Iran country documents)",
+        "access_date": "2026-07-12",
+        "time_range": "",
+        "match_confidence": "fuzzy:4tok:wb1960-imports-by-commodities-1956-1959"
+      }
+    ],
+    "data_path": "data/charts/pahlavi__imports_by_commodity_value_1956_59__tea_import_value/data.csv",
+    "row_count": 3,
+    "status": "new",
+    "merged_into": null,
+    "materialized": true
+  },
+  {
+    "chart_id": "pahlavi__imports_by_commodity_value_1956_59__tires_and_tubes_import_value",
+    "title": "Tires and tubes, Import Value",
+    "title_fa": "واردات تایر و تیوب، ارزش به دلار آمریکا",
+    "category": "Trade (Imports)",
+    "category_fa": "تجارت (واردات)",
+    "description": "Commodity split from pahlavi__imports_by_commodity_value_1956_59.",
+    "year_range": [
+      "1957",
+      "1959"
+    ],
+    "countries": [
+      "IRN"
+    ],
+    "primary_source": "pahlavi-era-primary-extraction",
+    "citations": [
+      {
+        "source_org": "International Bank for Reconstruction and Development (World Bank)",
+        "source_url": "https://openknowledge.worldbank.org (World Bank Archives, Iran country documents)",
+        "access_date": "2026-07-12",
+        "time_range": "",
+        "match_confidence": "fuzzy:4tok:wb1960-imports-by-commodities-1956-1959"
+      }
+    ],
+    "data_path": "data/charts/pahlavi__imports_by_commodity_value_1956_59__tires_and_tubes_import_value/data.csv",
+    "row_count": 3,
+    "status": "new",
+    "merged_into": null,
+    "materialized": true
+  },
+  {
+    "chart_id": "pahlavi__imports_by_commodity_value_1956_59__total_import_value",
+    "title": "Total, Import Value",
+    "title_fa": "واردات کالا، جمع ارزش به دلار آمریکا",
+    "category": "Trade (Imports)",
+    "category_fa": "تجارت (واردات)",
+    "description": "Commodity split from pahlavi__imports_by_commodity_value_1956_59.",
+    "year_range": [
+      "1957",
+      "1959"
+    ],
+    "countries": [
+      "IRN"
+    ],
+    "primary_source": "pahlavi-era-primary-extraction",
+    "citations": [
+      {
+        "source_org": "International Bank for Reconstruction and Development (World Bank)",
+        "source_url": "https://openknowledge.worldbank.org (World Bank Archives, Iran country documents)",
+        "access_date": "2026-07-12",
+        "time_range": "",
+        "match_confidence": "fuzzy:4tok:wb1960-imports-by-commodities-1956-1959"
+      }
+    ],
+    "data_path": "data/charts/pahlavi__imports_by_commodity_value_1956_59__total_import_value/data.csv",
+    "row_count": 3,
+    "status": "new",
+    "merged_into": null,
+    "materialized": true
+  },
+  {
+    "chart_id": "pahlavi__imports_by_commodity_value_1956_59__woolen_textiles_import_value",
+    "title": "Woolen textiles, Import Value",
+    "title_fa": "واردات منسوجات پشمی، ارزش به دلار آمریکا",
+    "category": "Trade (Imports)",
+    "category_fa": "تجارت (واردات)",
+    "description": "Commodity split from pahlavi__imports_by_commodity_value_1956_59.",
+    "year_range": [
+      "1957",
+      "1959"
+    ],
+    "countries": [
+      "IRN"
+    ],
+    "primary_source": "pahlavi-era-primary-extraction",
+    "citations": [
+      {
+        "source_org": "International Bank for Reconstruction and Development (World Bank)",
+        "source_url": "https://openknowledge.worldbank.org (World Bank Archives, Iran country documents)",
+        "access_date": "2026-07-12",
+        "time_range": "",
+        "match_confidence": "fuzzy:4tok:wb1960-imports-by-commodities-1956-1959"
+      }
+    ],
+    "data_path": "data/charts/pahlavi__imports_by_commodity_value_1956_59__woolen_textiles_import_value/data.csv",
+    "row_count": 3,
     "status": "new",
     "merged_into": null,
     "materialized": true
@@ -44578,7 +45590,247 @@
       }
     ],
     "data_path": "data/charts/pahlavi_hh__dairy_consumption_by_type_1972_1977/data.csv",
-    "row_count": 18,
+    "row_count": 2,
+    "status": "new",
+    "merged_into": null,
+    "materialized": true
+  },
+  {
+    "chart_id": "pahlavi_hh__dairy_consumption_by_type_1972_1977__consumption_total_total_fat_equivalent_tons",
+    "title": "Consumption total, total, Fat equivalent tons",
+    "title_fa": "مصرف کل لبنیات، معادل چربی",
+    "category": "Household Consumption & Expenditure",
+    "category_fa": "مصرف و هزینه خانوار",
+    "description": "Moved off pahlavi_hh__dairy_consumption_by_type_1972_1977: a different good.",
+    "year_range": [
+      "1972",
+      "1977"
+    ],
+    "countries": [
+      "IRN"
+    ],
+    "primary_source": "pahlavi-era-primary-extraction",
+    "citations": [
+      {
+        "source_org": "International Bank for Reconstruction and Development (World Bank) Agricultural Task Force (IBRD)",
+        "source_url": "https://openknowledge.worldbank.org (World Bank Archives, Iran country documents)",
+        "access_date": "2026-07-13",
+        "time_range": "",
+        "match_confidence": "fuzzy:4tok:wb1974-dairy-consumption-patterns-1972-1977"
+      }
+    ],
+    "data_path": "data/charts/pahlavi_hh__dairy_consumption_by_type_1972_1977__consumption_total_total_fat_equivalent_tons/data.csv",
+    "row_count": 2,
+    "status": "new",
+    "merged_into": null,
+    "materialized": true
+  },
+  {
+    "chart_id": "pahlavi_hh__dairy_consumption_by_type_1972_1977__high_value_consumption_cream_fat_equivalent_tons",
+    "title": "High value consumption, cream, Fat equivalent tons",
+    "title_fa": "مصرف خامه، معادل چربی",
+    "category": "Household Consumption & Expenditure",
+    "category_fa": "مصرف و هزینه خانوار",
+    "description": "Moved off pahlavi_hh__dairy_consumption_by_type_1972_1977: a different good.",
+    "year_range": [
+      "1972",
+      "1977"
+    ],
+    "countries": [
+      "IRN"
+    ],
+    "primary_source": "pahlavi-era-primary-extraction",
+    "citations": [
+      {
+        "source_org": "International Bank for Reconstruction and Development (World Bank) Agricultural Task Force (IBRD)",
+        "source_url": "https://openknowledge.worldbank.org (World Bank Archives, Iran country documents)",
+        "access_date": "2026-07-13",
+        "time_range": "",
+        "match_confidence": "fuzzy:4tok:wb1974-dairy-consumption-patterns-1972-1977"
+      }
+    ],
+    "data_path": "data/charts/pahlavi_hh__dairy_consumption_by_type_1972_1977__high_value_consumption_cream_fat_equivalent_tons/data.csv",
+    "row_count": 2,
+    "status": "new",
+    "merged_into": null,
+    "materialized": true
+  },
+  {
+    "chart_id": "pahlavi_hh__dairy_consumption_by_type_1972_1977__high_value_consumption_powdered_milk_fat_equivalent_tons",
+    "title": "High value consumption, Powdered milk, Fat equivalent tons",
+    "title_fa": "مصرف شیر خشک، معادل چربی",
+    "category": "Household Consumption & Expenditure",
+    "category_fa": "مصرف و هزینه خانوار",
+    "description": "Moved off pahlavi_hh__dairy_consumption_by_type_1972_1977: a different good.",
+    "year_range": [
+      "1972",
+      "1977"
+    ],
+    "countries": [
+      "IRN"
+    ],
+    "primary_source": "pahlavi-era-primary-extraction",
+    "citations": [
+      {
+        "source_org": "International Bank for Reconstruction and Development (World Bank) Agricultural Task Force (IBRD)",
+        "source_url": "https://openknowledge.worldbank.org (World Bank Archives, Iran country documents)",
+        "access_date": "2026-07-13",
+        "time_range": "",
+        "match_confidence": "fuzzy:4tok:wb1974-dairy-consumption-patterns-1972-1977"
+      }
+    ],
+    "data_path": "data/charts/pahlavi_hh__dairy_consumption_by_type_1972_1977__high_value_consumption_powdered_milk_fat_equivalent_tons/data.csv",
+    "row_count": 2,
+    "status": "new",
+    "merged_into": null,
+    "materialized": true
+  },
+  {
+    "chart_id": "pahlavi_hh__dairy_consumption_by_type_1972_1977__high_value_consumption_yogurt_urban_fat_equivalent_tons",
+    "title": "High value consumption, Yogurt urban, Fat equivalent tons",
+    "title_fa": "مصرف ماست شهری، معادل چربی",
+    "category": "Household Consumption & Expenditure",
+    "category_fa": "مصرف و هزینه خانوار",
+    "description": "Moved off pahlavi_hh__dairy_consumption_by_type_1972_1977: a different good.",
+    "year_range": [
+      "1972",
+      "1977"
+    ],
+    "countries": [
+      "IRN"
+    ],
+    "primary_source": "pahlavi-era-primary-extraction",
+    "citations": [
+      {
+        "source_org": "International Bank for Reconstruction and Development (World Bank) Agricultural Task Force (IBRD)",
+        "source_url": "https://openknowledge.worldbank.org (World Bank Archives, Iran country documents)",
+        "access_date": "2026-07-13",
+        "time_range": "",
+        "match_confidence": "fuzzy:4tok:wb1974-dairy-consumption-patterns-1972-1977"
+      }
+    ],
+    "data_path": "data/charts/pahlavi_hh__dairy_consumption_by_type_1972_1977__high_value_consumption_yogurt_urban_fat_equivalent_tons/data.csv",
+    "row_count": 2,
+    "status": "new",
+    "merged_into": null,
+    "materialized": true
+  },
+  {
+    "chart_id": "pahlavi_hh__dairy_consumption_by_type_1972_1977__low_value_consumption_butter_fat_equivalent_tons",
+    "title": "Low value consumption, butter, Fat equivalent tons",
+    "title_fa": "مصرف کره، معادل چربی",
+    "category": "Household Consumption & Expenditure",
+    "category_fa": "مصرف و هزینه خانوار",
+    "description": "Moved off pahlavi_hh__dairy_consumption_by_type_1972_1977: a different good.",
+    "year_range": [
+      "1972",
+      "1977"
+    ],
+    "countries": [
+      "IRN"
+    ],
+    "primary_source": "pahlavi-era-primary-extraction",
+    "citations": [
+      {
+        "source_org": "International Bank for Reconstruction and Development (World Bank) Agricultural Task Force (IBRD)",
+        "source_url": "https://openknowledge.worldbank.org (World Bank Archives, Iran country documents)",
+        "access_date": "2026-07-13",
+        "time_range": "",
+        "match_confidence": "fuzzy:4tok:wb1974-dairy-consumption-patterns-1972-1977"
+      }
+    ],
+    "data_path": "data/charts/pahlavi_hh__dairy_consumption_by_type_1972_1977__low_value_consumption_butter_fat_equivalent_tons/data.csv",
+    "row_count": 2,
+    "status": "new",
+    "merged_into": null,
+    "materialized": true
+  },
+  {
+    "chart_id": "pahlavi_hh__dairy_consumption_by_type_1972_1977__low_value_consumption_butter_oil_fat_equivalent_tons",
+    "title": "Low value consumption, Butter oil, Fat equivalent tons",
+    "title_fa": "مصرف روغن کره، معادل چربی",
+    "category": "Household Consumption & Expenditure",
+    "category_fa": "مصرف و هزینه خانوار",
+    "description": "Moved off pahlavi_hh__dairy_consumption_by_type_1972_1977: a different good.",
+    "year_range": [
+      "1972",
+      "1977"
+    ],
+    "countries": [
+      "IRN"
+    ],
+    "primary_source": "pahlavi-era-primary-extraction",
+    "citations": [
+      {
+        "source_org": "International Bank for Reconstruction and Development (World Bank) Agricultural Task Force (IBRD)",
+        "source_url": "https://openknowledge.worldbank.org (World Bank Archives, Iran country documents)",
+        "access_date": "2026-07-13",
+        "time_range": "",
+        "match_confidence": "fuzzy:4tok:wb1974-dairy-consumption-patterns-1972-1977"
+      }
+    ],
+    "data_path": "data/charts/pahlavi_hh__dairy_consumption_by_type_1972_1977__low_value_consumption_butter_oil_fat_equivalent_tons/data.csv",
+    "row_count": 2,
+    "status": "new",
+    "merged_into": null,
+    "materialized": true
+  },
+  {
+    "chart_id": "pahlavi_hh__dairy_consumption_by_type_1972_1977__low_value_consumption_cheese_fat_equivalent_tons",
+    "title": "Low value consumption, cheese, Fat equivalent tons",
+    "title_fa": "مصرف پنیر، معادل چربی",
+    "category": "Household Consumption & Expenditure",
+    "category_fa": "مصرف و هزینه خانوار",
+    "description": "Moved off pahlavi_hh__dairy_consumption_by_type_1972_1977: a different good.",
+    "year_range": [
+      "1972",
+      "1977"
+    ],
+    "countries": [
+      "IRN"
+    ],
+    "primary_source": "pahlavi-era-primary-extraction",
+    "citations": [
+      {
+        "source_org": "International Bank for Reconstruction and Development (World Bank) Agricultural Task Force (IBRD)",
+        "source_url": "https://openknowledge.worldbank.org (World Bank Archives, Iran country documents)",
+        "access_date": "2026-07-13",
+        "time_range": "",
+        "match_confidence": "fuzzy:4tok:wb1974-dairy-consumption-patterns-1972-1977"
+      }
+    ],
+    "data_path": "data/charts/pahlavi_hh__dairy_consumption_by_type_1972_1977__low_value_consumption_cheese_fat_equivalent_tons/data.csv",
+    "row_count": 2,
+    "status": "new",
+    "merged_into": null,
+    "materialized": true
+  },
+  {
+    "chart_id": "pahlavi_hh__dairy_consumption_by_type_1972_1977__low_value_consumption_yogurt_rural_fat_equivalent_tons",
+    "title": "Low value consumption, Yogurt rural, Fat equivalent tons",
+    "title_fa": "مصرف ماست روستایی، معادل چربی",
+    "category": "Household Consumption & Expenditure",
+    "category_fa": "مصرف و هزینه خانوار",
+    "description": "Moved off pahlavi_hh__dairy_consumption_by_type_1972_1977: a different good.",
+    "year_range": [
+      "1972",
+      "1977"
+    ],
+    "countries": [
+      "IRN"
+    ],
+    "primary_source": "pahlavi-era-primary-extraction",
+    "citations": [
+      {
+        "source_org": "International Bank for Reconstruction and Development (World Bank) Agricultural Task Force (IBRD)",
+        "source_url": "https://openknowledge.worldbank.org (World Bank Archives, Iran country documents)",
+        "access_date": "2026-07-13",
+        "time_range": "",
+        "match_confidence": "fuzzy:4tok:wb1974-dairy-consumption-patterns-1972-1977"
+      }
+    ],
+    "data_path": "data/charts/pahlavi_hh__dairy_consumption_by_type_1972_1977__low_value_consumption_yogurt_rural_fat_equivalent_tons/data.csv",
+    "row_count": 2,
     "status": "new",
     "merged_into": null,
     "materialized": true
@@ -44758,7 +46010,187 @@
       }
     ],
     "data_path": "data/charts/pahlavi_hh__milk_supply_by_source_1972_1977/data.csv",
-    "row_count": 14,
+    "row_count": 2,
+    "status": "new",
+    "merged_into": null,
+    "materialized": true
+  },
+  {
+    "chart_id": "pahlavi_hh__milk_supply_by_source_1972_1977__high_cost_milk_supply_cross_bred_cows_fat_equivalent_tons",
+    "title": "High cost milk supply, Cross bred cows, Fat equivalent tons",
+    "title_fa": "عرضه شیر گاو دورگه، معادل چربی",
+    "category": "Household Consumption & Expenditure",
+    "category_fa": "مصرف و هزینه خانوار",
+    "description": "Moved off pahlavi_hh__milk_supply_by_source_1972_1977: a different good.",
+    "year_range": [
+      "1972",
+      "1977"
+    ],
+    "countries": [
+      "IRN"
+    ],
+    "primary_source": "pahlavi-era-primary-extraction",
+    "citations": [
+      {
+        "source_org": "International Bank for Reconstruction and Development (World Bank) Agricultural Task Force (IBRD)",
+        "source_url": "https://openknowledge.worldbank.org (World Bank Archives, Iran country documents)",
+        "access_date": "2026-07-13",
+        "time_range": "",
+        "match_confidence": "fuzzy:4tok:wb1974-dairy-consumption-patterns-1972-1977"
+      }
+    ],
+    "data_path": "data/charts/pahlavi_hh__milk_supply_by_source_1972_1977__high_cost_milk_supply_cross_bred_cows_fat_equivalent_tons/data.csv",
+    "row_count": 2,
+    "status": "new",
+    "merged_into": null,
+    "materialized": true
+  },
+  {
+    "chart_id": "pahlavi_hh__milk_supply_by_source_1972_1977__low_cost_milk_supply_buffaloes_fat_equivalent_tons",
+    "title": "Low cost milk supply, buffaloes, Fat equivalent tons",
+    "title_fa": "عرضه شیر گاومیش، معادل چربی",
+    "category": "Household Consumption & Expenditure",
+    "category_fa": "مصرف و هزینه خانوار",
+    "description": "Moved off pahlavi_hh__milk_supply_by_source_1972_1977: a different good.",
+    "year_range": [
+      "1972",
+      "1977"
+    ],
+    "countries": [
+      "IRN"
+    ],
+    "primary_source": "pahlavi-era-primary-extraction",
+    "citations": [
+      {
+        "source_org": "International Bank for Reconstruction and Development (World Bank) Agricultural Task Force (IBRD)",
+        "source_url": "https://openknowledge.worldbank.org (World Bank Archives, Iran country documents)",
+        "access_date": "2026-07-13",
+        "time_range": "",
+        "match_confidence": "fuzzy:4tok:wb1974-dairy-consumption-patterns-1972-1977"
+      }
+    ],
+    "data_path": "data/charts/pahlavi_hh__milk_supply_by_source_1972_1977__low_cost_milk_supply_buffaloes_fat_equivalent_tons/data.csv",
+    "row_count": 2,
+    "status": "new",
+    "merged_into": null,
+    "materialized": true
+  },
+  {
+    "chart_id": "pahlavi_hh__milk_supply_by_source_1972_1977__low_cost_milk_supply_goats_fat_equivalent_tons",
+    "title": "Low cost milk supply, goats, Fat equivalent tons",
+    "title_fa": "عرضه شیر بز، معادل چربی",
+    "category": "Household Consumption & Expenditure",
+    "category_fa": "مصرف و هزینه خانوار",
+    "description": "Moved off pahlavi_hh__milk_supply_by_source_1972_1977: a different good.",
+    "year_range": [
+      "1972",
+      "1977"
+    ],
+    "countries": [
+      "IRN"
+    ],
+    "primary_source": "pahlavi-era-primary-extraction",
+    "citations": [
+      {
+        "source_org": "International Bank for Reconstruction and Development (World Bank) Agricultural Task Force (IBRD)",
+        "source_url": "https://openknowledge.worldbank.org (World Bank Archives, Iran country documents)",
+        "access_date": "2026-07-13",
+        "time_range": "",
+        "match_confidence": "fuzzy:4tok:wb1974-dairy-consumption-patterns-1972-1977"
+      }
+    ],
+    "data_path": "data/charts/pahlavi_hh__milk_supply_by_source_1972_1977__low_cost_milk_supply_goats_fat_equivalent_tons/data.csv",
+    "row_count": 2,
+    "status": "new",
+    "merged_into": null,
+    "materialized": true
+  },
+  {
+    "chart_id": "pahlavi_hh__milk_supply_by_source_1972_1977__low_cost_milk_supply_local_cows_fat_equivalent_tons",
+    "title": "Low cost milk supply, Local cows, Fat equivalent tons",
+    "title_fa": "عرضه شیر گاو بومی، معادل چربی",
+    "category": "Household Consumption & Expenditure",
+    "category_fa": "مصرف و هزینه خانوار",
+    "description": "Moved off pahlavi_hh__milk_supply_by_source_1972_1977: a different good.",
+    "year_range": [
+      "1972",
+      "1977"
+    ],
+    "countries": [
+      "IRN"
+    ],
+    "primary_source": "pahlavi-era-primary-extraction",
+    "citations": [
+      {
+        "source_org": "International Bank for Reconstruction and Development (World Bank) Agricultural Task Force (IBRD)",
+        "source_url": "https://openknowledge.worldbank.org (World Bank Archives, Iran country documents)",
+        "access_date": "2026-07-13",
+        "time_range": "",
+        "match_confidence": "fuzzy:4tok:wb1974-dairy-consumption-patterns-1972-1977"
+      }
+    ],
+    "data_path": "data/charts/pahlavi_hh__milk_supply_by_source_1972_1977__low_cost_milk_supply_local_cows_fat_equivalent_tons/data.csv",
+    "row_count": 2,
+    "status": "new",
+    "merged_into": null,
+    "materialized": true
+  },
+  {
+    "chart_id": "pahlavi_hh__milk_supply_by_source_1972_1977__low_cost_milk_supply_sheep_fat_equivalent_tons",
+    "title": "Low cost milk supply, sheep, Fat equivalent tons",
+    "title_fa": "عرضه شیر گوسفند، معادل چربی",
+    "category": "Household Consumption & Expenditure",
+    "category_fa": "مصرف و هزینه خانوار",
+    "description": "Moved off pahlavi_hh__milk_supply_by_source_1972_1977: a different good.",
+    "year_range": [
+      "1972",
+      "1977"
+    ],
+    "countries": [
+      "IRN"
+    ],
+    "primary_source": "pahlavi-era-primary-extraction",
+    "citations": [
+      {
+        "source_org": "International Bank for Reconstruction and Development (World Bank) Agricultural Task Force (IBRD)",
+        "source_url": "https://openknowledge.worldbank.org (World Bank Archives, Iran country documents)",
+        "access_date": "2026-07-13",
+        "time_range": "",
+        "match_confidence": "fuzzy:4tok:wb1974-dairy-consumption-patterns-1972-1977"
+      }
+    ],
+    "data_path": "data/charts/pahlavi_hh__milk_supply_by_source_1972_1977__low_cost_milk_supply_sheep_fat_equivalent_tons/data.csv",
+    "row_count": 2,
+    "status": "new",
+    "merged_into": null,
+    "materialized": true
+  },
+  {
+    "chart_id": "pahlavi_hh__milk_supply_by_source_1972_1977__supply_total_total_head_000_fat_equivalent_tons",
+    "title": "Supply total, Total head 000, Fat equivalent tons",
+    "title_fa": "عرضه کل شیر، معادل چربی",
+    "category": "Household Consumption & Expenditure",
+    "category_fa": "مصرف و هزینه خانوار",
+    "description": "Moved off pahlavi_hh__milk_supply_by_source_1972_1977: a different good.",
+    "year_range": [
+      "1972",
+      "1977"
+    ],
+    "countries": [
+      "IRN"
+    ],
+    "primary_source": "pahlavi-era-primary-extraction",
+    "citations": [
+      {
+        "source_org": "International Bank for Reconstruction and Development (World Bank) Agricultural Task Force (IBRD)",
+        "source_url": "https://openknowledge.worldbank.org (World Bank Archives, Iran country documents)",
+        "access_date": "2026-07-13",
+        "time_range": "",
+        "match_confidence": "fuzzy:4tok:wb1974-dairy-consumption-patterns-1972-1977"
+      }
+    ],
+    "data_path": "data/charts/pahlavi_hh__milk_supply_by_source_1972_1977__supply_total_total_head_000_fat_equivalent_tons/data.csv",
+    "row_count": 2,
     "status": "new",
     "merged_into": null,
     "materialized": true
@@ -44788,7 +46220,157 @@
       }
     ],
     "data_path": "data/charts/pahlavi_hh__nonfood_consumption_index_1955_1958/data.csv",
-    "row_count": 18,
+    "row_count": 3,
+    "status": "new",
+    "merged_into": null,
+    "materialized": true
+  },
+  {
+    "chart_id": "pahlavi_hh__nonfood_consumption_index_1955_1958__cement",
+    "title": "Cement",
+    "title_fa": "شاخص مصرف سیمان",
+    "category": "Household Consumption & Expenditure",
+    "category_fa": "مصرف و هزینه خانوار",
+    "description": "Moved off pahlavi_hh__nonfood_consumption_index_1955_1958: a different good.",
+    "year_range": [
+      "1956",
+      "1958"
+    ],
+    "countries": [
+      "IRN"
+    ],
+    "primary_source": "pahlavi-era-primary-extraction",
+    "citations": [
+      {
+        "source_org": "International Bank for Reconstruction and Development (World Bank)",
+        "source_url": "https://openknowledge.worldbank.org (World Bank Archives, Iran country documents)",
+        "access_date": "2026-07-12",
+        "time_range": "",
+        "match_confidence": "fuzzy:5tok:wb1960-per-capita-consumption-1955-1958"
+      }
+    ],
+    "data_path": "data/charts/pahlavi_hh__nonfood_consumption_index_1955_1958__cement/data.csv",
+    "row_count": 3,
+    "status": "new",
+    "merged_into": null,
+    "materialized": true
+  },
+  {
+    "chart_id": "pahlavi_hh__nonfood_consumption_index_1955_1958__electricity",
+    "title": "Electricity",
+    "title_fa": "شاخص مصرف برق",
+    "category": "Household Consumption & Expenditure",
+    "category_fa": "مصرف و هزینه خانوار",
+    "description": "Moved off pahlavi_hh__nonfood_consumption_index_1955_1958: a different good.",
+    "year_range": [
+      "1956",
+      "1958"
+    ],
+    "countries": [
+      "IRN"
+    ],
+    "primary_source": "pahlavi-era-primary-extraction",
+    "citations": [
+      {
+        "source_org": "International Bank for Reconstruction and Development (World Bank)",
+        "source_url": "https://openknowledge.worldbank.org (World Bank Archives, Iran country documents)",
+        "access_date": "2026-07-12",
+        "time_range": "",
+        "match_confidence": "fuzzy:5tok:wb1960-per-capita-consumption-1955-1958"
+      }
+    ],
+    "data_path": "data/charts/pahlavi_hh__nonfood_consumption_index_1955_1958__electricity/data.csv",
+    "row_count": 3,
+    "status": "new",
+    "merged_into": null,
+    "materialized": true
+  },
+  {
+    "chart_id": "pahlavi_hh__nonfood_consumption_index_1955_1958__kerosene",
+    "title": "Kerosene",
+    "title_fa": "شاخص مصرف نفت سفید",
+    "category": "Household Consumption & Expenditure",
+    "category_fa": "مصرف و هزینه خانوار",
+    "description": "Moved off pahlavi_hh__nonfood_consumption_index_1955_1958: a different good.",
+    "year_range": [
+      "1956",
+      "1958"
+    ],
+    "countries": [
+      "IRN"
+    ],
+    "primary_source": "pahlavi-era-primary-extraction",
+    "citations": [
+      {
+        "source_org": "International Bank for Reconstruction and Development (World Bank)",
+        "source_url": "https://openknowledge.worldbank.org (World Bank Archives, Iran country documents)",
+        "access_date": "2026-07-12",
+        "time_range": "",
+        "match_confidence": "fuzzy:5tok:wb1960-per-capita-consumption-1955-1958"
+      }
+    ],
+    "data_path": "data/charts/pahlavi_hh__nonfood_consumption_index_1955_1958__kerosene/data.csv",
+    "row_count": 3,
+    "status": "new",
+    "merged_into": null,
+    "materialized": true
+  },
+  {
+    "chart_id": "pahlavi_hh__nonfood_consumption_index_1955_1958__textiles",
+    "title": "Textiles",
+    "title_fa": "شاخص مصرف منسوجات",
+    "category": "Household Consumption & Expenditure",
+    "category_fa": "مصرف و هزینه خانوار",
+    "description": "Moved off pahlavi_hh__nonfood_consumption_index_1955_1958: a different good.",
+    "year_range": [
+      "1956",
+      "1958"
+    ],
+    "countries": [
+      "IRN"
+    ],
+    "primary_source": "pahlavi-era-primary-extraction",
+    "citations": [
+      {
+        "source_org": "International Bank for Reconstruction and Development (World Bank)",
+        "source_url": "https://openknowledge.worldbank.org (World Bank Archives, Iran country documents)",
+        "access_date": "2026-07-12",
+        "time_range": "",
+        "match_confidence": "fuzzy:5tok:wb1960-per-capita-consumption-1955-1958"
+      }
+    ],
+    "data_path": "data/charts/pahlavi_hh__nonfood_consumption_index_1955_1958__textiles/data.csv",
+    "row_count": 3,
+    "status": "new",
+    "merged_into": null,
+    "materialized": true
+  },
+  {
+    "chart_id": "pahlavi_hh__nonfood_consumption_index_1955_1958__tobacco",
+    "title": "Tobacco",
+    "title_fa": "شاخص مصرف تنباکو",
+    "category": "Household Consumption & Expenditure",
+    "category_fa": "مصرف و هزینه خانوار",
+    "description": "Moved off pahlavi_hh__nonfood_consumption_index_1955_1958: a different good.",
+    "year_range": [
+      "1956",
+      "1958"
+    ],
+    "countries": [
+      "IRN"
+    ],
+    "primary_source": "pahlavi-era-primary-extraction",
+    "citations": [
+      {
+        "source_org": "International Bank for Reconstruction and Development (World Bank)",
+        "source_url": "https://openknowledge.worldbank.org (World Bank Archives, Iran country documents)",
+        "access_date": "2026-07-12",
+        "time_range": "",
+        "match_confidence": "fuzzy:5tok:wb1960-per-capita-consumption-1955-1958"
+      }
+    ],
+    "data_path": "data/charts/pahlavi_hh__nonfood_consumption_index_1955_1958__tobacco/data.csv",
+    "row_count": 3,
     "status": "new",
     "merged_into": null,
     "materialized": true
@@ -55028,16 +56610,16 @@
     ],
     "countries": [
       "ARG",
-      "ESP",
       "IRN",
-      "IRQ",
       "ITA",
       "KOR",
       "RUS",
       "SAU",
+      "ESP",
       "TUR",
       "USA",
-      "VEN"
+      "VEN",
+      "IRQ"
     ],
     "primary_source": "wdi",
     "citations": [
@@ -55049,7 +56631,7 @@
       }
     ],
     "data_path": "data/charts/wdi__EN.URB/data.csv",
-    "row_count": 1452,
+    "row_count": 726,
     "status": "new",
     "merged_into": null,
     "materialized": true
@@ -55088,6 +56670,45 @@
       }
     ],
     "data_path": "data/charts/wdi__EN.URB.LCTY.UR/data.csv",
+    "row_count": 726,
+    "status": "new",
+    "merged_into": null,
+    "materialized": true
+  },
+  {
+    "chart_id": "wdi__EN.URB.MCTY",
+    "title": "Population in urban agglomerations of more than 1 million",
+    "title_fa": "جمعیت شهرهای بالای یک میلیون نفر",
+    "category": "Environment",
+    "category_fa": "محیط‌زیست",
+    "description": "Split from wdi__EN.URB: a different indicator (EN.URB.MCTY).",
+    "year_range": [
+      "1960",
+      "2025"
+    ],
+    "countries": [
+      "ARG",
+      "IRN",
+      "ITA",
+      "KOR",
+      "RUS",
+      "SAU",
+      "ESP",
+      "TUR",
+      "USA",
+      "VEN",
+      "IRQ"
+    ],
+    "primary_source": "wdi",
+    "citations": [
+      {
+        "source_org": "World Bank, World Development Indicators",
+        "source_url": "https://data.worldbank.org/indicator/EN.URB.MCTY",
+        "access_date": "2026-07-13",
+        "time_range": ""
+      }
+    ],
+    "data_path": "data/charts/wdi__EN.URB.MCTY/data.csv",
     "row_count": 726,
     "status": "new",
     "merged_into": null,
@@ -56290,19 +57911,18 @@
     "category_fa": "بخش مالی (نرخ بهره)",
     "description": "Real interest rate",
     "year_range": [
-      "1960",
+      "1961",
       "2025"
     ],
     "countries": [
       "ARG",
       "IRN",
-      "IRQ",
       "ITA",
       "KOR",
       "RUS",
-      "TUR",
       "USA",
-      "VEN"
+      "VEN",
+      "IRQ"
     ],
     "primary_source": "wdi",
     "citations": [
@@ -56314,7 +57934,112 @@
       }
     ],
     "data_path": "data/charts/wdi__FR.INR/data.csv",
-    "row_count": 776,
+    "row_count": 231,
+    "status": "new",
+    "merged_into": null,
+    "materialized": true
+  },
+  {
+    "chart_id": "wdi__FR.INR.DPST",
+    "title": "Deposit interest rate (%)",
+    "title_fa": "نرخ بهره سپرده (درصد)",
+    "category": "Financial Sector (Interest Rates)",
+    "category_fa": "بخش مالی (نرخ بهره)",
+    "description": "Split from wdi__FR.INR: a different indicator (FR.INR.DPST).",
+    "year_range": [
+      "1978",
+      "2025"
+    ],
+    "countries": [
+      "ARG",
+      "IRN",
+      "KOR",
+      "RUS",
+      "TUR",
+      "VEN",
+      "IRQ"
+    ],
+    "primary_source": "wdi",
+    "citations": [
+      {
+        "source_org": "World Bank, World Development Indicators",
+        "source_url": "https://data.worldbank.org/indicator/FR.INR.RINR",
+        "access_date": "2026-07-13",
+        "time_range": ""
+      }
+    ],
+    "data_path": "data/charts/wdi__FR.INR.DPST/data.csv",
+    "row_count": 181,
+    "status": "new",
+    "merged_into": null,
+    "materialized": true
+  },
+  {
+    "chart_id": "wdi__FR.INR.LEND",
+    "title": "Lending interest rate (%)",
+    "title_fa": "نرخ بهره وام (درصد)",
+    "category": "Financial Sector (Interest Rates)",
+    "category_fa": "بخش مالی (نرخ بهره)",
+    "description": "Split from wdi__FR.INR: a different indicator (FR.INR.LEND).",
+    "year_range": [
+      "1960",
+      "2025"
+    ],
+    "countries": [
+      "ARG",
+      "IRN",
+      "ITA",
+      "KOR",
+      "RUS",
+      "USA",
+      "VEN",
+      "IRQ"
+    ],
+    "primary_source": "wdi",
+    "citations": [
+      {
+        "source_org": "World Bank, World Development Indicators",
+        "source_url": "https://data.worldbank.org/indicator/FR.INR.RINR",
+        "access_date": "2026-07-13",
+        "time_range": ""
+      }
+    ],
+    "data_path": "data/charts/wdi__FR.INR.LEND/data.csv",
+    "row_count": 232,
+    "status": "new",
+    "merged_into": null,
+    "materialized": true
+  },
+  {
+    "chart_id": "wdi__FR.INR.LNDP",
+    "title": "Interest rate spread (lending rate minus deposit rate, %)",
+    "title_fa": "شکاف نرخ بهره وام و سپرده (درصد)",
+    "category": "Financial Sector (Interest Rates)",
+    "category_fa": "بخش مالی (نرخ بهره)",
+    "description": "Split from wdi__FR.INR: a different indicator (FR.INR.LNDP).",
+    "year_range": [
+      "1984",
+      "2025"
+    ],
+    "countries": [
+      "ARG",
+      "IRN",
+      "KOR",
+      "RUS",
+      "VEN",
+      "IRQ"
+    ],
+    "primary_source": "wdi",
+    "citations": [
+      {
+        "source_org": "World Bank, World Development Indicators",
+        "source_url": "https://data.worldbank.org/indicator/FR.INR.RINR",
+        "access_date": "2026-07-13",
+        "time_range": ""
+      }
+    ],
+    "data_path": "data/charts/wdi__FR.INR.LNDP/data.csv",
+    "row_count": 132,
     "status": "new",
     "merged_into": null,
     "materialized": true
@@ -58047,16 +59772,16 @@
     ],
     "countries": [
       "ARG",
-      "ESP",
       "IRN",
-      "IRQ",
       "ITA",
       "KOR",
       "RUS",
       "SAU",
+      "ESP",
       "TUR",
       "USA",
-      "VEN"
+      "VEN",
+      "IRQ"
     ],
     "primary_source": "wdi",
     "citations": [
@@ -58068,7 +59793,84 @@
       }
     ],
     "data_path": "data/charts/wdi__GD_WBL_OVL/data.csv",
-    "row_count": 32,
+    "row_count": 11,
+    "status": "new",
+    "merged_into": null,
+    "materialized": true
+  },
+  {
+    "chart_id": "wdi__GD_WBL_OVL_ENF",
+    "title": "WBL: Enforcement Perceptions Index (scale 0-100)",
+    "title_fa": "شاخص ادراک اجرا، زنان و کسب‌وکار و قانون",
+    "category": "Gender / Legal Rights",
+    "category_fa": "جنسیت / حقوق قانونی",
+    "description": "Split from wdi__GD_WBL_OVL: a different indicator (GD_WBL_OVL_ENF).",
+    "year_range": [
+      "2025",
+      "2025"
+    ],
+    "countries": [
+      "ARG",
+      "IRN",
+      "ITA",
+      "RUS",
+      "SAU",
+      "ESP",
+      "TUR",
+      "USA",
+      "VEN",
+      "IRQ"
+    ],
+    "primary_source": "wdi",
+    "citations": [
+      {
+        "source_org": "World Bank, World Development Indicators",
+        "source_url": "https://data.worldbank.org/indicator/GD_WBL_OVL_SFR",
+        "access_date": "2026-07-13",
+        "time_range": ""
+      }
+    ],
+    "data_path": "data/charts/wdi__GD_WBL_OVL_ENF/data.csv",
+    "row_count": 10,
+    "status": "new",
+    "merged_into": null,
+    "materialized": true
+  },
+  {
+    "chart_id": "wdi__GD_WBL_OVL_SFR",
+    "title": "WBL: Supportive Framework Index (scale 0-100)",
+    "title_fa": "شاخص چارچوب حمایتی، زنان و کسب‌وکار و قانون",
+    "category": "Gender / Legal Rights",
+    "category_fa": "جنسیت / حقوق قانونی",
+    "description": "Split from wdi__GD_WBL_OVL: a different indicator (GD_WBL_OVL_SFR).",
+    "year_range": [
+      "2025",
+      "2025"
+    ],
+    "countries": [
+      "ARG",
+      "IRN",
+      "ITA",
+      "KOR",
+      "RUS",
+      "SAU",
+      "ESP",
+      "TUR",
+      "USA",
+      "VEN",
+      "IRQ"
+    ],
+    "primary_source": "wdi",
+    "citations": [
+      {
+        "source_org": "World Bank, World Development Indicators",
+        "source_url": "https://data.worldbank.org/indicator/GD_WBL_OVL_SFR",
+        "access_date": "2026-07-13",
+        "time_range": ""
+      }
+    ],
+    "data_path": "data/charts/wdi__GD_WBL_OVL_SFR/data.csv",
+    "row_count": 11,
     "status": "new",
     "merged_into": null,
     "materialized": true
@@ -58086,16 +59888,16 @@
     ],
     "countries": [
       "ARG",
-      "ESP",
       "IRN",
-      "IRQ",
       "ITA",
       "KOR",
       "RUS",
       "SAU",
+      "ESP",
       "TUR",
       "USA",
-      "VEN"
+      "VEN",
+      "IRQ"
     ],
     "primary_source": "wdi",
     "citations": [
@@ -58107,7 +59909,46 @@
       }
     ],
     "data_path": "data/charts/wdi__GOV_WGI_CC/data.csv",
-    "row_count": 572,
+    "row_count": 286,
+    "status": "new",
+    "merged_into": null,
+    "materialized": true
+  },
+  {
+    "chart_id": "wdi__GOV_WGI_CC_EST",
+    "title": "Control of Corruption - Governance estimate (approx. -2.5 to +2.5)",
+    "title_fa": "مهار فساد، برآورد حکمرانی",
+    "category": "Governance (WGI)",
+    "category_fa": "حکمرانی (شاخص‌های حکمرانی جهانی)",
+    "description": "Split from wdi__GOV_WGI_CC: a different indicator (GOV_WGI_CC_EST).",
+    "year_range": [
+      "1996",
+      "2024"
+    ],
+    "countries": [
+      "ARG",
+      "IRN",
+      "ITA",
+      "KOR",
+      "RUS",
+      "SAU",
+      "ESP",
+      "TUR",
+      "USA",
+      "VEN",
+      "IRQ"
+    ],
+    "primary_source": "wdi",
+    "citations": [
+      {
+        "source_org": "World Bank, World Development Indicators",
+        "source_url": "https://data.worldbank.org/indicator/GOV_WGI_CC_EST",
+        "access_date": "2026-07-13",
+        "time_range": ""
+      }
+    ],
+    "data_path": "data/charts/wdi__GOV_WGI_CC_EST/data.csv",
+    "row_count": 286,
     "status": "new",
     "merged_into": null,
     "materialized": true
@@ -58125,16 +59966,16 @@
     ],
     "countries": [
       "ARG",
-      "ESP",
       "IRN",
-      "IRQ",
       "ITA",
       "KOR",
       "RUS",
       "SAU",
+      "ESP",
       "TUR",
       "USA",
-      "VEN"
+      "VEN",
+      "IRQ"
     ],
     "primary_source": "wdi",
     "citations": [
@@ -58146,7 +59987,46 @@
       }
     ],
     "data_path": "data/charts/wdi__GOV_WGI_GE/data.csv",
-    "row_count": 572,
+    "row_count": 286,
+    "status": "new",
+    "merged_into": null,
+    "materialized": true
+  },
+  {
+    "chart_id": "wdi__GOV_WGI_GE_EST",
+    "title": "Government Effectiveness - Governance estimate (approx. -2.5 to +2.5)",
+    "title_fa": "کارآمدی دولت، برآورد حکمرانی",
+    "category": "Governance (WGI)",
+    "category_fa": "حکمرانی (شاخص‌های حکمرانی جهانی)",
+    "description": "Split from wdi__GOV_WGI_GE: a different indicator (GOV_WGI_GE_EST).",
+    "year_range": [
+      "1996",
+      "2024"
+    ],
+    "countries": [
+      "ARG",
+      "IRN",
+      "ITA",
+      "KOR",
+      "RUS",
+      "SAU",
+      "ESP",
+      "TUR",
+      "USA",
+      "VEN",
+      "IRQ"
+    ],
+    "primary_source": "wdi",
+    "citations": [
+      {
+        "source_org": "World Bank, World Development Indicators",
+        "source_url": "https://data.worldbank.org/indicator/GOV_WGI_GE_SC",
+        "access_date": "2026-07-13",
+        "time_range": ""
+      }
+    ],
+    "data_path": "data/charts/wdi__GOV_WGI_GE_EST/data.csv",
+    "row_count": 286,
     "status": "new",
     "merged_into": null,
     "materialized": true
@@ -58164,16 +60044,16 @@
     ],
     "countries": [
       "ARG",
-      "ESP",
       "IRN",
-      "IRQ",
       "ITA",
       "KOR",
       "RUS",
       "SAU",
+      "ESP",
       "TUR",
       "USA",
-      "VEN"
+      "VEN",
+      "IRQ"
     ],
     "primary_source": "wdi",
     "citations": [
@@ -58185,7 +60065,46 @@
       }
     ],
     "data_path": "data/charts/wdi__GOV_WGI_PV/data.csv",
-    "row_count": 572,
+    "row_count": 286,
+    "status": "new",
+    "merged_into": null,
+    "materialized": true
+  },
+  {
+    "chart_id": "wdi__GOV_WGI_PV_EST",
+    "title": "Political Stability - Governance estimate (approx. -2.5 to +2.5)",
+    "title_fa": "ثبات سیاسی، برآورد حکمرانی",
+    "category": "Governance (WGI)",
+    "category_fa": "حکمرانی (شاخص‌های حکمرانی جهانی)",
+    "description": "Split from wdi__GOV_WGI_PV: a different indicator (GOV_WGI_PV_EST).",
+    "year_range": [
+      "1996",
+      "2024"
+    ],
+    "countries": [
+      "ARG",
+      "IRN",
+      "ITA",
+      "KOR",
+      "RUS",
+      "SAU",
+      "ESP",
+      "TUR",
+      "USA",
+      "VEN",
+      "IRQ"
+    ],
+    "primary_source": "wdi",
+    "citations": [
+      {
+        "source_org": "World Bank, World Development Indicators",
+        "source_url": "https://data.worldbank.org/indicator/GOV_WGI_PV_EST",
+        "access_date": "2026-07-13",
+        "time_range": ""
+      }
+    ],
+    "data_path": "data/charts/wdi__GOV_WGI_PV_EST/data.csv",
+    "row_count": 286,
     "status": "new",
     "merged_into": null,
     "materialized": true
@@ -58203,16 +60122,16 @@
     ],
     "countries": [
       "ARG",
-      "ESP",
       "IRN",
-      "IRQ",
       "ITA",
       "KOR",
       "RUS",
       "SAU",
+      "ESP",
       "TUR",
       "USA",
-      "VEN"
+      "VEN",
+      "IRQ"
     ],
     "primary_source": "wdi",
     "citations": [
@@ -58224,7 +60143,46 @@
       }
     ],
     "data_path": "data/charts/wdi__GOV_WGI_RL/data.csv",
-    "row_count": 572,
+    "row_count": 286,
+    "status": "new",
+    "merged_into": null,
+    "materialized": true
+  },
+  {
+    "chart_id": "wdi__GOV_WGI_RL_EST",
+    "title": "Rule of Law - Governance estimate (approx. -2.5 to +2.5)",
+    "title_fa": "حاکمیت قانون، برآورد حکمرانی",
+    "category": "Governance (WGI)",
+    "category_fa": "حکمرانی (شاخص‌های حکمرانی جهانی)",
+    "description": "Split from wdi__GOV_WGI_RL: a different indicator (GOV_WGI_RL_EST).",
+    "year_range": [
+      "1996",
+      "2024"
+    ],
+    "countries": [
+      "ARG",
+      "IRN",
+      "ITA",
+      "KOR",
+      "RUS",
+      "SAU",
+      "ESP",
+      "TUR",
+      "USA",
+      "VEN",
+      "IRQ"
+    ],
+    "primary_source": "wdi",
+    "citations": [
+      {
+        "source_org": "World Bank, World Development Indicators",
+        "source_url": "https://data.worldbank.org/indicator/GOV_WGI_RL_SC",
+        "access_date": "2026-07-13",
+        "time_range": ""
+      }
+    ],
+    "data_path": "data/charts/wdi__GOV_WGI_RL_EST/data.csv",
+    "row_count": 286,
     "status": "new",
     "merged_into": null,
     "materialized": true
@@ -58242,16 +60200,16 @@
     ],
     "countries": [
       "ARG",
-      "ESP",
       "IRN",
-      "IRQ",
       "ITA",
       "KOR",
       "RUS",
       "SAU",
+      "ESP",
       "TUR",
       "USA",
-      "VEN"
+      "VEN",
+      "IRQ"
     ],
     "primary_source": "wdi",
     "citations": [
@@ -58263,7 +60221,46 @@
       }
     ],
     "data_path": "data/charts/wdi__GOV_WGI_RQ/data.csv",
-    "row_count": 572,
+    "row_count": 286,
+    "status": "new",
+    "merged_into": null,
+    "materialized": true
+  },
+  {
+    "chart_id": "wdi__GOV_WGI_RQ_EST",
+    "title": "Regulatory Quality - Governance estimate (approx. -2.5 to +2.5)",
+    "title_fa": "کیفیت مقررات، برآورد حکمرانی",
+    "category": "Governance (WGI)",
+    "category_fa": "حکمرانی (شاخص‌های حکمرانی جهانی)",
+    "description": "Split from wdi__GOV_WGI_RQ: a different indicator (GOV_WGI_RQ_EST).",
+    "year_range": [
+      "1996",
+      "2024"
+    ],
+    "countries": [
+      "ARG",
+      "IRN",
+      "ITA",
+      "KOR",
+      "RUS",
+      "SAU",
+      "ESP",
+      "TUR",
+      "USA",
+      "VEN",
+      "IRQ"
+    ],
+    "primary_source": "wdi",
+    "citations": [
+      {
+        "source_org": "World Bank, World Development Indicators",
+        "source_url": "https://data.worldbank.org/indicator/GOV_WGI_RQ_EST",
+        "access_date": "2026-07-13",
+        "time_range": ""
+      }
+    ],
+    "data_path": "data/charts/wdi__GOV_WGI_RQ_EST/data.csv",
+    "row_count": 286,
     "status": "new",
     "merged_into": null,
     "materialized": true
@@ -58281,16 +60278,16 @@
     ],
     "countries": [
       "ARG",
-      "ESP",
       "IRN",
-      "IRQ",
       "ITA",
       "KOR",
       "RUS",
       "SAU",
+      "ESP",
       "TUR",
       "USA",
-      "VEN"
+      "VEN",
+      "IRQ"
     ],
     "primary_source": "wdi",
     "citations": [
@@ -58302,7 +60299,46 @@
       }
     ],
     "data_path": "data/charts/wdi__GOV_WGI_VA/data.csv",
-    "row_count": 572,
+    "row_count": 286,
+    "status": "new",
+    "merged_into": null,
+    "materialized": true
+  },
+  {
+    "chart_id": "wdi__GOV_WGI_VA_EST",
+    "title": "Voice and Accountability - Governance estimate (approx. -2.5 to +2.5)",
+    "title_fa": "حق اظهارنظر و پاسخگویی، برآورد حکمرانی",
+    "category": "Governance (WGI)",
+    "category_fa": "حکمرانی (شاخص‌های حکمرانی جهانی)",
+    "description": "Split from wdi__GOV_WGI_VA: a different indicator (GOV_WGI_VA_EST).",
+    "year_range": [
+      "1996",
+      "2024"
+    ],
+    "countries": [
+      "ARG",
+      "IRN",
+      "ITA",
+      "KOR",
+      "RUS",
+      "SAU",
+      "ESP",
+      "TUR",
+      "USA",
+      "VEN",
+      "IRQ"
+    ],
+    "primary_source": "wdi",
+    "citations": [
+      {
+        "source_org": "World Bank, World Development Indicators",
+        "source_url": "https://data.worldbank.org/indicator/GOV_WGI_VA_SC",
+        "access_date": "2026-07-13",
+        "time_range": ""
+      }
+    ],
+    "data_path": "data/charts/wdi__GOV_WGI_VA_EST/data.csv",
+    "row_count": 286,
     "status": "new",
     "merged_into": null,
     "materialized": true
@@ -58320,16 +60356,16 @@
     ],
     "countries": [
       "ARG",
-      "ESP",
       "IRN",
-      "IRQ",
       "ITA",
       "KOR",
       "RUS",
       "SAU",
+      "ESP",
       "TUR",
       "USA",
-      "VEN"
+      "VEN",
+      "IRQ"
     ],
     "primary_source": "wdi",
     "citations": [
@@ -58341,7 +60377,85 @@
       }
     ],
     "data_path": "data/charts/wdi__HD_HCIP_EDUC/data.csv",
-    "row_count": 111,
+    "row_count": 37,
+    "status": "new",
+    "merged_into": null,
+    "materialized": true
+  },
+  {
+    "chart_id": "wdi__HD_HCIP_EDUC_FE",
+    "title": "Human capital index plus (HCI+): education pillar score, female (scale 0, 188)",
+    "title_fa": "شاخص سرمایه انسانی، رکن آموزش، زنان",
+    "category": "Human Capital",
+    "category_fa": "سرمایه انسانی",
+    "description": "Split from wdi__HD_HCIP_EDUC: a different indicator (HD_HCIP_EDUC_FE).",
+    "year_range": [
+      "2010",
+      "2025"
+    ],
+    "countries": [
+      "ARG",
+      "IRN",
+      "ITA",
+      "KOR",
+      "RUS",
+      "SAU",
+      "ESP",
+      "TUR",
+      "USA",
+      "VEN",
+      "IRQ"
+    ],
+    "primary_source": "wdi",
+    "citations": [
+      {
+        "source_org": "World Bank, World Development Indicators",
+        "source_url": "https://data.worldbank.org/indicator/HD_HCIP_EDUC_TO",
+        "access_date": "2026-07-13",
+        "time_range": ""
+      }
+    ],
+    "data_path": "data/charts/wdi__HD_HCIP_EDUC_FE/data.csv",
+    "row_count": 37,
+    "status": "new",
+    "merged_into": null,
+    "materialized": true
+  },
+  {
+    "chart_id": "wdi__HD_HCIP_EDUC_TO",
+    "title": "Human capital index plus (HCI+): education pillar score, total (scale 0, 188)",
+    "title_fa": "شاخص سرمایه انسانی، رکن آموزش",
+    "category": "Human Capital",
+    "category_fa": "سرمایه انسانی",
+    "description": "Split from wdi__HD_HCIP_EDUC: a different indicator (HD_HCIP_EDUC_TO).",
+    "year_range": [
+      "2010",
+      "2025"
+    ],
+    "countries": [
+      "ARG",
+      "IRN",
+      "ITA",
+      "KOR",
+      "RUS",
+      "SAU",
+      "ESP",
+      "TUR",
+      "USA",
+      "VEN",
+      "IRQ"
+    ],
+    "primary_source": "wdi",
+    "citations": [
+      {
+        "source_org": "World Bank, World Development Indicators",
+        "source_url": "https://data.worldbank.org/indicator/HD_HCIP_EDUC_TO",
+        "access_date": "2026-07-13",
+        "time_range": ""
+      }
+    ],
+    "data_path": "data/charts/wdi__HD_HCIP_EDUC_TO/data.csv",
+    "row_count": 37,
     "status": "new",
     "merged_into": null,
     "materialized": true
@@ -58359,16 +60473,16 @@
     ],
     "countries": [
       "ARG",
-      "ESP",
       "IRN",
-      "IRQ",
       "ITA",
       "KOR",
       "RUS",
       "SAU",
+      "ESP",
       "TUR",
       "USA",
-      "VEN"
+      "VEN",
+      "IRQ"
     ],
     "primary_source": "wdi",
     "citations": [
@@ -58380,7 +60494,85 @@
       }
     ],
     "data_path": "data/charts/wdi__HD_HCIP_HLTH/data.csv",
-    "row_count": 132,
+    "row_count": 44,
+    "status": "new",
+    "merged_into": null,
+    "materialized": true
+  },
+  {
+    "chart_id": "wdi__HD_HCIP_HLTH_FE",
+    "title": "Human capital index plus (HCI+): health pillar score, female (scale 0, 50)",
+    "title_fa": "شاخص سرمایه انسانی، رکن سلامت، زنان",
+    "category": "Human Capital",
+    "category_fa": "سرمایه انسانی",
+    "description": "Split from wdi__HD_HCIP_HLTH: a different indicator (HD_HCIP_HLTH_FE).",
+    "year_range": [
+      "2010",
+      "2025"
+    ],
+    "countries": [
+      "ARG",
+      "IRN",
+      "ITA",
+      "KOR",
+      "RUS",
+      "SAU",
+      "ESP",
+      "TUR",
+      "USA",
+      "VEN",
+      "IRQ"
+    ],
+    "primary_source": "wdi",
+    "citations": [
+      {
+        "source_org": "World Bank, World Development Indicators",
+        "source_url": "https://data.worldbank.org/indicator/HD_HCIP_HLTH_MA",
+        "access_date": "2026-07-13",
+        "time_range": ""
+      }
+    ],
+    "data_path": "data/charts/wdi__HD_HCIP_HLTH_FE/data.csv",
+    "row_count": 44,
+    "status": "new",
+    "merged_into": null,
+    "materialized": true
+  },
+  {
+    "chart_id": "wdi__HD_HCIP_HLTH_TO",
+    "title": "Human capital index plus (HCI+): health pillar score, total (scale 0, 50)",
+    "title_fa": "شاخص سرمایه انسانی، رکن سلامت",
+    "category": "Human Capital",
+    "category_fa": "سرمایه انسانی",
+    "description": "Split from wdi__HD_HCIP_HLTH: a different indicator (HD_HCIP_HLTH_TO).",
+    "year_range": [
+      "2010",
+      "2025"
+    ],
+    "countries": [
+      "ARG",
+      "IRN",
+      "ITA",
+      "KOR",
+      "RUS",
+      "SAU",
+      "ESP",
+      "TUR",
+      "USA",
+      "VEN",
+      "IRQ"
+    ],
+    "primary_source": "wdi",
+    "citations": [
+      {
+        "source_org": "World Bank, World Development Indicators",
+        "source_url": "https://data.worldbank.org/indicator/HD_HCIP_HLTH_MA",
+        "access_date": "2026-07-13",
+        "time_range": ""
+      }
+    ],
+    "data_path": "data/charts/wdi__HD_HCIP_HLTH_TO/data.csv",
+    "row_count": 44,
     "status": "new",
     "merged_into": null,
     "materialized": true
@@ -58398,16 +60590,16 @@
     ],
     "countries": [
       "ARG",
-      "ESP",
       "IRN",
-      "IRQ",
       "ITA",
       "KOR",
       "RUS",
       "SAU",
+      "ESP",
       "TUR",
       "USA",
-      "VEN"
+      "VEN",
+      "IRQ"
     ],
     "primary_source": "wdi",
     "citations": [
@@ -58419,7 +60611,85 @@
       }
     ],
     "data_path": "data/charts/wdi__HD_HCIP_OTJL/data.csv",
-    "row_count": 123,
+    "row_count": 40,
+    "status": "new",
+    "merged_into": null,
+    "materialized": true
+  },
+  {
+    "chart_id": "wdi__HD_HCIP_OTJL_FE",
+    "title": "Human capital index plus (HCI+): on-the-job learning pillar score, female (scale -30, 87)",
+    "title_fa": "شاخص سرمایه انسانی، یادگیری حین کار، زنان",
+    "category": "Human Capital",
+    "category_fa": "سرمایه انسانی",
+    "description": "Split from wdi__HD_HCIP_OTJL: a different indicator (HD_HCIP_OTJL_FE).",
+    "year_range": [
+      "2010",
+      "2025"
+    ],
+    "countries": [
+      "ARG",
+      "IRN",
+      "ITA",
+      "KOR",
+      "RUS",
+      "SAU",
+      "ESP",
+      "TUR",
+      "USA",
+      "VEN",
+      "IRQ"
+    ],
+    "primary_source": "wdi",
+    "citations": [
+      {
+        "source_org": "World Bank, World Development Indicators",
+        "source_url": "https://data.worldbank.org/indicator/HD_HCIP_OTJL_MA",
+        "access_date": "2026-07-13",
+        "time_range": ""
+      }
+    ],
+    "data_path": "data/charts/wdi__HD_HCIP_OTJL_FE/data.csv",
+    "row_count": 40,
+    "status": "new",
+    "merged_into": null,
+    "materialized": true
+  },
+  {
+    "chart_id": "wdi__HD_HCIP_OTJL_TO",
+    "title": "Human capital index plus (HCI+): on-the-job learning pillar score, total (scale -30, 87)",
+    "title_fa": "شاخص سرمایه انسانی، یادگیری حین کار",
+    "category": "Human Capital",
+    "category_fa": "سرمایه انسانی",
+    "description": "Split from wdi__HD_HCIP_OTJL: a different indicator (HD_HCIP_OTJL_TO).",
+    "year_range": [
+      "2010",
+      "2025"
+    ],
+    "countries": [
+      "ARG",
+      "IRN",
+      "ITA",
+      "KOR",
+      "RUS",
+      "SAU",
+      "ESP",
+      "TUR",
+      "USA",
+      "VEN",
+      "IRQ"
+    ],
+    "primary_source": "wdi",
+    "citations": [
+      {
+        "source_org": "World Bank, World Development Indicators",
+        "source_url": "https://data.worldbank.org/indicator/HD_HCIP_OTJL_MA",
+        "access_date": "2026-07-13",
+        "time_range": ""
+      }
+    ],
+    "data_path": "data/charts/wdi__HD_HCIP_OTJL_TO/data.csv",
+    "row_count": 43,
     "status": "new",
     "merged_into": null,
     "materialized": true
@@ -58437,16 +60707,16 @@
     ],
     "countries": [
       "ARG",
-      "ESP",
       "IRN",
-      "IRQ",
       "ITA",
       "KOR",
       "RUS",
       "SAU",
+      "ESP",
       "TUR",
       "USA",
-      "VEN"
+      "VEN",
+      "IRQ"
     ],
     "primary_source": "wdi",
     "citations": [
@@ -58458,7 +60728,85 @@
       }
     ],
     "data_path": "data/charts/wdi__HD_HCIP_OVRL/data.csv",
-    "row_count": 109,
+    "row_count": 36,
+    "status": "new",
+    "merged_into": null,
+    "materialized": true
+  },
+  {
+    "chart_id": "wdi__HD_HCIP_OVRL_MA",
+    "title": "Human capital index plus (HCI+): overall score, male (scale 0, 325)",
+    "title_fa": "شاخص سرمایه انسانی، مردان",
+    "category": "Human Capital",
+    "category_fa": "سرمایه انسانی",
+    "description": "Split from wdi__HD_HCIP_OVRL: a different indicator (HD_HCIP_OVRL_MA).",
+    "year_range": [
+      "2010",
+      "2025"
+    ],
+    "countries": [
+      "ARG",
+      "IRN",
+      "ITA",
+      "KOR",
+      "RUS",
+      "SAU",
+      "ESP",
+      "TUR",
+      "USA",
+      "VEN",
+      "IRQ"
+    ],
+    "primary_source": "wdi",
+    "citations": [
+      {
+        "source_org": "World Bank, World Development Indicators",
+        "source_url": "https://data.worldbank.org/indicator/HD_HCIP_OVRL_FE",
+        "access_date": "2026-07-13",
+        "time_range": ""
+      }
+    ],
+    "data_path": "data/charts/wdi__HD_HCIP_OVRL_MA/data.csv",
+    "row_count": 36,
+    "status": "new",
+    "merged_into": null,
+    "materialized": true
+  },
+  {
+    "chart_id": "wdi__HD_HCIP_OVRL_TO",
+    "title": "Human capital index plus (HCI+): overall score, total (scale 0, 325)",
+    "title_fa": "شاخص سرمایه انسانی",
+    "category": "Human Capital",
+    "category_fa": "سرمایه انسانی",
+    "description": "Split from wdi__HD_HCIP_OVRL: a different indicator (HD_HCIP_OVRL_TO).",
+    "year_range": [
+      "2010",
+      "2025"
+    ],
+    "countries": [
+      "ARG",
+      "IRN",
+      "ITA",
+      "KOR",
+      "RUS",
+      "SAU",
+      "ESP",
+      "TUR",
+      "USA",
+      "VEN",
+      "IRQ"
+    ],
+    "primary_source": "wdi",
+    "citations": [
+      {
+        "source_org": "World Bank, World Development Indicators",
+        "source_url": "https://data.worldbank.org/indicator/HD_HCIP_OVRL_FE",
+        "access_date": "2026-07-13",
+        "time_range": ""
+      }
+    ],
+    "data_path": "data/charts/wdi__HD_HCIP_OVRL_TO/data.csv",
+    "row_count": 37,
     "status": "new",
     "merged_into": null,
     "materialized": true
@@ -58875,16 +61223,16 @@
     ],
     "countries": [
       "ARG",
-      "ESP",
       "IRN",
-      "IRQ",
       "ITA",
       "KOR",
       "RUS",
       "SAU",
+      "ESP",
       "TUR",
       "USA",
-      "VEN"
+      "VEN",
+      "IRQ"
     ],
     "primary_source": "wdi",
     "citations": [
@@ -58896,7 +61244,46 @@
       }
     ],
     "data_path": "data/charts/wdi__IS.AIR/data.csv",
-    "row_count": 1112,
+    "row_count": 557,
+    "status": "new",
+    "merged_into": null,
+    "materialized": true
+  },
+  {
+    "chart_id": "wdi__IS.AIR.DPRT",
+    "title": "Air transport, registered carrier departures worldwide",
+    "title_fa": "حمل‌ونقل هوایی، پروازهای ثبت‌شده",
+    "category": "Infrastructure (Transport)",
+    "category_fa": "زیرساخت (حمل‌ونقل)",
+    "description": "Split from wdi__IS.AIR: a different indicator (IS.AIR.DPRT).",
+    "year_range": [
+      "1970",
+      "2023"
+    ],
+    "countries": [
+      "ARG",
+      "IRN",
+      "ITA",
+      "KOR",
+      "RUS",
+      "SAU",
+      "ESP",
+      "TUR",
+      "USA",
+      "VEN",
+      "IRQ"
+    ],
+    "primary_source": "wdi",
+    "citations": [
+      {
+        "source_org": "World Bank, World Development Indicators",
+        "source_url": "https://data.worldbank.org/indicator/IS.AIR.PSGR",
+        "access_date": "2026-07-13",
+        "time_range": ""
+      }
+    ],
+    "data_path": "data/charts/wdi__IS.AIR.DPRT/data.csv",
+    "row_count": 555,
     "status": "new",
     "merged_into": null,
     "materialized": true
@@ -59299,21 +61686,21 @@
     "category_fa": "زیرساخت و فناوری",
     "description": "Secure Internet servers",
     "year_range": [
-      "1998",
+      "2010",
       "2024"
     ],
     "countries": [
       "ARG",
-      "ESP",
       "IRN",
-      "IRQ",
       "ITA",
       "KOR",
       "RUS",
       "SAU",
+      "ESP",
       "TUR",
       "USA",
-      "VEN"
+      "VEN",
+      "IRQ"
     ],
     "primary_source": "wdi",
     "citations": [
@@ -59325,7 +61712,7 @@
       }
     ],
     "data_path": "data/charts/wdi__IT.NET/data.csv",
-    "row_count": 423,
+    "row_count": 165,
     "status": "new",
     "merged_into": null,
     "materialized": true
@@ -59343,16 +61730,16 @@
     ],
     "countries": [
       "ARG",
-      "ESP",
       "IRN",
-      "IRQ",
       "ITA",
       "KOR",
       "RUS",
       "SAU",
+      "ESP",
       "TUR",
       "USA",
-      "VEN"
+      "VEN",
+      "IRQ"
     ],
     "primary_source": "wdi",
     "citations": [
@@ -64150,16 +66537,16 @@
     ],
     "countries": [
       "ARG",
-      "ESP",
       "IRN",
-      "IRQ",
       "ITA",
       "KOR",
       "RUS",
       "SAU",
+      "ESP",
       "TUR",
       "USA",
-      "VEN"
+      "VEN",
+      "IRQ"
     ],
     "primary_source": "wdi",
     "citations": [
@@ -64171,7 +66558,46 @@
       }
     ],
     "data_path": "data/charts/wdi__PA.NUS/data.csv",
-    "row_count": 1749,
+    "row_count": 699,
+    "status": "new",
+    "merged_into": null,
+    "materialized": true
+  },
+  {
+    "chart_id": "wdi__PA.NUS.FCRF",
+    "title": "Official exchange rate (LCU per US$, period average)",
+    "title_fa": "نرخ رسمی ارز (واحد پول ملی به ازای دلار)",
+    "category": "Purchasing Power Parity",
+    "category_fa": "برابری قدرت خرید",
+    "description": "Split from wdi__PA.NUS: a different indicator (PA.NUS.FCRF).",
+    "year_range": [
+      "1960",
+      "2025"
+    ],
+    "countries": [
+      "ARG",
+      "IRN",
+      "ITA",
+      "KOR",
+      "RUS",
+      "SAU",
+      "ESP",
+      "TUR",
+      "USA",
+      "VEN",
+      "IRQ"
+    ],
+    "primary_source": "wdi",
+    "citations": [
+      {
+        "source_org": "World Bank, World Development Indicators",
+        "source_url": "https://data.worldbank.org/indicator/PA.NUS.FCRF",
+        "access_date": "2026-07-13",
+        "time_range": ""
+      }
+    ],
+    "data_path": "data/charts/wdi__PA.NUS.FCRF/data.csv",
+    "row_count": 673,
     "status": "new",
     "merged_into": null,
     "materialized": true
@@ -64216,6 +66642,45 @@
     "materialized": true
   },
   {
+    "chart_id": "wdi__PA.NUS.PPP",
+    "title": "PPP conversion factor, GDP (LCU per international $)",
+    "title_fa": "ضریب برابری قدرت خرید، تولید ناخالص داخلی",
+    "category": "Purchasing Power Parity",
+    "category_fa": "برابری قدرت خرید",
+    "description": "Split from wdi__PA.NUS: a different indicator (PA.NUS.PPP).",
+    "year_range": [
+      "1990",
+      "2025"
+    ],
+    "countries": [
+      "ARG",
+      "IRN",
+      "ITA",
+      "KOR",
+      "RUS",
+      "SAU",
+      "ESP",
+      "TUR",
+      "USA",
+      "VEN",
+      "IRQ"
+    ],
+    "primary_source": "wdi",
+    "citations": [
+      {
+        "source_org": "World Bank, World Development Indicators",
+        "source_url": "https://data.worldbank.org/indicator/PA.NUS.FCRF",
+        "access_date": "2026-07-13",
+        "time_range": ""
+      }
+    ],
+    "data_path": "data/charts/wdi__PA.NUS.PPP/data.csv",
+    "row_count": 377,
+    "status": "new",
+    "merged_into": null,
+    "materialized": true
+  },
+  {
     "chart_id": "wdi__PA.NUS.PRVT",
     "title": "Price level index (Households and NPISHs Final consumption expenditure)",
     "title_fa": "شاخص سطح قیمت (مخارج نهایی مصرف خانوارها و نهادهای غیرانتفاعی خدمت‌رسان به خانوارها)",
@@ -64228,16 +66693,16 @@
     ],
     "countries": [
       "ARG",
-      "ESP",
       "IRN",
-      "IRQ",
       "ITA",
       "KOR",
       "RUS",
       "SAU",
+      "ESP",
       "TUR",
       "USA",
-      "VEN"
+      "VEN",
+      "IRQ"
     ],
     "primary_source": "wdi",
     "citations": [
@@ -64249,7 +66714,46 @@
       }
     ],
     "data_path": "data/charts/wdi__PA.NUS.PRVT/data.csv",
-    "row_count": 664,
+    "row_count": 332,
+    "status": "new",
+    "merged_into": null,
+    "materialized": true
+  },
+  {
+    "chart_id": "wdi__PA.NUS.PRVT.PP",
+    "title": "PPP conversion factor, households and NPISHs Final consumption expenditure (LCU per international $)",
+    "title_fa": "ضریب برابری قدرت خرید، مصرف خانوار",
+    "category": "Purchasing Power Parity",
+    "category_fa": "برابری قدرت خرید",
+    "description": "Split from wdi__PA.NUS.PRVT: a different indicator (PA.NUS.PRVT.PP).",
+    "year_range": [
+      "1990",
+      "2025"
+    ],
+    "countries": [
+      "ARG",
+      "IRN",
+      "ITA",
+      "KOR",
+      "RUS",
+      "SAU",
+      "ESP",
+      "TUR",
+      "USA",
+      "VEN",
+      "IRQ"
+    ],
+    "primary_source": "wdi",
+    "citations": [
+      {
+        "source_org": "World Bank, World Development Indicators",
+        "source_url": "https://data.worldbank.org/indicator/PA.NUS.PRVT.PP",
+        "access_date": "2026-07-13",
+        "time_range": ""
+      }
+    ],
+    "data_path": "data/charts/wdi__PA.NUS.PRVT.PP/data.csv",
+    "row_count": 332,
     "status": "new",
     "merged_into": null,
     "materialized": true
@@ -64801,12 +67305,11 @@
     ],
     "countries": [
       "ARG",
-      "ESP",
       "IRN",
       "ITA",
       "KOR",
-      "RUS",
       "SAU",
+      "ESP",
       "TUR",
       "USA"
     ],
@@ -64820,7 +67323,7 @@
       }
     ],
     "data_path": "data/charts/wdi__SE.LPV.PRIM/data.csv",
-    "row_count": 128,
+    "row_count": 58,
     "status": "new",
     "merged_into": null,
     "materialized": true
@@ -64838,13 +67341,14 @@
     ],
     "countries": [
       "ARG",
-      "ESP",
       "IRN",
       "ITA",
       "KOR",
       "SAU",
+      "ESP",
       "TUR",
-      "USA"
+      "USA",
+      "RUS"
     ],
     "primary_source": "wdi",
     "citations": [
@@ -64856,7 +67360,7 @@
       }
     ],
     "data_path": "data/charts/wdi__SE.LPV.PRIM.LD/data.csv",
-    "row_count": 58,
+    "row_count": 93,
     "status": "new",
     "merged_into": null,
     "materialized": true
@@ -64874,13 +67378,14 @@
     ],
     "countries": [
       "ARG",
-      "ESP",
       "IRN",
       "ITA",
       "KOR",
       "SAU",
+      "ESP",
       "TUR",
-      "USA"
+      "USA",
+      "RUS"
     ],
     "primary_source": "wdi",
     "citations": [
@@ -64892,7 +67397,7 @@
       }
     ],
     "data_path": "data/charts/wdi__SE.LPV.PRIM.SD/data.csv",
-    "row_count": 58,
+    "row_count": 93,
     "status": "new",
     "merged_into": null,
     "materialized": true
@@ -64905,21 +67410,20 @@
     "category_fa": "آموزش",
     "description": "Preprimary education, duration",
     "year_range": [
-      "1970",
+      "1998",
       "2025"
     ],
     "countries": [
       "ARG",
-      "ESP",
       "IRN",
-      "IRQ",
       "ITA",
       "KOR",
       "RUS",
       "SAU",
+      "ESP",
       "TUR",
-      "USA",
-      "VEN"
+      "VEN",
+      "IRQ"
     ],
     "primary_source": "wdi",
     "citations": [
@@ -64931,7 +67435,7 @@
       }
     ],
     "data_path": "data/charts/wdi__SE.PRE/data.csv",
-    "row_count": 637,
+    "row_count": 227,
     "status": "new",
     "merged_into": null,
     "materialized": true
@@ -64988,16 +67492,16 @@
     ],
     "countries": [
       "ARG",
-      "ESP",
       "IRN",
-      "IRQ",
       "ITA",
       "KOR",
       "RUS",
       "SAU",
+      "ESP",
       "TUR",
       "USA",
-      "VEN"
+      "VEN",
+      "IRQ"
     ],
     "primary_source": "wdi",
     "citations": [
@@ -65009,7 +67513,7 @@
       }
     ],
     "data_path": "data/charts/wdi__SE.PRE.ENRR/data.csv",
-    "row_count": 740,
+    "row_count": 1150,
     "status": "new",
     "merged_into": null,
     "materialized": true
@@ -65058,20 +67562,20 @@
     "description": "Primary education, pupils",
     "year_range": [
       "1970",
-      "2025"
+      "2024"
     ],
     "countries": [
       "ARG",
-      "ESP",
       "IRN",
-      "IRQ",
       "ITA",
       "KOR",
       "RUS",
       "SAU",
+      "ESP",
       "TUR",
       "USA",
-      "VEN"
+      "VEN",
+      "IRQ"
     ],
     "primary_source": "wdi",
     "citations": [
@@ -65083,7 +67587,46 @@
       }
     ],
     "data_path": "data/charts/wdi__SE.PRM/data.csv",
-    "row_count": 3262,
+    "row_count": 466,
+    "status": "new",
+    "merged_into": null,
+    "materialized": true
+  },
+  {
+    "chart_id": "wdi__SE.PRM.AGES",
+    "title": "Primary school starting age (years)",
+    "title_fa": "سن آغاز دبستان (سال)",
+    "category": "Education",
+    "category_fa": "آموزش",
+    "description": "Split from wdi__SE.PRM: a different indicator (SE.PRM.AGES).",
+    "year_range": [
+      "1970",
+      "2025"
+    ],
+    "countries": [
+      "ARG",
+      "IRN",
+      "ITA",
+      "KOR",
+      "RUS",
+      "SAU",
+      "ESP",
+      "TUR",
+      "USA",
+      "VEN",
+      "IRQ"
+    ],
+    "primary_source": "wdi",
+    "citations": [
+      {
+        "source_org": "World Bank, World Development Indicators",
+        "source_url": "https://data.worldbank.org/indicator/SE.PRM.ENRR",
+        "access_date": "2026-07-13",
+        "time_range": ""
+      }
+    ],
+    "data_path": "data/charts/wdi__SE.PRM.AGES/data.csv",
+    "row_count": 616,
     "status": "new",
     "merged_into": null,
     "materialized": true
@@ -65323,6 +67866,45 @@
     "materialized": true
   },
   {
+    "chart_id": "wdi__SE.PRM.DURS",
+    "title": "Primary education, duration (years)",
+    "title_fa": "آموزش ابتدایی، طول دوره (سال)",
+    "category": "Education",
+    "category_fa": "آموزش",
+    "description": "Split from wdi__SE.PRM: a different indicator (SE.PRM.DURS).",
+    "year_range": [
+      "1970",
+      "2025"
+    ],
+    "countries": [
+      "ARG",
+      "IRN",
+      "ITA",
+      "KOR",
+      "RUS",
+      "SAU",
+      "ESP",
+      "TUR",
+      "USA",
+      "VEN",
+      "IRQ"
+    ],
+    "primary_source": "wdi",
+    "citations": [
+      {
+        "source_org": "World Bank, World Development Indicators",
+        "source_url": "https://data.worldbank.org/indicator/SE.PRM.ENRR",
+        "access_date": "2026-07-13",
+        "time_range": ""
+      }
+    ],
+    "data_path": "data/charts/wdi__SE.PRM.DURS/data.csv",
+    "row_count": 616,
+    "status": "new",
+    "merged_into": null,
+    "materialized": true
+  },
+  {
     "chart_id": "wdi__SE.PRM.ENRL.FE",
     "title": "Primary education, pupils (% female)",
     "title_fa": "آموزش ابتدایی، دانش‌آموزان (درصد زن)",
@@ -65413,16 +67995,16 @@
     ],
     "countries": [
       "ARG",
-      "ESP",
       "IRN",
-      "IRQ",
       "ITA",
       "KOR",
       "RUS",
       "SAU",
+      "ESP",
       "TUR",
       "USA",
-      "VEN"
+      "VEN",
+      "IRQ"
     ],
     "primary_source": "wdi",
     "citations": [
@@ -65434,7 +68016,7 @@
       }
     ],
     "data_path": "data/charts/wdi__SE.PRM.ENRR/data.csv",
-    "row_count": 732,
+    "row_count": 1135,
     "status": "new",
     "merged_into": null,
     "materialized": true
@@ -65569,16 +68151,16 @@
     ],
     "countries": [
       "ARG",
-      "ESP",
       "IRN",
-      "IRQ",
       "ITA",
       "KOR",
       "RUS",
       "SAU",
+      "ESP",
       "TUR",
       "USA",
-      "VEN"
+      "VEN",
+      "IRQ"
     ],
     "primary_source": "wdi",
     "citations": [
@@ -65590,7 +68172,7 @@
       }
     ],
     "data_path": "data/charts/wdi__SE.PRM.NENR/data.csv",
-    "row_count": 310,
+    "row_count": 596,
     "status": "new",
     "merged_into": null,
     "materialized": true
@@ -66312,6 +68894,45 @@
     "materialized": true
   },
   {
+    "chart_id": "wdi__SE.PRM.TCHR",
+    "title": "Primary education, teachers",
+    "title_fa": "آموزش ابتدایی، آموزگاران",
+    "category": "Education",
+    "category_fa": "آموزش",
+    "description": "Split from wdi__SE.PRM: a different indicator (SE.PRM.TCHR).",
+    "year_range": [
+      "1970",
+      "2024"
+    ],
+    "countries": [
+      "ARG",
+      "IRN",
+      "ITA",
+      "KOR",
+      "RUS",
+      "SAU",
+      "ESP",
+      "TUR",
+      "USA",
+      "VEN",
+      "IRQ"
+    ],
+    "primary_source": "wdi",
+    "citations": [
+      {
+        "source_org": "World Bank, World Development Indicators",
+        "source_url": "https://data.worldbank.org/indicator/SE.PRM.ENRR",
+        "access_date": "2026-07-13",
+        "time_range": ""
+      }
+    ],
+    "data_path": "data/charts/wdi__SE.PRM.TCHR/data.csv",
+    "row_count": 366,
+    "status": "new",
+    "merged_into": null,
+    "materialized": true
+  },
+  {
     "chart_id": "wdi__SE.PRM.TCHR.FE",
     "title": "Primary education, teachers (% female)",
     "title_fa": "آموزش ابتدایی، معلمان (درصد زن)",
@@ -66363,16 +68984,16 @@
     ],
     "countries": [
       "ARG",
-      "ESP",
       "IRN",
-      "IRQ",
       "ITA",
       "KOR",
       "RUS",
       "SAU",
+      "ESP",
       "TUR",
       "USA",
-      "VEN"
+      "VEN",
+      "IRQ"
     ],
     "primary_source": "wdi",
     "citations": [
@@ -66384,7 +69005,7 @@
       }
     ],
     "data_path": "data/charts/wdi__SE.PRM.TENR/data.csv",
-    "row_count": 294,
+    "row_count": 552,
     "status": "new",
     "merged_into": null,
     "materialized": true
@@ -66402,16 +69023,16 @@
     ],
     "countries": [
       "ARG",
-      "ESP",
       "IRN",
-      "IRQ",
       "ITA",
       "KOR",
       "RUS",
       "SAU",
+      "ESP",
       "TUR",
       "USA",
-      "VEN"
+      "VEN",
+      "IRQ"
     ],
     "primary_source": "wdi",
     "citations": [
@@ -66423,7 +69044,7 @@
       }
     ],
     "data_path": "data/charts/wdi__SE.PRM.UNER/data.csv",
-    "row_count": 574,
+    "row_count": 825,
     "status": "new",
     "merged_into": null,
     "materialized": true
@@ -66515,20 +69136,20 @@
     "description": "Secondary education, pupils",
     "year_range": [
       "1970",
-      "2025"
+      "2024"
     ],
     "countries": [
       "ARG",
-      "ESP",
       "IRN",
-      "IRQ",
       "ITA",
       "KOR",
       "RUS",
       "SAU",
+      "ESP",
       "TUR",
       "USA",
-      "VEN"
+      "VEN",
+      "IRQ"
     ],
     "primary_source": "wdi",
     "citations": [
@@ -66540,7 +69161,46 @@
       }
     ],
     "data_path": "data/charts/wdi__SE.SEC/data.csv",
-    "row_count": 2533,
+    "row_count": 432,
+    "status": "new",
+    "merged_into": null,
+    "materialized": true
+  },
+  {
+    "chart_id": "wdi__SE.SEC.AGES",
+    "title": "Lower secondary school starting age (years)",
+    "title_fa": "سن آغاز دوره اول متوسطه (سال)",
+    "category": "Education",
+    "category_fa": "آموزش",
+    "description": "Split from wdi__SE.SEC: a different indicator (SE.SEC.AGES).",
+    "year_range": [
+      "1970",
+      "2025"
+    ],
+    "countries": [
+      "ARG",
+      "IRN",
+      "ITA",
+      "KOR",
+      "RUS",
+      "SAU",
+      "ESP",
+      "TUR",
+      "USA",
+      "VEN",
+      "IRQ"
+    ],
+    "primary_source": "wdi",
+    "citations": [
+      {
+        "source_org": "World Bank, World Development Indicators",
+        "source_url": "https://data.worldbank.org/indicator/SE.SEC.DURS",
+        "access_date": "2026-07-13",
+        "time_range": ""
+      }
+    ],
+    "data_path": "data/charts/wdi__SE.SEC.AGES/data.csv",
+    "row_count": 614,
     "status": "new",
     "merged_into": null,
     "materialized": true
@@ -67011,6 +69671,45 @@
     "materialized": true
   },
   {
+    "chart_id": "wdi__SE.SEC.DURS",
+    "title": "Secondary education, duration (years)",
+    "title_fa": "آموزش متوسطه، طول دوره (سال)",
+    "category": "Education",
+    "category_fa": "آموزش",
+    "description": "Split from wdi__SE.SEC: a different indicator (SE.SEC.DURS).",
+    "year_range": [
+      "1970",
+      "2025"
+    ],
+    "countries": [
+      "ARG",
+      "IRN",
+      "ITA",
+      "KOR",
+      "RUS",
+      "SAU",
+      "ESP",
+      "TUR",
+      "USA",
+      "VEN",
+      "IRQ"
+    ],
+    "primary_source": "wdi",
+    "citations": [
+      {
+        "source_org": "World Bank, World Development Indicators",
+        "source_url": "https://data.worldbank.org/indicator/SE.SEC.DURS",
+        "access_date": "2026-07-13",
+        "time_range": ""
+      }
+    ],
+    "data_path": "data/charts/wdi__SE.SEC.DURS/data.csv",
+    "row_count": 614,
+    "status": "new",
+    "merged_into": null,
+    "materialized": true
+  },
+  {
     "chart_id": "wdi__SE.SEC.ENRL",
     "title": "Secondary education, general pupils",
     "title_fa": "آموزش متوسطه، دانش‌آموزان دوره عمومی",
@@ -67023,16 +69722,16 @@
     ],
     "countries": [
       "ARG",
-      "ESP",
       "IRN",
-      "IRQ",
       "ITA",
       "KOR",
       "RUS",
       "SAU",
+      "ESP",
       "TUR",
       "USA",
-      "VEN"
+      "VEN",
+      "IRQ"
     ],
     "primary_source": "wdi",
     "citations": [
@@ -67044,7 +69743,7 @@
       }
     ],
     "data_path": "data/charts/wdi__SE.SEC.ENRL/data.csv",
-    "row_count": 740,
+    "row_count": 400,
     "status": "new",
     "merged_into": null,
     "materialized": true
@@ -67241,6 +69940,44 @@
     "materialized": true
   },
   {
+    "chart_id": "wdi__SE.SEC.ENRL.VO",
+    "title": "Secondary education, vocational pupils",
+    "title_fa": "آموزش متوسطه، دانش‌آموزان فنی و حرفه‌ای",
+    "category": "Education",
+    "category_fa": "آموزش",
+    "description": "Split from wdi__SE.SEC.ENRL: a different indicator (SE.SEC.ENRL.VO).",
+    "year_range": [
+      "1970",
+      "2018"
+    ],
+    "countries": [
+      "ARG",
+      "IRN",
+      "ITA",
+      "KOR",
+      "RUS",
+      "SAU",
+      "ESP",
+      "TUR",
+      "VEN",
+      "IRQ"
+    ],
+    "primary_source": "wdi",
+    "citations": [
+      {
+        "source_org": "World Bank, World Development Indicators",
+        "source_url": "https://data.worldbank.org/indicator/SE.SEC.ENRL.GC",
+        "access_date": "2026-07-13",
+        "time_range": ""
+      }
+    ],
+    "data_path": "data/charts/wdi__SE.SEC.ENRL.VO/data.csv",
+    "row_count": 340,
+    "status": "new",
+    "merged_into": null,
+    "materialized": true
+  },
+  {
     "chart_id": "wdi__SE.SEC.ENRL.VO.FE",
     "title": "Secondary education, vocational pupils (% female)",
     "title_fa": "آموزش متوسطه، دانش‌آموزان دوره فنی‌وحرفه‌ای (درصد زن)",
@@ -67291,16 +70028,16 @@
     ],
     "countries": [
       "ARG",
-      "ESP",
       "IRN",
-      "IRQ",
       "ITA",
       "KOR",
       "RUS",
       "SAU",
+      "ESP",
       "TUR",
       "USA",
-      "VEN"
+      "VEN",
+      "IRQ"
     ],
     "primary_source": "wdi",
     "citations": [
@@ -67312,7 +70049,7 @@
       }
     ],
     "data_path": "data/charts/wdi__SE.SEC.ENRR/data.csv",
-    "row_count": 660,
+    "row_count": 1028,
     "status": "new",
     "merged_into": null,
     "materialized": true
@@ -67330,16 +70067,16 @@
     ],
     "countries": [
       "ARG",
-      "ESP",
       "IRN",
-      "IRQ",
       "ITA",
       "KOR",
       "RUS",
       "SAU",
+      "ESP",
       "TUR",
       "USA",
-      "VEN"
+      "VEN",
+      "IRQ"
     ],
     "primary_source": "wdi",
     "citations": [
@@ -67351,7 +70088,7 @@
       }
     ],
     "data_path": "data/charts/wdi__SE.SEC.NENR/data.csv",
-    "row_count": 386,
+    "row_count": 588,
     "status": "new",
     "merged_into": null,
     "materialized": true
@@ -67840,16 +70577,16 @@
     ],
     "countries": [
       "ARG",
-      "ESP",
       "IRN",
-      "IRQ",
       "ITA",
       "KOR",
       "RUS",
       "SAU",
+      "ESP",
       "TUR",
       "USA",
-      "VEN"
+      "VEN",
+      "IRQ"
     ],
     "primary_source": "wdi",
     "citations": [
@@ -67861,7 +70598,7 @@
       }
     ],
     "data_path": "data/charts/wdi__SE.SEC.TCHR/data.csv",
-    "row_count": 289,
+    "row_count": 592,
     "status": "new",
     "merged_into": null,
     "materialized": true
@@ -70009,21 +72746,21 @@
     "category_fa": "سلامت",
     "description": "Immunization, HepB3 (% of one-year-old children)",
     "year_range": [
-      "1980",
+      "1990",
       "2024"
     ],
     "countries": [
       "ARG",
-      "ESP",
       "IRN",
-      "IRQ",
       "ITA",
       "KOR",
       "RUS",
       "SAU",
+      "ESP",
       "TUR",
       "USA",
-      "VEN"
+      "VEN",
+      "IRQ"
     ],
     "primary_source": "wdi",
     "citations": [
@@ -70035,7 +72772,85 @@
       }
     ],
     "data_path": "data/charts/wdi__SH.IMM/data.csv",
-    "row_count": 1259,
+    "row_count": 319,
+    "status": "new",
+    "merged_into": null,
+    "materialized": true
+  },
+  {
+    "chart_id": "wdi__SH.IMM.IDPT",
+    "title": "Immunization, DPT (% of children ages 12-23 months)",
+    "title_fa": "واکسیناسیون، سه‌گانه (درصد کودکان ۱۲ تا ۲۳ ماهه)",
+    "category": "Health",
+    "category_fa": "سلامت",
+    "description": "Split from wdi__SH.IMM: a different indicator (SH.IMM.IDPT).",
+    "year_range": [
+      "1980",
+      "2024"
+    ],
+    "countries": [
+      "ARG",
+      "IRN",
+      "ITA",
+      "KOR",
+      "RUS",
+      "SAU",
+      "ESP",
+      "TUR",
+      "USA",
+      "VEN",
+      "IRQ"
+    ],
+    "primary_source": "wdi",
+    "citations": [
+      {
+        "source_org": "World Bank, World Development Indicators",
+        "source_url": "https://data.worldbank.org/indicator/SH.IMM.IDPT",
+        "access_date": "2026-07-13",
+        "time_range": ""
+      }
+    ],
+    "data_path": "data/charts/wdi__SH.IMM.IDPT/data.csv",
+    "row_count": 468,
+    "status": "new",
+    "merged_into": null,
+    "materialized": true
+  },
+  {
+    "chart_id": "wdi__SH.IMM.MEAS",
+    "title": "Immunization, measles (% of children ages 12-23 months)",
+    "title_fa": "واکسیناسیون، سرخک (درصد کودکان ۱۲ تا ۲۳ ماهه)",
+    "category": "Health",
+    "category_fa": "سلامت",
+    "description": "Split from wdi__SH.IMM: a different indicator (SH.IMM.MEAS).",
+    "year_range": [
+      "1980",
+      "2024"
+    ],
+    "countries": [
+      "ARG",
+      "IRN",
+      "ITA",
+      "KOR",
+      "RUS",
+      "SAU",
+      "ESP",
+      "TUR",
+      "USA",
+      "VEN",
+      "IRQ"
+    ],
+    "primary_source": "wdi",
+    "citations": [
+      {
+        "source_org": "World Bank, World Development Indicators",
+        "source_url": "https://data.worldbank.org/indicator/SH.IMM.IDPT",
+        "access_date": "2026-07-13",
+        "time_range": ""
+      }
+    ],
+    "data_path": "data/charts/wdi__SH.IMM.MEAS/data.csv",
+    "row_count": 472,
     "status": "new",
     "merged_into": null,
     "materialized": true
@@ -70274,16 +73089,16 @@
     ],
     "countries": [
       "ARG",
-      "ESP",
       "IRN",
-      "IRQ",
       "ITA",
       "KOR",
       "RUS",
       "SAU",
+      "ESP",
       "TUR",
       "USA",
-      "VEN"
+      "VEN",
+      "IRQ"
     ],
     "primary_source": "wdi",
     "citations": [
@@ -70295,7 +73110,7 @@
       }
     ],
     "data_path": "data/charts/wdi__SH.MMR/data.csv",
-    "row_count": 858,
+    "row_count": 429,
     "status": "new",
     "merged_into": null,
     "materialized": true
@@ -70313,16 +73128,16 @@
     ],
     "countries": [
       "ARG",
-      "ESP",
       "IRN",
-      "IRQ",
       "ITA",
       "KOR",
       "RUS",
       "SAU",
+      "ESP",
       "TUR",
       "USA",
-      "VEN"
+      "VEN",
+      "IRQ"
     ],
     "primary_source": "wdi",
     "citations": [
@@ -70334,7 +73149,7 @@
       }
     ],
     "data_path": "data/charts/wdi__SH.MMR.RISK/data.csv",
-    "row_count": 429,
+    "row_count": 858,
     "status": "new",
     "merged_into": null,
     "materialized": true
@@ -70572,21 +73387,16 @@
     "category_fa": "سلامت",
     "description": "Diarrhea treatment (% of children under 5 who received ORS packet)",
     "year_range": [
-      "1985",
-      "2023"
+      "1986",
+      "2020"
     ],
     "countries": [
       "ARG",
-      "ESP",
       "IRN",
-      "IRQ",
-      "ITA",
-      "KOR",
-      "RUS",
       "SAU",
       "TUR",
-      "USA",
-      "VEN"
+      "VEN",
+      "IRQ"
     ],
     "primary_source": "wdi",
     "citations": [
@@ -70598,7 +73408,7 @@
       }
     ],
     "data_path": "data/charts/wdi__SH.STA/data.csv",
-    "row_count": 458,
+    "row_count": 29,
     "status": "new",
     "merged_into": null,
     "materialized": true
@@ -71134,12 +73944,12 @@
     "countries": [
       "ARG",
       "IRN",
-      "IRQ",
       "KOR",
       "SAU",
       "TUR",
       "USA",
-      "VEN"
+      "VEN",
+      "IRQ"
     ],
     "primary_source": "wdi",
     "citations": [
@@ -73076,21 +75886,21 @@
     "category_fa": "سلامت",
     "description": "UHC service coverage index",
     "year_range": [
-      "1996",
+      "2000",
       "2023"
     ],
     "countries": [
       "ARG",
-      "ESP",
       "IRN",
-      "IRQ",
       "ITA",
       "KOR",
       "RUS",
       "SAU",
+      "ESP",
       "TUR",
       "USA",
-      "VEN"
+      "VEN",
+      "IRQ"
     ],
     "primary_source": "wdi",
     "citations": [
@@ -73102,7 +75912,7 @@
       }
     ],
     "data_path": "data/charts/wdi__SH_UHC/data.csv",
-    "row_count": 358,
+    "row_count": 264,
     "status": "new",
     "merged_into": null,
     "materialized": true
@@ -73120,14 +75930,14 @@
     ],
     "countries": [
       "ARG",
-      "ESP",
       "IRN",
-      "IRQ",
       "ITA",
       "KOR",
       "RUS",
+      "ESP",
       "TUR",
-      "USA"
+      "USA",
+      "IRQ"
     ],
     "primary_source": "wdi",
     "citations": [
@@ -73139,7 +75949,116 @@
       }
     ],
     "data_path": "data/charts/wdi__SH_UHC_FH40/data.csv",
-    "row_count": 370,
+    "row_count": 94,
+    "status": "new",
+    "merged_into": null,
+    "materialized": true
+  },
+  {
+    "chart_id": "wdi__SH_UHC_FH40_FURTHER",
+    "title": "Proportion of population further impoverished due to out-of-pocket health expenditure, based on the societal poverty line (%)",
+    "title_fa": "جمعیتی که هزینه درمان آن‌ها را فقیرتر می‌کند (درصد)",
+    "category": "Health",
+    "category_fa": "سلامت",
+    "description": "Split from wdi__SH_UHC_FH40: a different indicator (SH_UHC_FH40_FURTHER).",
+    "year_range": [
+      "1996",
+      "2023"
+    ],
+    "countries": [
+      "ARG",
+      "IRN",
+      "ITA",
+      "RUS",
+      "ESP",
+      "TUR",
+      "USA",
+      "IRQ"
+    ],
+    "primary_source": "wdi",
+    "citations": [
+      {
+        "source_org": "World Bank, World Development Indicators",
+        "source_url": "https://data.worldbank.org/indicator/SH_UHC_FH40_PUSHED",
+        "access_date": "2026-07-13",
+        "time_range": ""
+      }
+    ],
+    "data_path": "data/charts/wdi__SH_UHC_FH40_FURTHER/data.csv",
+    "row_count": 91,
+    "status": "new",
+    "merged_into": null,
+    "materialized": true
+  },
+  {
+    "chart_id": "wdi__SH_UHC_FH40_IMPOV",
+    "title": "Proportion of population facing impoverishing out-of-pocket health expenditure, based on the societal poverty line (%)",
+    "title_fa": "جمعیتی که هزینه درمان آن‌ها را به زیر خط فقر می‌برد (درصد)",
+    "category": "Health",
+    "category_fa": "سلامت",
+    "description": "Split from wdi__SH_UHC_FH40: a different indicator (SH_UHC_FH40_IMPOV).",
+    "year_range": [
+      "1996",
+      "2023"
+    ],
+    "countries": [
+      "ARG",
+      "IRN",
+      "ITA",
+      "KOR",
+      "RUS",
+      "ESP",
+      "TUR",
+      "USA",
+      "IRQ"
+    ],
+    "primary_source": "wdi",
+    "citations": [
+      {
+        "source_org": "World Bank, World Development Indicators",
+        "source_url": "https://data.worldbank.org/indicator/SH_UHC_FH40_PUSHED",
+        "access_date": "2026-07-13",
+        "time_range": ""
+      }
+    ],
+    "data_path": "data/charts/wdi__SH_UHC_FH40_IMPOV/data.csv",
+    "row_count": 94,
+    "status": "new",
+    "merged_into": null,
+    "materialized": true
+  },
+  {
+    "chart_id": "wdi__SH_UHC_FH40_PUSHED",
+    "title": "Proportion of population pushed into poverty (based on the societal poverty line) due to out-of-pocket health expenditure (%)",
+    "title_fa": "جمعیتی که هزینه درمان آن‌ها را به فقر می‌راند (درصد)",
+    "category": "Health",
+    "category_fa": "سلامت",
+    "description": "Split from wdi__SH_UHC_FH40: a different indicator (SH_UHC_FH40_PUSHED).",
+    "year_range": [
+      "1996",
+      "2023"
+    ],
+    "countries": [
+      "ARG",
+      "IRN",
+      "ITA",
+      "RUS",
+      "ESP",
+      "TUR",
+      "USA",
+      "IRQ"
+    ],
+    "primary_source": "wdi",
+    "citations": [
+      {
+        "source_org": "World Bank, World Development Indicators",
+        "source_url": "https://data.worldbank.org/indicator/SH_UHC_FH40_PUSHED",
+        "access_date": "2026-07-13",
+        "time_range": ""
+      }
+    ],
+    "data_path": "data/charts/wdi__SH_UHC_FH40_PUSHED/data.csv",
+    "row_count": 91,
     "status": "new",
     "merged_into": null,
     "materialized": true
@@ -73157,16 +76076,16 @@
     ],
     "countries": [
       "ARG",
-      "ESP",
       "IRN",
-      "IRQ",
       "ITA",
       "KOR",
       "RUS",
       "SAU",
+      "ESP",
       "TUR",
       "USA",
-      "VEN"
+      "VEN",
+      "IRQ"
     ],
     "primary_source": "wdi",
     "citations": [
@@ -73178,7 +76097,124 @@
       }
     ],
     "data_path": "data/charts/wdi__SH_UHC_SCI/data.csv",
-    "row_count": 1056,
+    "row_count": 264,
+    "status": "new",
+    "merged_into": null,
+    "materialized": true
+  },
+  {
+    "chart_id": "wdi__SH_UHC_SCI_CAPACITY",
+    "title": "UHC service coverage sub-index on service capacity and access",
+    "title_fa": "پوشش خدمات سلامت همگانی، ظرفیت و دسترسی",
+    "category": "Health",
+    "category_fa": "سلامت",
+    "description": "Split from wdi__SH_UHC_SCI: a different indicator (SH_UHC_SCI_CAPACITY).",
+    "year_range": [
+      "2000",
+      "2023"
+    ],
+    "countries": [
+      "ARG",
+      "IRN",
+      "ITA",
+      "KOR",
+      "RUS",
+      "SAU",
+      "ESP",
+      "TUR",
+      "USA",
+      "VEN",
+      "IRQ"
+    ],
+    "primary_source": "wdi",
+    "citations": [
+      {
+        "source_org": "World Bank, World Development Indicators",
+        "source_url": "https://data.worldbank.org/indicator/SH_UHC_SCI_ID",
+        "access_date": "2026-07-13",
+        "time_range": ""
+      }
+    ],
+    "data_path": "data/charts/wdi__SH_UHC_SCI_CAPACITY/data.csv",
+    "row_count": 264,
+    "status": "new",
+    "merged_into": null,
+    "materialized": true
+  },
+  {
+    "chart_id": "wdi__SH_UHC_SCI_NCD",
+    "title": "UHC service coverage sub-index on non-communicable diseases",
+    "title_fa": "پوشش خدمات سلامت همگانی، بیماری‌های غیرواگیر",
+    "category": "Health",
+    "category_fa": "سلامت",
+    "description": "Split from wdi__SH_UHC_SCI: a different indicator (SH_UHC_SCI_NCD).",
+    "year_range": [
+      "2000",
+      "2023"
+    ],
+    "countries": [
+      "ARG",
+      "IRN",
+      "ITA",
+      "KOR",
+      "RUS",
+      "SAU",
+      "ESP",
+      "TUR",
+      "USA",
+      "VEN",
+      "IRQ"
+    ],
+    "primary_source": "wdi",
+    "citations": [
+      {
+        "source_org": "World Bank, World Development Indicators",
+        "source_url": "https://data.worldbank.org/indicator/SH_UHC_SCI_ID",
+        "access_date": "2026-07-13",
+        "time_range": ""
+      }
+    ],
+    "data_path": "data/charts/wdi__SH_UHC_SCI_NCD/data.csv",
+    "row_count": 264,
+    "status": "new",
+    "merged_into": null,
+    "materialized": true
+  },
+  {
+    "chart_id": "wdi__SH_UHC_SCI_RMNCH",
+    "title": "UHC service coverage sub-index on reproductive, maternal, newborn and child health",
+    "title_fa": "پوشش خدمات سلامت همگانی، سلامت مادر و کودک",
+    "category": "Health",
+    "category_fa": "سلامت",
+    "description": "Split from wdi__SH_UHC_SCI: a different indicator (SH_UHC_SCI_RMNCH).",
+    "year_range": [
+      "2000",
+      "2023"
+    ],
+    "countries": [
+      "ARG",
+      "IRN",
+      "ITA",
+      "KOR",
+      "RUS",
+      "SAU",
+      "ESP",
+      "TUR",
+      "USA",
+      "VEN",
+      "IRQ"
+    ],
+    "primary_source": "wdi",
+    "citations": [
+      {
+        "source_org": "World Bank, World Development Indicators",
+        "source_url": "https://data.worldbank.org/indicator/SH_UHC_SCI_ID",
+        "access_date": "2026-07-13",
+        "time_range": ""
+      }
+    ],
+    "data_path": "data/charts/wdi__SH_UHC_SCI_RMNCH/data.csv",
+    "row_count": 264,
     "status": "new",
     "merged_into": null,
     "materialized": true
@@ -73424,15 +76460,15 @@
     ],
     "countries": [
       "ARG",
-      "ESP",
       "IRN",
-      "IRQ",
       "ITA",
       "KOR",
       "RUS",
+      "ESP",
       "TUR",
       "USA",
-      "VEN"
+      "VEN",
+      "IRQ"
     ],
     "primary_source": "wdi",
     "citations": [
@@ -73444,7 +76480,45 @@
       }
     ],
     "data_path": "data/charts/wdi__SI.DST.FRST/data.csv",
-    "row_count": 536,
+    "row_count": 268,
+    "status": "new",
+    "merged_into": null,
+    "materialized": true
+  },
+  {
+    "chart_id": "wdi__SI.DST.FRST.20",
+    "title": "Income share held by lowest 20%",
+    "title_fa": "سهم درآمدی ۲۰ درصد پایین",
+    "category": "Poverty & Inequality",
+    "category_fa": "فقر و نابرابری",
+    "description": "Split from wdi__SI.DST.FRST: a different indicator (SI.DST.FRST.20).",
+    "year_range": [
+      "1963",
+      "2024"
+    ],
+    "countries": [
+      "ARG",
+      "IRN",
+      "ITA",
+      "KOR",
+      "RUS",
+      "ESP",
+      "TUR",
+      "USA",
+      "VEN",
+      "IRQ"
+    ],
+    "primary_source": "wdi",
+    "citations": [
+      {
+        "source_org": "World Bank, World Development Indicators",
+        "source_url": "https://data.worldbank.org/indicator/SI.DST.FRST.10",
+        "access_date": "2026-07-13",
+        "time_range": ""
+      }
+    ],
+    "data_path": "data/charts/wdi__SI.DST.FRST.20/data.csv",
+    "row_count": 268,
     "status": "new",
     "merged_into": null,
     "materialized": true
@@ -73462,15 +76536,15 @@
     ],
     "countries": [
       "ARG",
-      "ESP",
       "IRN",
-      "IRQ",
       "ITA",
       "KOR",
       "RUS",
+      "ESP",
       "TUR",
       "USA",
-      "VEN"
+      "VEN",
+      "IRQ"
     ],
     "primary_source": "wdi",
     "citations": [
@@ -73482,7 +76556,83 @@
       }
     ],
     "data_path": "data/charts/wdi__SI.POV/data.csv",
-    "row_count": 1709,
+    "row_count": 268,
+    "status": "new",
+    "merged_into": null,
+    "materialized": true
+  },
+  {
+    "chart_id": "wdi__SI.POV.DDAY",
+    "title": "Poverty headcount ratio at $3.00 a day (2021 PPP) (% of population)",
+    "title_fa": "نرخ فقر، ۳ دلار در روز (۲۰۲۱، برابری قدرت خرید)",
+    "category": "Poverty & Inequality",
+    "category_fa": "فقر و نابرابری",
+    "description": "Split from wdi__SI.POV: a different indicator (SI.POV.DDAY).",
+    "year_range": [
+      "1963",
+      "2024"
+    ],
+    "countries": [
+      "ARG",
+      "IRN",
+      "ITA",
+      "KOR",
+      "RUS",
+      "ESP",
+      "TUR",
+      "USA",
+      "VEN",
+      "IRQ"
+    ],
+    "primary_source": "wdi",
+    "citations": [
+      {
+        "source_org": "World Bank, World Development Indicators",
+        "source_url": "https://data.worldbank.org/indicator/SI.POV.DDAY",
+        "access_date": "2026-07-13",
+        "time_range": ""
+      }
+    ],
+    "data_path": "data/charts/wdi__SI.POV.DDAY/data.csv",
+    "row_count": 268,
+    "status": "new",
+    "merged_into": null,
+    "materialized": true
+  },
+  {
+    "chart_id": "wdi__SI.POV.GAPS",
+    "title": "Poverty gap at $3.00 a day (2021 PPP) (%)",
+    "title_fa": "شکاف فقر، ۳ دلار در روز (۲۰۲۱، برابری قدرت خرید)",
+    "category": "Poverty & Inequality",
+    "category_fa": "فقر و نابرابری",
+    "description": "Split from wdi__SI.POV: a different indicator (SI.POV.GAPS).",
+    "year_range": [
+      "1963",
+      "2024"
+    ],
+    "countries": [
+      "ARG",
+      "IRN",
+      "ITA",
+      "KOR",
+      "RUS",
+      "ESP",
+      "TUR",
+      "USA",
+      "VEN",
+      "IRQ"
+    ],
+    "primary_source": "wdi",
+    "citations": [
+      {
+        "source_org": "World Bank, World Development Indicators",
+        "source_url": "https://data.worldbank.org/indicator/SI.POV.DDAY",
+        "access_date": "2026-07-13",
+        "time_range": ""
+      }
+    ],
+    "data_path": "data/charts/wdi__SI.POV.GAPS/data.csv",
+    "row_count": 268,
     "status": "new",
     "merged_into": null,
     "materialized": true
@@ -73500,15 +76650,15 @@
     ],
     "countries": [
       "ARG",
-      "ESP",
       "IRN",
-      "IRQ",
       "ITA",
       "KOR",
       "RUS",
+      "ESP",
       "TUR",
       "USA",
-      "VEN"
+      "VEN",
+      "IRQ"
     ],
     "primary_source": "wdi",
     "citations": [
@@ -73520,6 +76670,81 @@
       }
     ],
     "data_path": "data/charts/wdi__SI.POV.LMIC/data.csv",
+    "row_count": 268,
+    "status": "new",
+    "merged_into": null,
+    "materialized": true
+  },
+  {
+    "chart_id": "wdi__SI.POV.MPWB",
+    "title": "Multidimensional poverty headcount ratio (World Bank) (% of population)",
+    "title_fa": "فقر چندبعدی، نسبت جمعیت",
+    "category": "Poverty & Inequality",
+    "category_fa": "فقر و نابرابری",
+    "description": "Split from wdi__SI.POV: a different indicator (SI.POV.MPWB).",
+    "year_range": [
+      "2008",
+      "2024"
+    ],
+    "countries": [
+      "ARG",
+      "IRN",
+      "ITA",
+      "KOR",
+      "RUS",
+      "ESP",
+      "TUR",
+      "USA",
+      "IRQ"
+    ],
+    "primary_source": "wdi",
+    "citations": [
+      {
+        "source_org": "World Bank, World Development Indicators",
+        "source_url": "https://data.worldbank.org/indicator/SI.POV.DDAY",
+        "access_date": "2026-07-13",
+        "time_range": ""
+      }
+    ],
+    "data_path": "data/charts/wdi__SI.POV.MPWB/data.csv",
+    "row_count": 101,
+    "status": "new",
+    "merged_into": null,
+    "materialized": true
+  },
+  {
+    "chart_id": "wdi__SI.POV.SOPO",
+    "title": "Poverty headcount ratio at societal poverty line (% of population)",
+    "title_fa": "نرخ فقر در خط فقر اجتماعی",
+    "category": "Poverty & Inequality",
+    "category_fa": "فقر و نابرابری",
+    "description": "Split from wdi__SI.POV: a different indicator (SI.POV.SOPO).",
+    "year_range": [
+      "1963",
+      "2024"
+    ],
+    "countries": [
+      "ARG",
+      "IRN",
+      "ITA",
+      "KOR",
+      "RUS",
+      "ESP",
+      "TUR",
+      "USA",
+      "VEN",
+      "IRQ"
+    ],
+    "primary_source": "wdi",
+    "citations": [
+      {
+        "source_org": "World Bank, World Development Indicators",
+        "source_url": "https://data.worldbank.org/indicator/SI.POV.DDAY",
+        "access_date": "2026-07-13",
+        "time_range": ""
+      }
+    ],
+    "data_path": "data/charts/wdi__SI.POV.SOPO/data.csv",
     "row_count": 268,
     "status": "new",
     "merged_into": null,
@@ -73538,15 +76763,15 @@
     ],
     "countries": [
       "ARG",
-      "ESP",
       "IRN",
-      "IRQ",
       "ITA",
       "KOR",
       "RUS",
+      "ESP",
       "TUR",
       "USA",
-      "VEN"
+      "VEN",
+      "IRQ"
     ],
     "primary_source": "wdi",
     "citations": [
@@ -73576,15 +76801,15 @@
     ],
     "countries": [
       "ARG",
-      "ESP",
       "IRN",
-      "IRQ",
       "ITA",
       "KOR",
       "RUS",
+      "ESP",
       "TUR",
       "USA",
-      "VEN"
+      "VEN",
+      "IRQ"
     ],
     "primary_source": "wdi",
     "citations": [
@@ -73596,7 +76821,7 @@
       }
     ],
     "data_path": "data/charts/wdi__SI.SPR/data.csv",
-    "row_count": 304,
+    "row_count": 268,
     "status": "new",
     "merged_into": null,
     "materialized": true
@@ -73609,19 +76834,19 @@
     "category_fa": "فقر و نابرابری",
     "description": "Annualized average growth rate in per capita real survey mean consumption or income, bottom 40% of population",
     "year_range": [
-      "2012",
+      "2006",
       "2024"
     ],
     "countries": [
       "ARG",
-      "ESP",
       "IRN",
-      "IRQ",
       "ITA",
       "KOR",
       "RUS",
+      "ESP",
       "TUR",
-      "USA"
+      "USA",
+      "IRQ"
     ],
     "primary_source": "wdi",
     "citations": [
@@ -73633,7 +76858,7 @@
       }
     ],
     "data_path": "data/charts/wdi__SI.SPR.PC40/data.csv",
-    "row_count": 9,
+    "row_count": 27,
     "status": "new",
     "merged_into": null,
     "materialized": true
@@ -73646,19 +76871,19 @@
     "category_fa": "فقر و نابرابری",
     "description": "Annualized average growth rate in per capita real survey mean consumption or income, total population",
     "year_range": [
-      "2012",
+      "2006",
       "2024"
     ],
     "countries": [
       "ARG",
-      "ESP",
       "IRN",
-      "IRQ",
       "ITA",
       "KOR",
       "RUS",
+      "ESP",
       "TUR",
-      "USA"
+      "USA",
+      "IRQ"
     ],
     "primary_source": "wdi",
     "citations": [
@@ -73670,7 +76895,7 @@
       }
     ],
     "data_path": "data/charts/wdi__SI.SPR.PCAP/data.csv",
-    "row_count": 9,
+    "row_count": 27,
     "status": "new",
     "merged_into": null,
     "materialized": true
@@ -77425,16 +80650,16 @@
     ],
     "countries": [
       "ARG",
-      "ESP",
       "IRN",
-      "IRQ",
       "ITA",
       "KOR",
       "RUS",
       "SAU",
+      "ESP",
       "TUR",
       "USA",
-      "VEN"
+      "VEN",
+      "IRQ"
     ],
     "primary_source": "wdi",
     "citations": [
@@ -77446,7 +80671,7 @@
       }
     ],
     "data_path": "data/charts/wdi__SM.POP/data.csv",
-    "row_count": 990,
+    "row_count": 726,
     "status": "new",
     "merged_into": null,
     "materialized": true
@@ -77464,16 +80689,16 @@
     ],
     "countries": [
       "ARG",
-      "ESP",
       "IRN",
-      "IRQ",
       "ITA",
       "KOR",
       "RUS",
       "SAU",
+      "ESP",
       "TUR",
       "USA",
-      "VEN"
+      "VEN",
+      "IRQ"
     ],
     "primary_source": "wdi",
     "citations": [
@@ -77485,7 +80710,85 @@
       }
     ],
     "data_path": "data/charts/wdi__SM.POP.ASYS/data.csv",
-    "row_count": 563,
+    "row_count": 277,
+    "status": "new",
+    "merged_into": null,
+    "materialized": true
+  },
+  {
+    "chart_id": "wdi__SM.POP.ASYS.EO",
+    "title": "Asylum-seekers by country or territory of origin",
+    "title_fa": "پناهجویان بر اساس کشور مبدأ",
+    "category": "Migration",
+    "category_fa": "مهاجرت",
+    "description": "Split from wdi__SM.POP.ASYS: a different indicator (SM.POP.ASYS.EO).",
+    "year_range": [
+      "2000",
+      "2025"
+    ],
+    "countries": [
+      "ARG",
+      "IRN",
+      "ITA",
+      "KOR",
+      "RUS",
+      "SAU",
+      "ESP",
+      "TUR",
+      "USA",
+      "VEN",
+      "IRQ"
+    ],
+    "primary_source": "wdi",
+    "citations": [
+      {
+        "source_org": "World Bank, World Development Indicators",
+        "source_url": "https://data.worldbank.org/indicator/SM.POP.ASYS.EA",
+        "access_date": "2026-07-13",
+        "time_range": ""
+      }
+    ],
+    "data_path": "data/charts/wdi__SM.POP.ASYS.EO/data.csv",
+    "row_count": 286,
+    "status": "new",
+    "merged_into": null,
+    "materialized": true
+  },
+  {
+    "chart_id": "wdi__SM.POP.FDIP",
+    "title": "Forcibly displaced people",
+    "title_fa": "آوارگان اجباری",
+    "category": "Migration",
+    "category_fa": "مهاجرت",
+    "description": "Split from wdi__SM.POP: a different indicator (SM.POP.FDIP).",
+    "year_range": [
+      "2010",
+      "2025"
+    ],
+    "countries": [
+      "ARG",
+      "IRN",
+      "ITA",
+      "KOR",
+      "RUS",
+      "SAU",
+      "ESP",
+      "TUR",
+      "USA",
+      "VEN",
+      "IRQ"
+    ],
+    "primary_source": "wdi",
+    "citations": [
+      {
+        "source_org": "World Bank, World Development Indicators",
+        "source_url": "https://data.worldbank.org/indicator/SM.POP.NETM",
+        "access_date": "2026-07-13",
+        "time_range": ""
+      }
+    ],
+    "data_path": "data/charts/wdi__SM.POP.FDIP/data.csv",
+    "row_count": 176,
     "status": "new",
     "merged_into": null,
     "materialized": true
@@ -77533,16 +80836,16 @@
     ],
     "countries": [
       "ARG",
-      "ESP",
       "IRN",
-      "IRQ",
       "ITA",
       "KOR",
       "RUS",
       "SAU",
+      "ESP",
       "TUR",
       "USA",
-      "VEN"
+      "VEN",
+      "IRQ"
     ],
     "primary_source": "wdi",
     "citations": [
@@ -77554,7 +80857,46 @@
       }
     ],
     "data_path": "data/charts/wdi__SM.POP.RHCR/data.csv",
-    "row_count": 1047,
+    "row_count": 585,
+    "status": "new",
+    "merged_into": null,
+    "materialized": true
+  },
+  {
+    "chart_id": "wdi__SM.POP.RHCR.EO",
+    "title": "Refugees under the mandate of the UNHCR by country or territory of origin",
+    "title_fa": "پناهندگان کمیساریای پناهندگان، بر اساس کشور مبدأ",
+    "category": "Migration",
+    "category_fa": "مهاجرت",
+    "description": "Split from wdi__SM.POP.RHCR: a different indicator (SM.POP.RHCR.EO).",
+    "year_range": [
+      "1964",
+      "2025"
+    ],
+    "countries": [
+      "ARG",
+      "IRN",
+      "ITA",
+      "KOR",
+      "RUS",
+      "SAU",
+      "ESP",
+      "TUR",
+      "USA",
+      "VEN",
+      "IRQ"
+    ],
+    "primary_source": "wdi",
+    "citations": [
+      {
+        "source_org": "World Bank, World Development Indicators",
+        "source_url": "https://data.worldbank.org/indicator/SM.POP.RHCR.EA",
+        "access_date": "2026-07-13",
+        "time_range": ""
+      }
+    ],
+    "data_path": "data/charts/wdi__SM.POP.RHCR.EO/data.csv",
+    "row_count": 462,
     "status": "new",
     "merged_into": null,
     "materialized": true
@@ -77572,16 +80914,16 @@
     ],
     "countries": [
       "ARG",
-      "ESP",
       "IRN",
-      "IRQ",
       "ITA",
       "KOR",
       "RUS",
       "SAU",
+      "ESP",
       "TUR",
       "USA",
-      "VEN"
+      "VEN",
+      "IRQ"
     ],
     "primary_source": "wdi",
     "citations": [
@@ -77593,7 +80935,7 @@
       }
     ],
     "data_path": "data/charts/wdi__SM.POP.TOTL/data.csv",
-    "row_count": 88,
+    "row_count": 176,
     "status": "new",
     "merged_into": null,
     "materialized": true
@@ -78405,16 +81747,16 @@
     ],
     "countries": [
       "ARG",
-      "ESP",
       "IRN",
-      "IRQ",
       "ITA",
       "KOR",
       "RUS",
       "SAU",
+      "ESP",
       "TUR",
       "USA",
-      "VEN"
+      "VEN",
+      "IRQ"
     ],
     "primary_source": "wdi",
     "citations": [
@@ -78426,7 +81768,7 @@
       }
     ],
     "data_path": "data/charts/wdi__SP.POP/data.csv",
-    "row_count": 2167,
+    "row_count": 726,
     "status": "new",
     "merged_into": null,
     "materialized": true
@@ -80277,16 +83619,16 @@
     ],
     "countries": [
       "ARG",
-      "ESP",
       "IRN",
-      "IRQ",
       "ITA",
       "KOR",
       "RUS",
       "SAU",
+      "ESP",
       "TUR",
       "USA",
-      "VEN"
+      "VEN",
+      "IRQ"
     ],
     "primary_source": "wdi",
     "citations": [
@@ -80298,7 +83640,46 @@
       }
     ],
     "data_path": "data/charts/wdi__SP.POP.DPND/data.csv",
-    "row_count": 1452,
+    "row_count": 2178,
+    "status": "new",
+    "merged_into": null,
+    "materialized": true
+  },
+  {
+    "chart_id": "wdi__SP.POP.GROW",
+    "title": "Population growth (annual %)",
+    "title_fa": "رشد جمعیت (درصد سالانه)",
+    "category": "Demographics & Population",
+    "category_fa": "جمعیت‌شناسی و جمعیت",
+    "description": "Split from wdi__SP.POP: a different indicator (SP.POP.GROW).",
+    "year_range": [
+      "1961",
+      "2025"
+    ],
+    "countries": [
+      "ARG",
+      "IRN",
+      "ITA",
+      "KOR",
+      "RUS",
+      "SAU",
+      "ESP",
+      "TUR",
+      "USA",
+      "VEN",
+      "IRQ"
+    ],
+    "primary_source": "wdi",
+    "citations": [
+      {
+        "source_org": "World Bank, World Development Indicators",
+        "source_url": "https://data.worldbank.org/indicator/SP.POP.DPND",
+        "access_date": "2026-07-13",
+        "time_range": ""
+      }
+    ],
+    "data_path": "data/charts/wdi__SP.POP.GROW/data.csv",
+    "row_count": 715,
     "status": "new",
     "merged_into": null,
     "materialized": true
@@ -80760,16 +84141,16 @@
     ],
     "countries": [
       "ARG",
-      "ESP",
       "IRN",
-      "IRQ",
       "ITA",
       "KOR",
       "RUS",
       "SAU",
+      "ESP",
       "TUR",
       "USA",
-      "VEN"
+      "VEN",
+      "IRQ"
     ],
     "primary_source": "wdi",
     "citations": [
@@ -80781,7 +84162,46 @@
       }
     ],
     "data_path": "data/charts/wdi__SP.URB/data.csv",
-    "row_count": 1441,
+    "row_count": 726,
+    "status": "new",
+    "merged_into": null,
+    "materialized": true
+  },
+  {
+    "chart_id": "wdi__SP.URB.GROW",
+    "title": "Urban population growth (annual %)",
+    "title_fa": "رشد جمعیت شهری (درصد سالانه)",
+    "category": "Demographics & Population",
+    "category_fa": "جمعیت‌شناسی و جمعیت",
+    "description": "Split from wdi__SP.URB: a different indicator (SP.URB.GROW).",
+    "year_range": [
+      "1961",
+      "2025"
+    ],
+    "countries": [
+      "ARG",
+      "IRN",
+      "ITA",
+      "KOR",
+      "RUS",
+      "SAU",
+      "ESP",
+      "TUR",
+      "USA",
+      "VEN",
+      "IRQ"
+    ],
+    "primary_source": "wdi",
+    "citations": [
+      {
+        "source_org": "World Bank, World Development Indicators",
+        "source_url": "https://data.worldbank.org/indicator/SP.URB.TOTL",
+        "access_date": "2026-07-13",
+        "time_range": ""
+      }
+    ],
+    "data_path": "data/charts/wdi__SP.URB.GROW/data.csv",
+    "row_count": 715,
     "status": "new",
     "merged_into": null,
     "materialized": true
@@ -80877,13 +84297,51 @@
     ],
     "countries": [
       "ARG",
-      "ESP",
       "IRN",
-      "IRQ",
       "ITA",
       "KOR",
       "RUS",
       "SAU",
+      "ESP",
+      "TUR",
+      "USA",
+      "VEN",
+      "IRQ"
+    ],
+    "primary_source": "wdi",
+    "citations": [
+      {
+        "source_org": "World Bank, World Development Indicators",
+        "source_url": "https://data.worldbank.org/indicator/ST.INT.DPRT",
+        "access_date": "2026-07-13",
+        "time_range": ""
+      }
+    ],
+    "data_path": "data/charts/wdi__ST.INT/data.csv",
+    "row_count": 260,
+    "status": "new",
+    "merged_into": null,
+    "materialized": true
+  },
+  {
+    "chart_id": "wdi__ST.INT.DPRT",
+    "title": "International tourism, number of departures",
+    "title_fa": "گردشگری بین‌المللی، تعداد خروجی‌ها",
+    "category": "Tourism & Trade Services",
+    "category_fa": "گردشگری و خدمات تجاری",
+    "description": "Split from wdi__ST.INT: a different indicator (ST.INT.DPRT).",
+    "year_range": [
+      "1995",
+      "2020"
+    ],
+    "countries": [
+      "ARG",
+      "IRN",
+      "ITA",
+      "KOR",
+      "RUS",
+      "SAU",
+      "ESP",
       "TUR",
       "USA",
       "VEN"
@@ -80897,8 +84355,8 @@
         "time_range": ""
       }
     ],
-    "data_path": "data/charts/wdi__ST.INT/data.csv",
-    "row_count": 463,
+    "data_path": "data/charts/wdi__ST.INT.DPRT/data.csv",
+    "row_count": 203,
     "status": "new",
     "merged_into": null,
     "materialized": true

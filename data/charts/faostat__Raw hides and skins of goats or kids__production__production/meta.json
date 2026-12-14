@@ -30,5 +30,11 @@
     }
   ],
   "category_fa": "تولید کشاورزی",
-  "title_fa": "تولید پوست خام بز و بزغاله (تن)"
+  "title_fa": "تولید پوست خام بز و بزغاله (تن)",
+  "last_updated": "2024",
+  "data_sha256": "099289ba70bdbfa2b25426a30d7aed7fad59ffcbbdaac74500f12e2406ec262e",
+  "update_cadence": "annually",
+  "source": "faostat-qcl",
+  "method": "Nominal figures are the source figures. Constant 2015 US$ (World Bank) is local prices converted at the 2015 exchange rate. US$ adjusted with US CPI-U, base 2015, multiplies a nominal dollar amount by (CPI-U 2015 / CPI-U of that year); CPI-U is the BLS annual average of FRED CPIAUCSL, rebased to 2015=100. Rial and toman series for Iran, when a real series is offered, use the Iranian CPI in data/processed/deflators_annual.json, base 2015. A real series is not a substitute for the nominal series.",
+  "units": "t; kg/An; An"
 }

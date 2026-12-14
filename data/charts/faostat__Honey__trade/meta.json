@@ -36,5 +36,11 @@
     }
   ],
   "category_fa": "تجارت کشاورزی",
-  "title_fa": "صادرات و واردات عسل"
+  "title_fa": "صادرات و واردات عسل",
+  "last_updated": "2023",
+  "data_sha256": "d5c9a0e0804f54f5d6bc913004d1d2702d6e2509e32a32769ee66ec6ed454723",
+  "update_cadence": "annually",
+  "source": "faostat-fbs+fbsh",
+  "method": "Nominal figures are the source figures. Constant 2015 US$ (World Bank) is local prices converted at the 2015 exchange rate. US$ adjusted with US CPI-U, base 2015, multiplies a nominal dollar amount by (CPI-U 2015 / CPI-U of that year); CPI-U is the BLS annual average of FRED CPIAUCSL, rebased to 2015=100. Rial and toman series for Iran, when a real series is offered, use the Iranian CPI in data/processed/deflators_annual.json, base 2015. A real series is not a substitute for the nominal series.",
+  "units": "1000 t"
 }

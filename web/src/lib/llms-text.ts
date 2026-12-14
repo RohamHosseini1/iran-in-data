@@ -1,4 +1,4 @@
-import { getCatalog, getChartEntry } from "@/lib/data/catalog";
+import { getCatalog, getChartEntry, getChartMeta } from "@/lib/data/catalog";
 import { locales } from "@/lib/i18n/config";
 
 const BASE_URL = process.env.NEXT_PUBLIC_SITE_URL ?? "https://iranindata.org";
@@ -9,8 +9,20 @@ const FEATURED_IDS = [
   "wdi__FP.CPI.TOTL",
   "wdi__SP.POP",
   "weo__ppp_share_world_gdp",
-  "iran_fx__usd_irr_parallel_rate_daily_2011_2026",
+  "fx__official_vs_parallel_gap_irn",
 ];
+
+function cadenceOf(chartId: string): string {
+  if (chartId.startsWith("iran_fx") || chartId.startsWith("fx__")) return "daily";
+  if (chartId.startsWith("wdi__") || chartId.startsWith("weo__")) return "quarterly";
+  if (
+    chartId.startsWith("faostat") ||
+    chartId.startsWith("owid") ||
+    chartId.startsWith("wid")
+  )
+    return "annually";
+  return "as published";
+}
 
 function chartPage(locale: string, chartId: string): string {
   return `${BASE_URL}/${locale}/charts/${encodeURIComponent(chartId)}`;
@@ -51,7 +63,26 @@ export function llmsTxt(): string {
     "",
     "## Datasets",
     "",
-    `The catalog currently lists ${catalog.length.toLocaleString("en-US")} charts.`,
+    `The catalog currently lists ${catalog.length.toLocaleString("en-US")} charts. Each line is one dataset: title, units, cadence, last update, page.`,
+    "",
+    ...catalog.map((e) => {
+      let units = "";
+      let updated = e.year_range?.[1] ?? "";
+      try {
+        const meta = getChartMeta(e.chart_id) as {
+          units?: string;
+          last_updated?: string;
+          update_cadence?: string;
+        };
+        units = meta.units || "";
+        updated = meta.last_updated || updated;
+      } catch {
+        units = "";
+      }
+      return `- ${e.title} | ${units || "see page"} | ${cadenceOf(e.chart_id)} | ${updated} | ${chartPage("en", e.chart_id)}`;
+    }),
+    "",
+    `Count: ${catalog.length.toLocaleString("en-US")} charts.`,
     "",
     `- Chart catalog (metadata, citations, year range, countries; no data rows): ${BASE_URL}/api/catalog`,
     `- Search index: ${BASE_URL}/api/search-index`,

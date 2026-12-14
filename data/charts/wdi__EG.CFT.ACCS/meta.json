@@ -30,5 +30,11 @@
     }
   ],
   "category_fa": "انرژی",
-  "title_fa": "دسترسی به سوخت‌ها و فناوری‌های پاک برای پخت‌وپز (درصد از جمعیت)"
+  "title_fa": "دسترسی به سوخت‌ها و فناوری‌های پاک برای پخت‌وپز (درصد از جمعیت)",
+  "last_updated": "2023",
+  "data_sha256": "aacfdc7a3f1a1e1ba8d8b66ea90d78336aff7672f577823f449b429169b71b12",
+  "update_cadence": "quarterly",
+  "source": "wdi",
+  "method": "Nominal figures are the source figures. Constant 2015 US$ (World Bank) is local prices converted at the 2015 exchange rate. US$ adjusted with US CPI-U, base 2015, multiplies a nominal dollar amount by (CPI-U 2015 / CPI-U of that year); CPI-U is the BLS annual average of FRED CPIAUCSL, rebased to 2015=100. Rial and toman series for Iran, when a real series is offered, use the Iranian CPI in data/processed/deflators_annual.json, base 2015. A real series is not a substitute for the nominal series.",
+  "units": ""
 }

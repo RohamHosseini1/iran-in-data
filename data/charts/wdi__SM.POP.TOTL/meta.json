@@ -3,23 +3,23 @@
   "title": "International migrant stock (% of population)",
   "category": "Migration",
   "sources": "wdi",
-  "n_rows": 88,
+  "n_rows": 176,
   "year_range": [
     "1990",
     "2024"
   ],
   "countries": [
     "ARG",
-    "ESP",
     "IRN",
-    "IRQ",
     "ITA",
     "KOR",
     "RUS",
     "SAU",
+    "ESP",
     "TUR",
     "USA",
-    "VEN"
+    "VEN",
+    "IRQ"
   ],
   "citations": [
     {
@@ -30,5 +30,11 @@
     }
   ],
   "category_fa": "مهاجرت",
-  "title_fa": "موجودی مهاجران بین‌المللی (درصد از جمعیت)"
+  "title_fa": "موجودی مهاجران بین‌المللی (درصد از جمعیت)",
+  "last_updated": "2024",
+  "data_sha256": "bc27cbefb00f79479e1d871374a103abadb1a2481b461c3d47f4a13d7b0edbe6",
+  "update_cadence": "quarterly",
+  "source": "wdi",
+  "method": "Nominal figures are the source figures. Constant 2015 US$ (World Bank) is local prices converted at the 2015 exchange rate. US$ adjusted with US CPI-U, base 2015, multiplies a nominal dollar amount by (CPI-U 2015 / CPI-U of that year); CPI-U is the BLS annual average of FRED CPIAUCSL, rebased to 2015=100. Rial and toman series for Iran, when a real series is offered, use the Iranian CPI in data/processed/deflators_annual.json, base 2015. A real series is not a substitute for the nominal series.",
+  "units": ""
 }

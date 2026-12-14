@@ -20,5 +20,11 @@
     }
   ],
   "category_fa": "مقایسه‌ای: ارز و نرخ‌های آرژانتین",
-  "title_fa": "نرخ سود سپرده بانکی بخش خصوصی BADLAR در آرژانتین، روزانه"
+  "title_fa": "نرخ سود سپرده بانکی بخش خصوصی BADLAR در آرژانتین، روزانه",
+  "last_updated": "2026-07-07",
+  "data_sha256": "e30ed59e84bf3d7192a1ede74cf9f4b856e83066cabec1d6f7a0fb9ea15fb474",
+  "update_cadence": "as published",
+  "source": "bcra-argentina",
+  "method": "Nominal figures are the source figures. Constant 2015 US$ (World Bank) is local prices converted at the 2015 exchange rate. US$ adjusted with US CPI-U, base 2015, multiplies a nominal dollar amount by (CPI-U 2015 / CPI-U of that year); CPI-U is the BLS annual average of FRED CPIAUCSL, rebased to 2015=100. Rial and toman series for Iran, when a real series is offered, use the Iranian CPI in data/processed/deflators_annual.json, base 2015. A real series is not a substitute for the nominal series.",
+  "units": "BADLAR private-bank deposit interest rate, percent"
 }

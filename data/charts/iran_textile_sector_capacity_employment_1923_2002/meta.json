@@ -20,5 +20,11 @@
     }
   ],
   "category_fa": "صنعت / نساجی",
-  "title_fa": "ظرفیت، اشتغال و تولید پنبه در بخش نساجی"
+  "title_fa": "ظرفیت، اشتغال و تولید پنبه در بخش نساجی",
+  "last_updated": "2002",
+  "data_sha256": "688d1770b8dd037b758afa7adee457f1a1e6b3d8de696f798d3b42b988b04742",
+  "update_cadence": "as published",
+  "source": "iran-textile-industry:pahlavi-era-textile-sector-overview",
+  "method": "Nominal figures are the source figures. Constant 2015 US$ (World Bank) is local prices converted at the 2015 exchange rate. US$ adjusted with US CPI-U, base 2015, multiplies a nominal dollar amount by (CPI-U 2015 / CPI-U of that year); CPI-U is the BLS annual average of FRED CPIAUCSL, rebased to 2015=100. Rial and toman series for Iran, when a real series is offered, use the Iranian CPI in data/processed/deflators_annual.json, base 2015. A real series is not a substitute for the nominal series.",
+  "units": "factories; mills (cumulative, minimum); workers; mills; companies; percent"
 }

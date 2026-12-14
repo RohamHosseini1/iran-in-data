@@ -30,5 +30,11 @@
     }
   ],
   "category_fa": "هزینه‌های نظامی",
-  "title_fa": "نیروهای مسلح (درصد از کل نیروی کار)"
+  "title_fa": "نیروهای مسلح (درصد از کل نیروی کار)",
+  "last_updated": "2020",
+  "data_sha256": "e1859cd07bc2a9b76df32776e87d7f77f36395a6956bdb2ae3913bc267fcbcb4",
+  "update_cadence": "quarterly",
+  "source": "wdi",
+  "method": "Nominal figures are the source figures. Constant 2015 US$ (World Bank) is local prices converted at the 2015 exchange rate. US$ adjusted with US CPI-U, base 2015, multiplies a nominal dollar amount by (CPI-U 2015 / CPI-U of that year); CPI-U is the BLS annual average of FRED CPIAUCSL, rebased to 2015=100. Rial and toman series for Iran, when a real series is offered, use the Iranian CPI in data/processed/deflators_annual.json, base 2015. A real series is not a substitute for the nominal series.",
+  "units": ""
 }

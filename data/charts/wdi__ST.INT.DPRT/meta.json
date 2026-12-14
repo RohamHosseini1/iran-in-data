@@ -1,0 +1,41 @@
+{
+  "chart_id": "wdi__ST.INT.DPRT",
+  "title": "International tourism, number of departures",
+  "title_fa": "گردشگری بین‌المللی، تعداد خروجی‌ها",
+  "category": "Tourism & Trade Services",
+  "category_fa": "گردشگری و خدمات تجاری",
+  "sources": "wdi",
+  "n_rows": 203,
+  "year_range": [
+    "1995",
+    "2020"
+  ],
+  "countries": [
+    "ARG",
+    "IRN",
+    "ITA",
+    "KOR",
+    "RUS",
+    "SAU",
+    "ESP",
+    "TUR",
+    "USA",
+    "VEN"
+  ],
+  "citations": [
+    {
+      "source_org": "World Bank, World Development Indicators",
+      "source_url": "https://data.worldbank.org/indicator/ST.INT.DPRT",
+      "access_date": "2026-07-13",
+      "time_range": ""
+    }
+  ],
+  "split_from": "wdi__ST.INT",
+  "split_reason": "Split from wdi__ST.INT: a different indicator (ST.INT.DPRT).",
+  "last_updated": "2020",
+  "data_sha256": "e8493f0f0dd5109834bff2441b1272d8bd9c44a34bde670a127adbeedbb774ad",
+  "update_cadence": "quarterly",
+  "source": "wdi",
+  "method": "Nominal figures are the source figures. Constant 2015 US$ (World Bank) is local prices converted at the 2015 exchange rate. US$ adjusted with US CPI-U, base 2015, multiplies a nominal dollar amount by (CPI-U 2015 / CPI-U of that year); CPI-U is the BLS annual average of FRED CPIAUCSL, rebased to 2015=100. Rial and toman series for Iran, when a real series is offered, use the Iranian CPI in data/processed/deflators_annual.json, base 2015. A real series is not a substitute for the nominal series.",
+  "units": ""
+}

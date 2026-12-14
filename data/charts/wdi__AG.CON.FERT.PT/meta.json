@@ -30,5 +30,11 @@
     }
   ],
   "category_fa": "کشاورزی و توسعه روستایی",
-  "title_fa": "مصرف کود شیمیایی (درصد از تولید کود)"
+  "title_fa": "مصرف کود شیمیایی (درصد از تولید کود)",
+  "last_updated": "2023",
+  "data_sha256": "c58fe1bccc39a1a8b967dcaac76ebed586673a075fe0a6c74c30687f75717795",
+  "update_cadence": "quarterly",
+  "source": "wdi",
+  "method": "Nominal figures are the source figures. Constant 2015 US$ (World Bank) is local prices converted at the 2015 exchange rate. US$ adjusted with US CPI-U, base 2015, multiplies a nominal dollar amount by (CPI-U 2015 / CPI-U of that year); CPI-U is the BLS annual average of FRED CPIAUCSL, rebased to 2015=100. Rial and toman series for Iran, when a real series is offered, use the Iranian CPI in data/processed/deflators_annual.json, base 2015. A real series is not a substitute for the nominal series.",
+  "units": ""
 }

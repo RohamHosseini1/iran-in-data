@@ -1,3 +1,4 @@
+import { cropYear } from "@/lib/charts/period";
 import type { DataRow } from "./types";
 
 /**
@@ -33,6 +34,7 @@ export interface ChartPayload {
  * disagrees with the row's Gregorian year, e.g. Jalali-labelled periods).
  */
 function parsePeriodMs(label: string, rowYear: number): number | null {
+  if (cropYear(label) != null) return null;
   const s = label.trim();
   let m = s.match(/^(\d{4})[/\-.](\d{1,2})(?:[/\-.](\d{1,2}))?$/);
   let y: number, mo: number, d: number;

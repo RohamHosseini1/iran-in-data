@@ -20,5 +20,11 @@
     }
   ],
   "category_fa": "مقایسه‌ای: تولید معدن و مواد معدنی",
-  "title_fa": "تولید مواد معدنی ترکیه، کالاهای عمده (سالنامه معدنی USGS)"
+  "title_fa": "تولید مواد معدنی ترکیه، کالاهای عمده (سالنامه معدنی USGS)",
+  "last_updated": "2022",
+  "data_sha256": "a80c66a95c68ff65df07a2d5c7119560d1b792fdcd91eff2ad1154d4ca42e412",
+  "update_cadence": "as published",
+  "source": "usgs-minerals-yearbook",
+  "method": "Nominal figures are the source figures. Constant 2015 US$ (World Bank) is local prices converted at the 2015 exchange rate. US$ adjusted with US CPI-U, base 2015, multiplies a nominal dollar amount by (CPI-U 2015 / CPI-U of that year); CPI-U is the BLS annual average of FRED CPIAUCSL, rebased to 2015=100. Rial and toman series for Iran, when a real series is offered, use the Iranian CPI in data/processed/deflators_annual.json, base 2015. A real series is not a substitute for the nominal series.",
+  "units": "metric tons, gross weight; thousand metric tons; kilograms; million cubic meters; thousand 42-gallon barrels"
 }

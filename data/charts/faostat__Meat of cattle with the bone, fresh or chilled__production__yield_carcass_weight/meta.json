@@ -30,5 +30,11 @@
     }
   ],
   "category_fa": "تولید کشاورزی",
-  "title_fa": "وزن لاشه گوشت گاو با استخوان، تازه یا سردکرده (کیلوگرم بر رأس)"
+  "title_fa": "وزن لاشه گوشت گاو با استخوان، تازه یا سردکرده (کیلوگرم بر رأس)",
+  "last_updated": "2024",
+  "data_sha256": "c0b65b1db8cdf9c24d66ba3aec842a5b95a4d6b4e6b538a43d9974751f0431f4",
+  "update_cadence": "annually",
+  "source": "faostat-qcl",
+  "method": "Nominal figures are the source figures. Constant 2015 US$ (World Bank) is local prices converted at the 2015 exchange rate. US$ adjusted with US CPI-U, base 2015, multiplies a nominal dollar amount by (CPI-U 2015 / CPI-U of that year); CPI-U is the BLS annual average of FRED CPIAUCSL, rebased to 2015=100. Rial and toman series for Iran, when a real series is offered, use the Iranian CPI in data/processed/deflators_annual.json, base 2015. A real series is not a substitute for the nominal series.",
+  "units": "kg/An; t; An"
 }

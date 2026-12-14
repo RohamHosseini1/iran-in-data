@@ -89,20 +89,28 @@ BROWSER_HEADERS = {
 # ---------------------------------------------------------------- secrets
 
 def load_keys():
-    """Read API keys from the gitignored secrets file. Never logged, never written out."""
-    if not os.path.exists(SECRETS):
-        sys.exit(f"ERROR: {SECRETS} not found. Cannot run without API keys.")
-    keys = {}
-    with open(SECRETS, encoding="utf-8") as f:
-        for line in f:
-            line = line.strip()
-            if not line or line.startswith("#") or "=" not in line:
-                continue
-            k, v = line.split("=", 1)
-            keys[k.strip()] = v.strip().strip('"').strip("'")
-    missing = [k for k in ("BRSAPI_KEY", "NAVASAN_KEY") if not keys.get(k)]
-    if missing:
-        sys.exit(f"ERROR: missing key(s) in {SECRETS}: {', '.join(missing)}")
+    """Read API keys from the environment, then the gitignored secrets file.
+
+    A missing key does not abort the run. The caller skips that source and
+    logs it. Keys are never printed.
+    """
+    keys = {
+        "NAVASAN_KEY": os.environ.get("NAVASAN_KEY", ""),
+        "BRSAPI_KEY": os.environ.get("BRSAPI_KEY", ""),
+    }
+    if os.path.exists(SECRETS):
+        with open(SECRETS, encoding="utf-8") as f:
+            for line in f:
+                line = line.strip()
+                if not line or line.startswith("#") or "=" not in line:
+                    continue
+                k, v = line.split("=", 1)
+                k = k.strip()
+                if k in keys and not keys[k]:
+                    keys[k] = v.strip().strip('"').strip("'")
+    for name in ("NAVASAN_KEY", "BRSAPI_KEY"):
+        if not keys.get(name):
+            print(f"SKIP: {name} is not set. That source will not be collected.")
     return keys
 
 
@@ -373,22 +381,28 @@ def main():
 
     usd, bahar, emami, commodities = [], [], [], []
 
-    try:
-        n_usd, n_bahar, n_emami = collect_navasan(keys["NAVASAN_KEY"])
-        usd += n_usd
-        bahar += n_bahar
-        emami += n_emami
-    except Exception as e:
-        print(f"  WARN: navasan collection failed ({e}); continuing with other sources")
+    if keys.get("NAVASAN_KEY"):
+        try:
+            n_usd, n_bahar, n_emami = collect_navasan(keys["NAVASAN_KEY"])
+            usd += n_usd
+            bahar += n_bahar
+            emami += n_emami
+        except Exception as e:
+            print(f"  WARN: navasan collection failed ({e}); continuing with other sources")
+    else:
+        print("SKIP: Navasan job skipped, NAVASAN_KEY is missing.")
 
-    try:
-        b_usd, b_bahar, b_emami, b_com = collect_brsapi(keys["BRSAPI_KEY"])
-        usd += b_usd
-        bahar += b_bahar
-        emami += b_emami
-        commodities += b_com
-    except Exception as e:
-        print(f"  WARN: brsapi collection failed ({e}); continuing with other sources")
+    if keys.get("BRSAPI_KEY"):
+        try:
+            b_usd, b_bahar, b_emami, b_com = collect_brsapi(keys["BRSAPI_KEY"])
+            usd += b_usd
+            bahar += b_bahar
+            emami += b_emami
+            commodities += b_com
+        except Exception as e:
+            print(f"  WARN: brsapi collection failed ({e}); continuing with other sources")
+    else:
+        print("SKIP: BrsAPI job skipped, BRSAPI_KEY is missing.")
 
     usd += collect_cbi()
 

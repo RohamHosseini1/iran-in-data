@@ -101,7 +101,9 @@ def main():
                 cits.append(CITATION)
             meta["citations"] = cits
             meta["n_rows"] = len(rows)
-            json.dump(meta, open(mp, "w", encoding="utf-8"), ensure_ascii=False, indent=2)
+            with open(mp, "w", encoding="utf-8") as f:
+                json.dump(meta, f, ensure_ascii=False, indent=2)
+                f.write("\n")
 
         for r in regrows:
             if r["chart_id"] == cid:

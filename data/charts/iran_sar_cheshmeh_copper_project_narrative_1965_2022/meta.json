@@ -28,5 +28,11 @@
     }
   ],
   "category_fa": "تولید معدن و مواد معدنی",
-  "title_fa": "روند توسعه و تولید طرح مس سرچشمه در دوران معاصر"
+  "title_fa": "روند توسعه و تولید طرح مس سرچشمه در دوران معاصر",
+  "last_updated": "2021/22 (monthly bulletin, exact month not captured)",
+  "data_sha256": "a9e22221480b067bc91b1bcb04c0316fedce64b045d204191b5501018cef1bb0",
+  "update_cadence": "as published",
+  "source": "usgs-minerals-yearbook (narrative) + imidro-iran (modern production)",
+  "method": "Nominal figures are the source figures. Constant 2015 US$ (World Bank) is local prices converted at the 2015 exchange rate. US$ adjusted with US CPI-U, base 2015, multiplies a nominal dollar amount by (CPI-U 2015 / CPI-U of that year); CPI-U is the BLS annual average of FRED CPIAUCSL, rebased to 2015=100. Rial and toman series for Iran, when a real series is offered, use the Iranian CPI in data/processed/deflators_annual.json, base 2015. A real series is not a substitute for the nominal series.",
+  "units": "tons; percent"
 }
