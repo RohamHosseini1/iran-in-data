@@ -4,13 +4,6 @@ on:
   push:
     branches:
       - main
-  workflow_call:
-    inputs:
-      ref:
-        description: Git ref to build. Empty means the commit that triggered this run.
-        required: false
-        type: string
-        default: ""
 
 # A later push should replace an upload that has not finished. Pages
 # publishes a deployment only after the upload completes.
@@ -24,5 +17,5 @@ jobs:
     uses: ./.github/workflows/deploy-pages.yml
     secrets: inherit
     with:
-      ref: ${{ inputs.ref != '' && inputs.ref || github.sha }}
+      ref: ${{ github.sha }}
       pages_branch: main
