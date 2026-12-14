@@ -3,10 +3,10 @@
   "title": "External debt stocks (% of GNI)",
   "category": "External Debt",
   "sources": "wdi",
-  "n_rows": 196,
+  "n_rows": 200,
   "year_range": [
     "1970",
-    "2024"
+    "2025"
   ],
   "countries": [
     "ARG",
@@ -25,8 +25,8 @@
   ],
   "category_fa": "بدهی خارجی",
   "title_fa": "ذخیره بدهی خارجی (درصد از تولید ناخالص ملی)",
-  "last_updated": "2024",
-  "data_sha256": "9fd3fd0ed1682f9a1676c6a2a140317ef9c938686ac083e10923a8416d4dd0c5",
+  "last_updated": "2025",
+  "data_sha256": "ef08a0147d2184b3c7b237f66c2078ded96b5b624eec0697eef33be583e68b7e",
   "update_cadence": "quarterly",
   "source": "wdi",
   "method": "Nominal figures are the source figures. Constant 2015 US$ (World Bank) is local prices converted at the 2015 exchange rate. US$ adjusted with US CPI-U, base 2015, multiplies a nominal dollar amount by (CPI-U 2015 / CPI-U of that year); CPI-U is the BLS annual average of FRED CPIAUCSL, rebased to 2015=100. Rial and toman series for Iran, when a real series is offered, use the Iranian CPI in data/processed/deflators_annual.json, base 2015. A real series is not a substitute for the nominal series.",

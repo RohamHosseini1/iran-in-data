@@ -3,7 +3,7 @@
   "title": "Foreign direct investment, net",
   "category": "Balance of Payments (Net)",
   "sources": "wdi",
-  "n_rows": 910,
+  "n_rows": 912,
   "year_range": [
     "1970",
     "2025"
@@ -38,7 +38,7 @@
   "category_fa": "تراز پرداخت‌ها (خالص)",
   "title_fa": "خالص سرمایه‌گذاری مستقیم خارجی",
   "last_updated": "2025",
-  "data_sha256": "843f5cbc2129f8b37278be8901525221850b3b93c5f39064765b55d831c6a596",
+  "data_sha256": "fd2e89dd9e1c78a2801fc4c06f7539ee96fd442432971c3507682ab25e0df6ff",
   "update_cadence": "quarterly",
   "source": "wdi",
   "method": "Nominal figures are the source figures. Constant 2015 US$ (World Bank) is local prices converted at the 2015 exchange rate. US$ adjusted with US CPI-U, base 2015, multiplies a nominal dollar amount by (CPI-U 2015 / CPI-U of that year); CPI-U is the BLS annual average of FRED CPIAUCSL, rebased to 2015=100. Rial and toman series for Iran, when a real series is offered, use the Iranian CPI in data/processed/deflators_annual.json, base 2015. A real series is not a substitute for the nominal series.",

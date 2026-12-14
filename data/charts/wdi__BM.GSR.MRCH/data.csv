@@ -46,7 +46,7 @@ ARG,Argentina,2019,46928338266.5098,,BM.GSR.MRCH.CD,"Goods imports (BoP, current
 ARG,Argentina,2020,40314811521.68987,,BM.GSR.MRCH.CD,"Goods imports (BoP, current US$)",wdi,false
 ARG,Argentina,2021,59291110550.4198,,BM.GSR.MRCH.CD,"Goods imports (BoP, current US$)",wdi,false
 ARG,Argentina,2022,76354624126.2001,,BM.GSR.MRCH.CD,"Goods imports (BoP, current US$)",wdi,false
-ARG,Argentina,2023,69858757886.3803,,BM.GSR.MRCH.CD,"Goods imports (BoP, current US$)",wdi,false
+ARG,Argentina,2023,69849121546.2,,BM.GSR.MRCH.CD,"Goods imports (BoP, current US$)",wdi,false
 ARG,Argentina,2024,57355705332.6901,,BM.GSR.MRCH.CD,"Goods imports (BoP, current US$)",wdi,false
 ARG,Argentina,2025,71792647800.5601,,BM.GSR.MRCH.CD,"Goods imports (BoP, current US$)",wdi,false
 IRN,Iran,1976,13860000000,,BM.GSR.MRCH.CD,"Goods imports (BoP, current US$)",wdi,false
@@ -211,7 +211,7 @@ RUS,Russia,2021,301046910000,,BM.GSR.MRCH.CD,"Goods imports (BoP, current US$)",
 RUS,Russia,2022,276509880767.4119,,BM.GSR.MRCH.CD,"Goods imports (BoP, current US$)",wdi,false
 RUS,Russia,2023,303086390000,,BM.GSR.MRCH.CD,"Goods imports (BoP, current US$)",wdi,false
 RUS,Russia,2024,301548110000,,BM.GSR.MRCH.CD,"Goods imports (BoP, current US$)",wdi,false
-RUS,Russia,2025,304975400000,,BM.GSR.MRCH.CD,"Goods imports (BoP, current US$)",wdi,false
+RUS,Russia,2025,306354380000,,BM.GSR.MRCH.CD,"Goods imports (BoP, current US$)",wdi,false
 SAU,Saudi Arabia,1971,804577056.0305831,,BM.GSR.MRCH.CD,"Goods imports (BoP, current US$)",wdi,false
 SAU,Saudi Arabia,1972,1196693688.0526,,BM.GSR.MRCH.CD,"Goods imports (BoP, current US$)",wdi,false
 SAU,Saudi Arabia,1973,1853456082.039567,,BM.GSR.MRCH.CD,"Goods imports (BoP, current US$)",wdi,false
@@ -358,17 +358,17 @@ TUR,Turkey,2010,177317000000,,BM.GSR.MRCH.CD,"Goods imports (BoP, current US$)",
 TUR,Turkey,2011,231552000000,,BM.GSR.MRCH.CD,"Goods imports (BoP, current US$)",wdi,false
 TUR,Turkey,2012,227315000000,,BM.GSR.MRCH.CD,"Goods imports (BoP, current US$)",wdi,false
 TUR,Turkey,2013,249282000000,,BM.GSR.MRCH.CD,"Goods imports (BoP, current US$)",wdi,false
-TUR,Turkey,2014,239865000000,,BM.GSR.MRCH.CD,"Goods imports (BoP, current US$)",wdi,false
-TUR,Turkey,2015,203874000000,,BM.GSR.MRCH.CD,"Goods imports (BoP, current US$)",wdi,false
+TUR,Turkey,2014,239866000000,,BM.GSR.MRCH.CD,"Goods imports (BoP, current US$)",wdi,false
+TUR,Turkey,2015,203872000000,,BM.GSR.MRCH.CD,"Goods imports (BoP, current US$)",wdi,false
 TUR,Turkey,2016,192568000000,,BM.GSR.MRCH.CD,"Goods imports (BoP, current US$)",wdi,false
 TUR,Turkey,2017,227789000000,,BM.GSR.MRCH.CD,"Goods imports (BoP, current US$)",wdi,false
-TUR,Turkey,2018,219635000000,,BM.GSR.MRCH.CD,"Goods imports (BoP, current US$)",wdi,false
-TUR,Turkey,2019,198981000000,,BM.GSR.MRCH.CD,"Goods imports (BoP, current US$)",wdi,false
-TUR,Turkey,2020,206252000000,,BM.GSR.MRCH.CD,"Goods imports (BoP, current US$)",wdi,false
-TUR,Turkey,2021,253994000000,,BM.GSR.MRCH.CD,"Goods imports (BoP, current US$)",wdi,false
-TUR,Turkey,2022,342938000000,,BM.GSR.MRCH.CD,"Goods imports (BoP, current US$)",wdi,false
-TUR,Turkey,2023,337279000000,,BM.GSR.MRCH.CD,"Goods imports (BoP, current US$)",wdi,false
-TUR,Turkey,2024,313437000000,,BM.GSR.MRCH.CD,"Goods imports (BoP, current US$)",wdi,false
+TUR,Turkey,2018,219636000000,,BM.GSR.MRCH.CD,"Goods imports (BoP, current US$)",wdi,false
+TUR,Turkey,2019,198982000000,,BM.GSR.MRCH.CD,"Goods imports (BoP, current US$)",wdi,false
+TUR,Turkey,2020,206254000000,,BM.GSR.MRCH.CD,"Goods imports (BoP, current US$)",wdi,false
+TUR,Turkey,2021,253992000000,,BM.GSR.MRCH.CD,"Goods imports (BoP, current US$)",wdi,false
+TUR,Turkey,2022,342937000000,,BM.GSR.MRCH.CD,"Goods imports (BoP, current US$)",wdi,false
+TUR,Turkey,2023,337273000000,,BM.GSR.MRCH.CD,"Goods imports (BoP, current US$)",wdi,false
+TUR,Turkey,2024,313440000000,,BM.GSR.MRCH.CD,"Goods imports (BoP, current US$)",wdi,false
 USA,United States,1970,39860000000,,BM.GSR.MRCH.CD,"Goods imports (BoP, current US$)",wdi,false
 USA,United States,1971,45580000000,,BM.GSR.MRCH.CD,"Goods imports (BoP, current US$)",wdi,false
 USA,United States,1972,55800000000,,BM.GSR.MRCH.CD,"Goods imports (BoP, current US$)",wdi,false
@@ -422,9 +422,9 @@ USA,United States,2019,2512358000000,,BM.GSR.MRCH.CD,"Goods imports (BoP, curren
 USA,United States,2020,2346728000000,,BM.GSR.MRCH.CD,"Goods imports (BoP, current US$)",wdi,false
 USA,United States,2021,2849041000000,,BM.GSR.MRCH.CD,"Goods imports (BoP, current US$)",wdi,false
 USA,United States,2022,3270141000000,,BM.GSR.MRCH.CD,"Goods imports (BoP, current US$)",wdi,false
-USA,United States,2023,3104951000000,,BM.GSR.MRCH.CD,"Goods imports (BoP, current US$)",wdi,false
-USA,United States,2024,3295181000000,,BM.GSR.MRCH.CD,"Goods imports (BoP, current US$)",wdi,false
-USA,United States,2025,3438331000000,,BM.GSR.MRCH.CD,"Goods imports (BoP, current US$)",wdi,false
+USA,United States,2023,3.104719e+12,,BM.GSR.MRCH.CD,"Goods imports (BoP, current US$)",wdi,false
+USA,United States,2024,3.292517e+12,,BM.GSR.MRCH.CD,"Goods imports (BoP, current US$)",wdi,false
+USA,United States,2025,3.451541e+12,,BM.GSR.MRCH.CD,"Goods imports (BoP, current US$)",wdi,false
 VEN,Venezuela,1970,1713000000,,BM.GSR.MRCH.CD,"Goods imports (BoP, current US$)",wdi,false
 VEN,Venezuela,1971,1896000000,,BM.GSR.MRCH.CD,"Goods imports (BoP, current US$)",wdi,false
 VEN,Venezuela,1972,2222000000,,BM.GSR.MRCH.CD,"Goods imports (BoP, current US$)",wdi,false
@@ -465,13 +465,13 @@ VEN,Venezuela,2006,33547000000,,BM.GSR.MRCH.CD,"Goods imports (BoP, current US$)
 VEN,Venezuela,2007,47368000000,,BM.GSR.MRCH.CD,"Goods imports (BoP, current US$)",wdi,false
 VEN,Venezuela,2008,51169000000,,BM.GSR.MRCH.CD,"Goods imports (BoP, current US$)",wdi,false
 VEN,Venezuela,2009,41584000000,,BM.GSR.MRCH.CD,"Goods imports (BoP, current US$)",wdi,false
-VEN,Venezuela,2010,41702000000,,BM.GSR.MRCH.CD,"Goods imports (BoP, current US$)",wdi,false
-VEN,Venezuela,2011,52543000000,,BM.GSR.MRCH.CD,"Goods imports (BoP, current US$)",wdi,false
-VEN,Venezuela,2012,65917000000,,BM.GSR.MRCH.CD,"Goods imports (BoP, current US$)",wdi,false
+VEN,Venezuela,2010,41742000000,,BM.GSR.MRCH.CD,"Goods imports (BoP, current US$)",wdi,false
+VEN,Venezuela,2011,52609000000,,BM.GSR.MRCH.CD,"Goods imports (BoP, current US$)",wdi,false
+VEN,Venezuela,2012,65910000000,,BM.GSR.MRCH.CD,"Goods imports (BoP, current US$)",wdi,false
 VEN,Venezuela,2013,57151000000,,BM.GSR.MRCH.CD,"Goods imports (BoP, current US$)",wdi,false
-VEN,Venezuela,2014,47223000000,,BM.GSR.MRCH.CD,"Goods imports (BoP, current US$)",wdi,false
-VEN,Venezuela,2015,33276000000,,BM.GSR.MRCH.CD,"Goods imports (BoP, current US$)",wdi,false
-VEN,Venezuela,2016,16338000000,,BM.GSR.MRCH.CD,"Goods imports (BoP, current US$)",wdi,false
+VEN,Venezuela,2014,47011000000,,BM.GSR.MRCH.CD,"Goods imports (BoP, current US$)",wdi,false
+VEN,Venezuela,2015,33298000000,,BM.GSR.MRCH.CD,"Goods imports (BoP, current US$)",wdi,false
+VEN,Venezuela,2016,16323000000,,BM.GSR.MRCH.CD,"Goods imports (BoP, current US$)",wdi,false
 ARG,Argentina,1976,11073601645.1621,constant 2015 US$ (computed),BM.GSR.MRCH.COMPUTED_REAL_2015USD,"Goods imports (BoP, current US$) (computed real, 2015 US$)",wdi,true
 ARG,Argentina,1977,16050824537.1903,constant 2015 US$ (computed),BM.GSR.MRCH.COMPUTED_REAL_2015USD,"Goods imports (BoP, current US$) (computed real, 2015 US$)",wdi,true
 ARG,Argentina,1978,10441815780.7366,constant 2015 US$ (computed),BM.GSR.MRCH.COMPUTED_REAL_2015USD,"Goods imports (BoP, current US$) (computed real, 2015 US$)",wdi,true
@@ -949,3 +949,14 @@ IRQ,Iraq,2021,34721100000,,BM.GSR.MRCH.CD,"Goods imports (BoP, current US$)",wdi
 IRQ,Iraq,2022,46914800000,,BM.GSR.MRCH.CD,"Goods imports (BoP, current US$)",wdi,
 IRQ,Iraq,2023,55952500000,,BM.GSR.MRCH.CD,"Goods imports (BoP, current US$)",wdi,
 IRQ,Iraq,2024,74298500000,,BM.GSR.MRCH.CD,"Goods imports (BoP, current US$)",wdi,
+TUR,Turkey,2025,340531000000,,BM.GSR.MRCH.CD,"Goods imports (BoP, current US$)",wdi,false
+VEN,Venezuela,2025,17446000000,,BM.GSR.MRCH.CD,"Goods imports (BoP, current US$)",wdi,false
+VEN,Venezuela,2024,17070000000,,BM.GSR.MRCH.CD,"Goods imports (BoP, current US$)",wdi,false
+VEN,Venezuela,2023,12998000000,,BM.GSR.MRCH.CD,"Goods imports (BoP, current US$)",wdi,false
+VEN,Venezuela,2022,12693000000,,BM.GSR.MRCH.CD,"Goods imports (BoP, current US$)",wdi,false
+VEN,Venezuela,2021,11469000000,,BM.GSR.MRCH.CD,"Goods imports (BoP, current US$)",wdi,false
+VEN,Venezuela,2020,11392000000,,BM.GSR.MRCH.CD,"Goods imports (BoP, current US$)",wdi,false
+VEN,Venezuela,2019,9873000000,,BM.GSR.MRCH.CD,"Goods imports (BoP, current US$)",wdi,false
+VEN,Venezuela,2018,12875000000,,BM.GSR.MRCH.CD,"Goods imports (BoP, current US$)",wdi,false
+VEN,Venezuela,2017,13886000000,,BM.GSR.MRCH.CD,"Goods imports (BoP, current US$)",wdi,false
+IRQ,Iraq,2025,71456930000,,BM.GSR.MRCH.CD,"Goods imports (BoP, current US$)",wdi,

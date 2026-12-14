@@ -31,7 +31,7 @@
   "category_fa": "مالیه دولت",
   "title_fa": "درآمد، به استثنای کمک‌های بلاعوض (درصد از تولید ناخالص داخلی)",
   "last_updated": "2024",
-  "data_sha256": "7c2fb930855258d4d60e834e5367d595460e3ec87e40e39646d3c5a66eb11de3",
+  "data_sha256": "b862184622125d8c22d6b3c675e60f207512d68fe97cf6029614a59af754991c",
   "update_cadence": "quarterly",
   "source": "wdi",
   "method": "Nominal figures are the source figures. Constant 2015 US$ (World Bank) is local prices converted at the 2015 exchange rate. US$ adjusted with US CPI-U, base 2015, multiplies a nominal dollar amount by (CPI-U 2015 / CPI-U of that year); CPI-U is the BLS annual average of FRED CPIAUCSL, rebased to 2015=100. Rial and toman series for Iran, when a real series is offered, use the Iranian CPI in data/processed/deflators_annual.json, base 2015. A real series is not a substitute for the nominal series.",

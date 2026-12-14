@@ -3,7 +3,7 @@
   "title": "Fossil fuel energy consumption (% of total)",
   "category": "Energy",
   "sources": "wdi",
-  "n_rows": 366,
+  "n_rows": 385,
   "year_range": [
     "1990",
     "2024"
@@ -32,7 +32,7 @@
   "category_fa": "انرژی",
   "title_fa": "مصرف انرژی سوخت‌های فسیلی (درصد از کل)",
   "last_updated": "2024",
-  "data_sha256": "5385ba922dd3459b8a55a40403f3e0d30343a6efaf6ef8b8af632f4887519f32",
+  "data_sha256": "24e929f9811c814ec72c6fb0dbb9828f6ba17c3a41b6aee5f71c490ecfc2dd88",
   "update_cadence": "quarterly",
   "source": "wdi",
   "method": "Nominal figures are the source figures. Constant 2015 US$ (World Bank) is local prices converted at the 2015 exchange rate. US$ adjusted with US CPI-U, base 2015, multiplies a nominal dollar amount by (CPI-U 2015 / CPI-U of that year); CPI-U is the BLS annual average of FRED CPIAUCSL, rebased to 2015=100. Rial and toman series for Iran, when a real series is offered, use the Iranian CPI in data/processed/deflators_annual.json, base 2015. A real series is not a substitute for the nominal series.",

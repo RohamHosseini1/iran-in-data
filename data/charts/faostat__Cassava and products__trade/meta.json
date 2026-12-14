@@ -3,10 +3,10 @@
   "title": "Cassava and products, Imports and Exports",
   "category": "Agriculture Trade",
   "sources": "faostat-fbs+fbsh",
-  "n_rows": 851,
+  "n_rows": 881,
   "year_range": [
     "1961",
-    "2023"
+    "2024"
   ],
   "countries": [
     "ARG",
@@ -37,8 +37,8 @@
   ],
   "category_fa": "تجارت کشاورزی",
   "title_fa": "صادرات و واردات کاساوا و فرآورده‌های آن",
-  "last_updated": "2023",
-  "data_sha256": "48475e644e1292f48639693426afff20c2dcd5f6f8b12d0f4ae697204c2208f8",
+  "last_updated": "2024",
+  "data_sha256": "3cfd203316938c8f59836c5e1cc4b8be7037bdbe940e93805fa453a708936359",
   "update_cadence": "annually",
   "source": "faostat-fbs+fbsh",
   "method": "Nominal figures are the source figures. Constant 2015 US$ (World Bank) is local prices converted at the 2015 exchange rate. US$ adjusted with US CPI-U, base 2015, multiplies a nominal dollar amount by (CPI-U 2015 / CPI-U of that year); CPI-U is the BLS annual average of FRED CPIAUCSL, rebased to 2015=100. Rial and toman series for Iran, when a real series is offered, use the Iranian CPI in data/processed/deflators_annual.json, base 2015. A real series is not a substitute for the nominal series.",

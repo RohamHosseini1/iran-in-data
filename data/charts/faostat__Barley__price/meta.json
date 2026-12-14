@@ -3,7 +3,7 @@
   "title": "Barley, Producer Price",
   "category": "Agriculture Prices",
   "sources": "faostat-pp+pa",
-  "n_rows": 1921,
+  "n_rows": 2047,
   "year_range": [
     "1966",
     "2025"
@@ -37,7 +37,7 @@
   "category_fa": "قیمت‌های کشاورزی",
   "title_fa": "قیمت تولیدکننده جو",
   "last_updated": "2025",
-  "data_sha256": "9b27019f5a9094f94e556fecda1c87316a56b5bd82f4ddd46e166cf25ecfe59c",
+  "data_sha256": "e65d94caba774d0a54b91bc3d60f127c5fd437d9743b69ce5ef2e78c287b6124",
   "update_cadence": "annually",
   "source": "faostat-pp+pa",
   "method": "Nominal figures are the source figures. Constant 2015 US$ (World Bank) is local prices converted at the 2015 exchange rate. US$ adjusted with US CPI-U, base 2015, multiplies a nominal dollar amount by (CPI-U 2015 / CPI-U of that year); CPI-U is the BLS annual average of FRED CPIAUCSL, rebased to 2015=100. Rial and toman series for Iran, when a real series is offered, use the Iranian CPI in data/processed/deflators_annual.json, base 2015. A real series is not a substitute for the nominal series.",

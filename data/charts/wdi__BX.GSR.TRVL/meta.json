@@ -3,7 +3,7 @@
   "title": "Travel services (% of service exports, BoP)",
   "category": "Balance of Payments (Receipts)",
   "sources": "wdi",
-  "n_rows": 470,
+  "n_rows": 481,
   "year_range": [
     "1970",
     "2025"
@@ -32,7 +32,7 @@
   "category_fa": "تراز پرداخت‌ها (دریافت‌ها)",
   "title_fa": "خدمات مسافرتی (درصد از صادرات خدمات، موازنه پرداخت‌ها)",
   "last_updated": "2025",
-  "data_sha256": "17e09b43f202949973b5a1083aba618414c9628efdd889e7679c8aff381ec02c",
+  "data_sha256": "0f8668f6df2e70781f4569c7b92ebece1a2a3de67b0a54e804661650cf74cf3f",
   "update_cadence": "quarterly",
   "source": "wdi",
   "method": "Nominal figures are the source figures. Constant 2015 US$ (World Bank) is local prices converted at the 2015 exchange rate. US$ adjusted with US CPI-U, base 2015, multiplies a nominal dollar amount by (CPI-U 2015 / CPI-U of that year); CPI-U is the BLS annual average of FRED CPIAUCSL, rebased to 2015=100. Rial and toman series for Iran, when a real series is offered, use the Iranian CPI in data/processed/deflators_annual.json, base 2015. A real series is not a substitute for the nominal series.",

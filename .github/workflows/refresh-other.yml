@@ -4,9 +4,18 @@ on:
   schedule:
     # WDI and WEO publish quarterly.
     - cron: "0 6 1 1,4,7,10 *"
-    # FAOSTAT, OWID and WID publish annually. February, after the year closes.
+    # FAOSTAT, OWID and WID publish annually, in February.
     - cron: "0 6 1 2 *"
   workflow_dispatch:
+    inputs:
+      group:
+        description: Which sources to refresh
+        type: choice
+        options:
+          - quarterly
+          - annual
+          - all
+        default: all
 
 permissions:
   contents: write
@@ -25,21 +34,37 @@ jobs:
           fetch-depth: 0
           token: ${{ secrets.GITHUB_TOKEN }}
 
-      - name: No collector yet
+      - name: Collect
         run: |
-          echo "This job is the quarterly and annual slot. FX is the daily workflow."
-          echo "WDI and WEO would be collected on the quarterly cron."
-          echo "FAOSTAT, OWID and WID would be collected on the February cron."
-          echo "Pink Sheet, WFP, BIS and BLS would be monthly, when a collector exists."
-          echo "SKIP: no collector is committed for WDI, WEO, FAOSTAT, OWID or WID."
-          echo "Nothing was invented, and nothing will be deployed."
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+            group="${{ inputs.group }}"
+          elif [ "${{ github.event.schedule }}" = "0 6 1 2 *" ]; then
+            group="annual"
+          else
+            group="quarterly"
+          fi
+          echo "group=$group"
+          PYTHONPATH=scripts python3 -m collectors.run_refresh --group "$group"
+
+      - name: Validate
+        run: |
+          python3 scripts/validate_refresh.py --changed-only --from-git
 
       - name: Commit to main
         id: commit
         run: |
-          echo "has_changes=false" >> "$GITHUB_OUTPUT"
-          echo "sha=" >> "$GITHUB_OUTPUT"
-          echo "No new data"
+          git config user.email "actions@github.com"
+          git config user.name "data-refresh"
+          git add data/charts || true
+          if git diff --cached --quiet; then
+            echo "No source changes"
+            echo "has_changes=false" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          git commit -m "Refresh WDI, WEO, FAOSTAT, OWID, and WID"
+          git push origin HEAD:main
+          echo "has_changes=true" >> "$GITHUB_OUTPUT"
+          echo "sha=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
 
   deploy:
     needs: refresh
@@ -48,3 +73,4 @@ jobs:
     secrets: inherit
     with:
       ref: ${{ needs.refresh.outputs.sha }}
+      pages_branch: main

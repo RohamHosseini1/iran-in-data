@@ -3,10 +3,10 @@
   "title": "Debt service on external debt, total",
   "category": "External Debt",
   "sources": "wdi",
-  "n_rows": 383,
+  "n_rows": 388,
   "year_range": [
     "1970",
-    "2024"
+    "2025"
   ],
   "countries": [
     "ARG",
@@ -31,8 +31,8 @@
   },
   "category_fa": "بدهی خارجی",
   "title_fa": "بازپرداخت کل بدهی خارجی",
-  "last_updated": "2024",
-  "data_sha256": "689e8b05ef777cc274c344672e1c9ceb9bf09f7218eb459f479aaa8d24bd0f91",
+  "last_updated": "2025",
+  "data_sha256": "36abc9ccfa520b552c60c4188e836d20b422c0d866e84f52a13927828a280e0c",
   "update_cadence": "quarterly",
   "source": "wdi",
   "method": "Nominal figures are the source figures. Constant 2015 US$ (World Bank) is local prices converted at the 2015 exchange rate. US$ adjusted with US CPI-U, base 2015, multiplies a nominal dollar amount by (CPI-U 2015 / CPI-U of that year); CPI-U is the BLS annual average of FRED CPIAUCSL, rebased to 2015=100. Rial and toman series for Iran, when a real series is offered, use the Iranian CPI in data/processed/deflators_annual.json, base 2015. A real series is not a substitute for the nominal series.",

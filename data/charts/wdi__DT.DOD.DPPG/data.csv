@@ -53,7 +53,7 @@ ARG,Argentina,2020,118080149208.7,,DT.DOD.DPPG.CD,"External debt stocks, public 
 ARG,Argentina,2021,114796762797.3,,DT.DOD.DPPG.CD,"External debt stocks, public and publicly guaranteed (PPG) (DOD, current US$)",wdi,false
 ARG,Argentina,2022,110318822328.3,,DT.DOD.DPPG.CD,"External debt stocks, public and publicly guaranteed (PPG) (DOD, current US$)",wdi,false
 ARG,Argentina,2023,112885980250,,DT.DOD.DPPG.CD,"External debt stocks, public and publicly guaranteed (PPG) (DOD, current US$)",wdi,false
-ARG,Argentina,2024,110608485691.5,,DT.DOD.DPPG.CD,"External debt stocks, public and publicly guaranteed (PPG) (DOD, current US$)",wdi,false
+ARG,Argentina,2024,110625492692,,DT.DOD.DPPG.CD,"External debt stocks, public and publicly guaranteed (PPG) (DOD, current US$)",wdi,false
 IRN,Iran,1980,4618915613.2,,DT.DOD.DPPG.CD,"External debt stocks, public and publicly guaranteed (PPG) (DOD, current US$)",wdi,false
 IRN,Iran,1981,3901452516.3,,DT.DOD.DPPG.CD,"External debt stocks, public and publicly guaranteed (PPG) (DOD, current US$)",wdi,false
 IRN,Iran,1982,3500536474.8,,DT.DOD.DPPG.CD,"External debt stocks, public and publicly guaranteed (PPG) (DOD, current US$)",wdi,false
@@ -96,9 +96,9 @@ IRN,Iran,2018,437139539.8,,DT.DOD.DPPG.CD,"External debt stocks, public and publ
 IRN,Iran,2019,370082138.3,,DT.DOD.DPPG.CD,"External debt stocks, public and publicly guaranteed (PPG) (DOD, current US$)",wdi,false
 IRN,Iran,2020,418801442.7,,DT.DOD.DPPG.CD,"External debt stocks, public and publicly guaranteed (PPG) (DOD, current US$)",wdi,false
 IRN,Iran,2021,332365274.2,,DT.DOD.DPPG.CD,"External debt stocks, public and publicly guaranteed (PPG) (DOD, current US$)",wdi,false
-IRN,Iran,2022,396711185.2,,DT.DOD.DPPG.CD,"External debt stocks, public and publicly guaranteed (PPG) (DOD, current US$)",wdi,false
-IRN,Iran,2023,388146480.3,,DT.DOD.DPPG.CD,"External debt stocks, public and publicly guaranteed (PPG) (DOD, current US$)",wdi,false
-IRN,Iran,2024,323488047.1,,DT.DOD.DPPG.CD,"External debt stocks, public and publicly guaranteed (PPG) (DOD, current US$)",wdi,false
+IRN,Iran,2022,396184998.4,,DT.DOD.DPPG.CD,"External debt stocks, public and publicly guaranteed (PPG) (DOD, current US$)",wdi,false
+IRN,Iran,2023,390524001.5,,DT.DOD.DPPG.CD,"External debt stocks, public and publicly guaranteed (PPG) (DOD, current US$)",wdi,false
+IRN,Iran,2024,325795611,,DT.DOD.DPPG.CD,"External debt stocks, public and publicly guaranteed (PPG) (DOD, current US$)",wdi,false
 RUS,Russia,1992,64571299242.1,,DT.DOD.DPPG.CD,"External debt stocks, public and publicly guaranteed (PPG) (DOD, current US$)",wdi,false
 RUS,Russia,1993,101701066418.2,,DT.DOD.DPPG.CD,"External debt stocks, public and publicly guaranteed (PPG) (DOD, current US$)",wdi,false
 RUS,Russia,1994,108301652541.7,,DT.DOD.DPPG.CD,"External debt stocks, public and publicly guaranteed (PPG) (DOD, current US$)",wdi,false
@@ -181,9 +181,9 @@ TUR,Turkey,2017,118859529273.6,,DT.DOD.DPPG.CD,"External debt stocks, public and
 TUR,Turkey,2018,123460831967.2,,DT.DOD.DPPG.CD,"External debt stocks, public and publicly guaranteed (PPG) (DOD, current US$)",wdi,false
 TUR,Turkey,2019,129002102130.3,,DT.DOD.DPPG.CD,"External debt stocks, public and publicly guaranteed (PPG) (DOD, current US$)",wdi,false
 TUR,Turkey,2020,138031426646,,DT.DOD.DPPG.CD,"External debt stocks, public and publicly guaranteed (PPG) (DOD, current US$)",wdi,false
-TUR,Turkey,2021,138015682050.1,,DT.DOD.DPPG.CD,"External debt stocks, public and publicly guaranteed (PPG) (DOD, current US$)",wdi,false
-TUR,Turkey,2022,139061189036.2,,DT.DOD.DPPG.CD,"External debt stocks, public and publicly guaranteed (PPG) (DOD, current US$)",wdi,false
-TUR,Turkey,2023,148507676149.4,,DT.DOD.DPPG.CD,"External debt stocks, public and publicly guaranteed (PPG) (DOD, current US$)",wdi,false
+TUR,Turkey,2021,138045026584,,DT.DOD.DPPG.CD,"External debt stocks, public and publicly guaranteed (PPG) (DOD, current US$)",wdi,false
+TUR,Turkey,2022,139096289776,,DT.DOD.DPPG.CD,"External debt stocks, public and publicly guaranteed (PPG) (DOD, current US$)",wdi,false
+TUR,Turkey,2023,148594870594,,DT.DOD.DPPG.CD,"External debt stocks, public and publicly guaranteed (PPG) (DOD, current US$)",wdi,false
 TUR,Turkey,2024,157127934803.6,,DT.DOD.DPPG.CD,"External debt stocks, public and publicly guaranteed (PPG) (DOD, current US$)",wdi,false
 ARG,Argentina,1970,13926967202.077,constant 2015 US$ (computed),DT.DOD.DPPG.COMPUTED_REAL_2015USD,"External debt stocks, public and publicly guaranteed (PPG) (DOD, current US$) (computed real, 2015 US$)",wdi,true
 ARG,Argentina,1971,14172046575.8816,constant 2015 US$ (computed),DT.DOD.DPPG.COMPUTED_REAL_2015USD,"External debt stocks, public and publicly guaranteed (PPG) (DOD, current US$) (computed real, 2015 US$)",wdi,true
@@ -375,6 +375,10 @@ IRQ,Iraq,2018,22475314270.2,,DT.DOD.DPPG.CD,"External debt stocks, public and pu
 IRQ,Iraq,2019,22705596068.1,,DT.DOD.DPPG.CD,"External debt stocks, public and publicly guaranteed (PPG) (DOD, current US$)",wdi,
 IRQ,Iraq,2020,22804738064.5,,DT.DOD.DPPG.CD,"External debt stocks, public and publicly guaranteed (PPG) (DOD, current US$)",wdi,
 IRQ,Iraq,2021,20613870737.4,,DT.DOD.DPPG.CD,"External debt stocks, public and publicly guaranteed (PPG) (DOD, current US$)",wdi,
-IRQ,Iraq,2022,17935651987.7,,DT.DOD.DPPG.CD,"External debt stocks, public and publicly guaranteed (PPG) (DOD, current US$)",wdi,
+IRQ,Iraq,2022,17943020987.7,,DT.DOD.DPPG.CD,"External debt stocks, public and publicly guaranteed (PPG) (DOD, current US$)",wdi,
 IRQ,Iraq,2023,15685589004.2,,DT.DOD.DPPG.CD,"External debt stocks, public and publicly guaranteed (PPG) (DOD, current US$)",wdi,
 IRQ,Iraq,2024,12931630316.7,,DT.DOD.DPPG.CD,"External debt stocks, public and publicly guaranteed (PPG) (DOD, current US$)",wdi,
+ARG,Argentina,2025,116308952198,,DT.DOD.DPPG.CD,"External debt stocks, public and publicly guaranteed (PPG) (DOD, current US$)",wdi,false
+IRN,Iran,2025,319060905.7,,DT.DOD.DPPG.CD,"External debt stocks, public and publicly guaranteed (PPG) (DOD, current US$)",wdi,false
+TUR,Turkey,2025,188578846655,,DT.DOD.DPPG.CD,"External debt stocks, public and publicly guaranteed (PPG) (DOD, current US$)",wdi,false
+IRQ,Iraq,2025,13141377298.5,,DT.DOD.DPPG.CD,"External debt stocks, public and publicly guaranteed (PPG) (DOD, current US$)",wdi,

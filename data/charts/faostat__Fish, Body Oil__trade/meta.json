@@ -3,10 +3,10 @@
   "title": "Fish, Body Oil, Imports and Exports",
   "category": "Agriculture Trade",
   "sources": "faostat-fbs+fbsh",
-  "n_rows": 930,
+  "n_rows": 959,
   "year_range": [
     "1961",
-    "2023"
+    "2024"
   ],
   "countries": [
     "ARG",
@@ -37,8 +37,8 @@
   ],
   "category_fa": "تجارت کشاورزی",
   "title_fa": "صادرات و واردات روغن بدن ماهی",
-  "last_updated": "2023",
-  "data_sha256": "e3d208bc7e65bbf50d9ed91e481ddce4853ef66b916d55a6e6e33b204677f1a4",
+  "last_updated": "2024",
+  "data_sha256": "b0bd9740538cca1f73036d7baf10d960b23108deebfdce494b428aa05eed2d9d",
   "update_cadence": "annually",
   "source": "faostat-fbs+fbsh",
   "method": "Nominal figures are the source figures. Constant 2015 US$ (World Bank) is local prices converted at the 2015 exchange rate. US$ adjusted with US CPI-U, base 2015, multiplies a nominal dollar amount by (CPI-U 2015 / CPI-U of that year); CPI-U is the BLS annual average of FRED CPIAUCSL, rebased to 2015=100. Rial and toman series for Iran, when a real series is offered, use the Iranian CPI in data/processed/deflators_annual.json, base 2015. A real series is not a substitute for the nominal series.",

@@ -3,10 +3,10 @@
   "title": "Oil Production (physical volume)",
   "category": "Energy",
   "sources": "owid",
-  "n_rows": 1186,
+  "n_rows": 1215,
   "year_range": [
     "1900",
-    "2024"
+    "2025"
   ],
   "countries": [
     "ARG",
@@ -31,8 +31,8 @@
   ],
   "category_fa": "انرژی",
   "title_fa": "تولید نفت (حجم فیزیکی)",
-  "last_updated": "2024",
-  "data_sha256": "8200daaea89b08b9c9915db2a2e7a60c0921b3beb17c7660309d4a3aef67fd7e",
+  "last_updated": "2025",
+  "data_sha256": "5771519821b29f49617fe7715d6e083ceeb15cee6fce76841bf5f3db3cdf5d07",
   "update_cadence": "annually",
   "source": "owid",
   "method": "Nominal figures are the source figures. Constant 2015 US$ (World Bank) is local prices converted at the 2015 exchange rate. US$ adjusted with US CPI-U, base 2015, multiplies a nominal dollar amount by (CPI-U 2015 / CPI-U of that year); CPI-U is the BLS annual average of FRED CPIAUCSL, rebased to 2015=100. Rial and toman series for Iran, when a real series is offered, use the Iranian CPI in data/processed/deflators_annual.json, base 2015. A real series is not a substitute for the nominal series.",

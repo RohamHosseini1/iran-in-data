@@ -48,7 +48,7 @@ ARG,Argentina,2021,18695465615.0303,,BN.GSR.MRCH.CD,"Net trade in goods (BoP, cu
 ARG,Argentina,2022,12416554416.2899,,BN.GSR.MRCH.CD,"Net trade in goods (BoP, current US$)",wdi,false
 ARG,Argentina,2023,-2823326730.550303,,BN.GSR.MRCH.CD,"Net trade in goods (BoP, current US$)",wdi,false
 ARG,Argentina,2024,22403833025.78,,BN.GSR.MRCH.CD,"Net trade in goods (BoP, current US$)",wdi,false
-ARG,Argentina,2025,15358965971.0198,,BN.GSR.MRCH.CD,"Net trade in goods (BoP, current US$)",wdi,false
+ARG,Argentina,2025,15359035404,,BN.GSR.MRCH.CD,"Net trade in goods (BoP, current US$)",wdi,false
 IRN,Iran,1976,10859000000,,BN.GSR.MRCH.CD,"Net trade in goods (BoP, current US$)",wdi,false
 IRN,Iran,1977,7358000000,,BN.GSR.MRCH.CD,"Net trade in goods (BoP, current US$)",wdi,false
 IRN,Iran,1978,5872000000,,BN.GSR.MRCH.CD,"Net trade in goods (BoP, current US$)",wdi,false
@@ -317,7 +317,7 @@ ESP,Spain,2021,-24761079139.75521,,BN.GSR.MRCH.CD,"Net trade in goods (BoP, curr
 ESP,Spain,2022,-63339194504.32918,,BN.GSR.MRCH.CD,"Net trade in goods (BoP, current US$)",wdi,false
 ESP,Spain,2023,-37949007330.71494,,BN.GSR.MRCH.CD,"Net trade in goods (BoP, current US$)",wdi,false
 ESP,Spain,2024,-36644290335.91341,,BN.GSR.MRCH.CD,"Net trade in goods (BoP, current US$)",wdi,false
-ESP,Spain,2025,-55372983750.92245,,BN.GSR.MRCH.CD,"Net trade in goods (BoP, current US$)",wdi,false
+ESP,Spain,2025,-55378800836.9,,BN.GSR.MRCH.CD,"Net trade in goods (BoP, current US$)",wdi,false
 TUR,Turkey,1974,-2057000000,,BN.GSR.MRCH.CD,"Net trade in goods (BoP, current US$)",wdi,false
 TUR,Turkey,1975,-3101000000,,BN.GSR.MRCH.CD,"Net trade in goods (BoP, current US$)",wdi,false
 TUR,Turkey,1976,-2912000000,,BN.GSR.MRCH.CD,"Net trade in goods (BoP, current US$)",wdi,false
@@ -358,17 +358,17 @@ TUR,Turkey,2010,-56325000000,,BN.GSR.MRCH.CD,"Net trade in goods (BoP, current U
 TUR,Turkey,2011,-89160000000,,BN.GSR.MRCH.CD,"Net trade in goods (BoP, current US$)",wdi,false
 TUR,Turkey,2012,-65367000000,,BN.GSR.MRCH.CD,"Net trade in goods (BoP, current US$)",wdi,false
 TUR,Turkey,2013,-81885000000,,BN.GSR.MRCH.CD,"Net trade in goods (BoP, current US$)",wdi,false
-TUR,Turkey,2014,-66572000000,,BN.GSR.MRCH.CD,"Net trade in goods (BoP, current US$)",wdi,false
-TUR,Turkey,2015,-49009000000,,BN.GSR.MRCH.CD,"Net trade in goods (BoP, current US$)",wdi,false
+TUR,Turkey,2014,-66574000000,,BN.GSR.MRCH.CD,"Net trade in goods (BoP, current US$)",wdi,false
+TUR,Turkey,2015,-49007000000,,BN.GSR.MRCH.CD,"Net trade in goods (BoP, current US$)",wdi,false
 TUR,Turkey,2016,-39923000000,,BN.GSR.MRCH.CD,"Net trade in goods (BoP, current US$)",wdi,false
 TUR,Turkey,2017,-58575000000,,BN.GSR.MRCH.CD,"Net trade in goods (BoP, current US$)",wdi,false
-TUR,Turkey,2018,-40726000000,,BN.GSR.MRCH.CD,"Net trade in goods (BoP, current US$)",wdi,false
-TUR,Turkey,2019,-16781000000,,BN.GSR.MRCH.CD,"Net trade in goods (BoP, current US$)",wdi,false
-TUR,Turkey,2020,-37874000000,,BN.GSR.MRCH.CD,"Net trade in goods (BoP, current US$)",wdi,false
-TUR,Turkey,2021,-29321000000,,BN.GSR.MRCH.CD,"Net trade in goods (BoP, current US$)",wdi,false
-TUR,Turkey,2022,-89586000000,,BN.GSR.MRCH.CD,"Net trade in goods (BoP, current US$)",wdi,false
-TUR,Turkey,2023,-86280000000,,BN.GSR.MRCH.CD,"Net trade in goods (BoP, current US$)",wdi,false
-TUR,Turkey,2024,-55986000000,,BN.GSR.MRCH.CD,"Net trade in goods (BoP, current US$)",wdi,false
+TUR,Turkey,2018,-40731000000,,BN.GSR.MRCH.CD,"Net trade in goods (BoP, current US$)",wdi,false
+TUR,Turkey,2019,-16782000000,,BN.GSR.MRCH.CD,"Net trade in goods (BoP, current US$)",wdi,false
+TUR,Turkey,2020,-37876000000,,BN.GSR.MRCH.CD,"Net trade in goods (BoP, current US$)",wdi,false
+TUR,Turkey,2021,-29319000000,,BN.GSR.MRCH.CD,"Net trade in goods (BoP, current US$)",wdi,false
+TUR,Turkey,2022,-89585000000,,BN.GSR.MRCH.CD,"Net trade in goods (BoP, current US$)",wdi,false
+TUR,Turkey,2023,-86279000000,,BN.GSR.MRCH.CD,"Net trade in goods (BoP, current US$)",wdi,false
+TUR,Turkey,2024,-55987000000,,BN.GSR.MRCH.CD,"Net trade in goods (BoP, current US$)",wdi,false
 USA,United States,1970,2590000000,,BN.GSR.MRCH.CD,"Net trade in goods (BoP, current US$)",wdi,false
 USA,United States,1971,-2270000000,,BN.GSR.MRCH.CD,"Net trade in goods (BoP, current US$)",wdi,false
 USA,United States,1972,-6420000000,,BN.GSR.MRCH.CD,"Net trade in goods (BoP, current US$)",wdi,false
@@ -422,8 +422,8 @@ USA,United States,2019,-857259000000,,BN.GSR.MRCH.CD,"Net trade in goods (BoP, c
 USA,United States,2020,-912878000000,,BN.GSR.MRCH.CD,"Net trade in goods (BoP, current US$)",wdi,false
 USA,United States,2021,-1083187000000,,BN.GSR.MRCH.CD,"Net trade in goods (BoP, current US$)",wdi,false
 USA,United States,2022,-1174566000000,,BN.GSR.MRCH.CD,"Net trade in goods (BoP, current US$)",wdi,false
-USA,United States,2023,-1057496000000,,BN.GSR.MRCH.CD,"Net trade in goods (BoP, current US$)",wdi,false
-USA,United States,2024,-1215406000000,,BN.GSR.MRCH.CD,"Net trade in goods (BoP, current US$)",wdi,false
+USA,United States,2023,-1.057509e+12,,BN.GSR.MRCH.CD,"Net trade in goods (BoP, current US$)",wdi,false
+USA,United States,2024,-1.212788e+12,,BN.GSR.MRCH.CD,"Net trade in goods (BoP, current US$)",wdi,false
 USA,United States,2025,-1240817000000,,BN.GSR.MRCH.CD,"Net trade in goods (BoP, current US$)",wdi,false
 VEN,Venezuela,1970,927000000,,BN.GSR.MRCH.CD,"Net trade in goods (BoP, current US$)",wdi,false
 VEN,Venezuela,1971,1256000000,,BN.GSR.MRCH.CD,"Net trade in goods (BoP, current US$)",wdi,false
@@ -466,8 +466,8 @@ VEN,Venezuela,2007,22825000000,,BN.GSR.MRCH.CD,"Net trade in goods (BoP, current
 VEN,Venezuela,2008,44884000000,,BN.GSR.MRCH.CD,"Net trade in goods (BoP, current US$)",wdi,false
 VEN,Venezuela,2009,16930000000,,BN.GSR.MRCH.CD,"Net trade in goods (BoP, current US$)",wdi,false
 VEN,Venezuela,2010,25181000000,,BN.GSR.MRCH.CD,"Net trade in goods (BoP, current US$)",wdi,false
-VEN,Venezuela,2011,41200000000,,BN.GSR.MRCH.CD,"Net trade in goods (BoP, current US$)",wdi,false
-VEN,Venezuela,2012,31956000000,,BN.GSR.MRCH.CD,"Net trade in goods (BoP, current US$)",wdi,false
+VEN,Venezuela,2011,41082000000,,BN.GSR.MRCH.CD,"Net trade in goods (BoP, current US$)",wdi,false
+VEN,Venezuela,2012,31755000000,,BN.GSR.MRCH.CD,"Net trade in goods (BoP, current US$)",wdi,false
 VEN,Venezuela,2013,31598000000,,BN.GSR.MRCH.CD,"Net trade in goods (BoP, current US$)",wdi,false
 VEN,Venezuela,2014,27449000000,,BN.GSR.MRCH.CD,"Net trade in goods (BoP, current US$)",wdi,false
 VEN,Venezuela,2015,3956000000,,BN.GSR.MRCH.CD,"Net trade in goods (BoP, current US$)",wdi,false
@@ -949,3 +949,13 @@ IRQ,Iraq,2021,38362700000,,BN.GSR.MRCH.CD,"Net trade in goods (BoP, current US$)
 IRQ,Iraq,2022,71130000000,,BN.GSR.MRCH.CD,"Net trade in goods (BoP, current US$)",wdi,
 IRQ,Iraq,2023,43196686393.31,,BN.GSR.MRCH.CD,"Net trade in goods (BoP, current US$)",wdi,
 IRQ,Iraq,2024,26691400000,,BN.GSR.MRCH.CD,"Net trade in goods (BoP, current US$)",wdi,
+TUR,Turkey,2025,-69858000000,,BN.GSR.MRCH.CD,"Net trade in goods (BoP, current US$)",wdi,false
+VEN,Venezuela,2025,7461000000,,BN.GSR.MRCH.CD,"Net trade in goods (BoP, current US$)",wdi,false
+VEN,Venezuela,2024,7997000000,,BN.GSR.MRCH.CD,"Net trade in goods (BoP, current US$)",wdi,false
+VEN,Venezuela,2023,6729000000,,BN.GSR.MRCH.CD,"Net trade in goods (BoP, current US$)",wdi,false
+VEN,Venezuela,2022,8921000000,,BN.GSR.MRCH.CD,"Net trade in goods (BoP, current US$)",wdi,false
+VEN,Venezuela,2021,4054000000,,BN.GSR.MRCH.CD,"Net trade in goods (BoP, current US$)",wdi,false
+VEN,Venezuela,2019,12028000000,,BN.GSR.MRCH.CD,"Net trade in goods (BoP, current US$)",wdi,false
+VEN,Venezuela,2018,25629000000,,BN.GSR.MRCH.CD,"Net trade in goods (BoP, current US$)",wdi,false
+VEN,Venezuela,2017,20260000000,,BN.GSR.MRCH.CD,"Net trade in goods (BoP, current US$)",wdi,false
+IRQ,Iraq,2025,20970770000,,BN.GSR.MRCH.CD,"Net trade in goods (BoP, current US$)",wdi,

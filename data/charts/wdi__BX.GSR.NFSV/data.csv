@@ -47,7 +47,7 @@ ARG,Argentina,2020,9491737606.79369,,BX.GSR.NFSV.CD,"Service exports (BoP, curre
 ARG,Argentina,2021,9588735677.65264,,BX.GSR.NFSV.CD,"Service exports (BoP, current US$)",wdi,false
 ARG,Argentina,2022,14415863622.26044,,BX.GSR.NFSV.CD,"Service exports (BoP, current US$)",wdi,false
 ARG,Argentina,2023,16532346065.24292,,BX.GSR.NFSV.CD,"Service exports (BoP, current US$)",wdi,false
-ARG,Argentina,2024,17166848808.23097,,BX.GSR.NFSV.CD,"Service exports (BoP, current US$)",wdi,false
+ARG,Argentina,2024,17115602904.8,,BX.GSR.NFSV.CD,"Service exports (BoP, current US$)",wdi,false
 ARG,Argentina,2025,18038842863.40003,,BX.GSR.NFSV.CD,"Service exports (BoP, current US$)",wdi,false
 IRN,Iran,1976,2651000000,,BX.GSR.NFSV.CD,"Service exports (BoP, current US$)",wdi,false
 IRN,Iran,1977,3699000000,,BX.GSR.NFSV.CD,"Service exports (BoP, current US$)",wdi,false
@@ -211,7 +211,7 @@ RUS,Russia,2021,55555500000,,BX.GSR.NFSV.CD,"Service exports (BoP, current US$)"
 RUS,Russia,2022,48801761042.7964,,BX.GSR.NFSV.CD,"Service exports (BoP, current US$)",wdi,false
 RUS,Russia,2023,40471920000,,BX.GSR.NFSV.CD,"Service exports (BoP, current US$)",wdi,false
 RUS,Russia,2024,43052410000,,BX.GSR.NFSV.CD,"Service exports (BoP, current US$)",wdi,false
-RUS,Russia,2025,46269590000,,BX.GSR.NFSV.CD,"Service exports (BoP, current US$)",wdi,false
+RUS,Russia,2025,46264050000,,BX.GSR.NFSV.CD,"Service exports (BoP, current US$)",wdi,false
 SAU,Saudi Arabia,1971,153783426.221912,,BX.GSR.NFSV.CD,"Service exports (BoP, current US$)",wdi,false
 SAU,Saudi Arabia,1972,217141999.848254,,BX.GSR.NFSV.CD,"Service exports (BoP, current US$)",wdi,false
 SAU,Saudi Arabia,1973,356122565.9814016,,BX.GSR.NFSV.CD,"Service exports (BoP, current US$)",wdi,false
@@ -317,7 +317,7 @@ ESP,Spain,2021,116812727335.282,,BX.GSR.NFSV.CD,"Service exports (BoP, current U
 ESP,Spain,2022,163752107944.738,,BX.GSR.NFSV.CD,"Service exports (BoP, current US$)",wdi,false
 ESP,Spain,2023,194724569292.2176,,BX.GSR.NFSV.CD,"Service exports (BoP, current US$)",wdi,false
 ESP,Spain,2024,219912010393.2226,,BX.GSR.NFSV.CD,"Service exports (BoP, current US$)",wdi,false
-ESP,Spain,2025,255514531631.2668,,BX.GSR.NFSV.CD,"Service exports (BoP, current US$)",wdi,false
+ESP,Spain,2025,255992696095,,BX.GSR.NFSV.CD,"Service exports (BoP, current US$)",wdi,false
 TUR,Turkey,1974,549000000,,BX.GSR.NFSV.CD,"Service exports (BoP, current US$)",wdi,false
 TUR,Turkey,1975,616000000,,BX.GSR.NFSV.CD,"Service exports (BoP, current US$)",wdi,false
 TUR,Turkey,1976,580000000,,BX.GSR.NFSV.CD,"Service exports (BoP, current US$)",wdi,false
@@ -398,33 +398,33 @@ USA,United States,1995,219193000000,,BX.GSR.NFSV.CD,"Service exports (BoP, curre
 USA,United States,1996,239515000000,,BX.GSR.NFSV.CD,"Service exports (BoP, current US$)",wdi,false
 USA,United States,1997,256093000000,,BX.GSR.NFSV.CD,"Service exports (BoP, current US$)",wdi,false
 USA,United States,1998,262767000000,,BX.GSR.NFSV.CD,"Service exports (BoP, current US$)",wdi,false
-USA,United States,1999,277997000000,,BX.GSR.NFSV.CD,"Service exports (BoP, current US$)",wdi,false
-USA,United States,2000,298023000000,,BX.GSR.NFSV.CD,"Service exports (BoP, current US$)",wdi,false
-USA,United States,2001,284033000000,,BX.GSR.NFSV.CD,"Service exports (BoP, current US$)",wdi,false
-USA,United States,2002,288059000000,,BX.GSR.NFSV.CD,"Service exports (BoP, current US$)",wdi,false
-USA,United States,2003,297735000000,,BX.GSR.NFSV.CD,"Service exports (BoP, current US$)",wdi,false
-USA,United States,2004,344537000000,,BX.GSR.NFSV.CD,"Service exports (BoP, current US$)",wdi,false
-USA,United States,2005,378490000000,,BX.GSR.NFSV.CD,"Service exports (BoP, current US$)",wdi,false
-USA,United States,2006,423086000000,,BX.GSR.NFSV.CD,"Service exports (BoP, current US$)",wdi,false
-USA,United States,2007,495658000000,,BX.GSR.NFSV.CD,"Service exports (BoP, current US$)",wdi,false
-USA,United States,2008,540790000000,,BX.GSR.NFSV.CD,"Service exports (BoP, current US$)",wdi,false
-USA,United States,2009,522458000000,,BX.GSR.NFSV.CD,"Service exports (BoP, current US$)",wdi,false
-USA,United States,2010,582045000000,,BX.GSR.NFSV.CD,"Service exports (BoP, current US$)",wdi,false
-USA,United States,2011,644669000000,,BX.GSR.NFSV.CD,"Service exports (BoP, current US$)",wdi,false
-USA,United States,2012,684822000000,,BX.GSR.NFSV.CD,"Service exports (BoP, current US$)",wdi,false
-USA,United States,2013,719416000000,,BX.GSR.NFSV.CD,"Service exports (BoP, current US$)",wdi,false
-USA,United States,2014,757050000000,,BX.GSR.NFSV.CD,"Service exports (BoP, current US$)",wdi,false
-USA,United States,2015,769403000000,,BX.GSR.NFSV.CD,"Service exports (BoP, current US$)",wdi,false
-USA,United States,2016,783430000000,,BX.GSR.NFSV.CD,"Service exports (BoP, current US$)",wdi,false
-USA,United States,2017,837473000000,,BX.GSR.NFSV.CD,"Service exports (BoP, current US$)",wdi,false
-USA,United States,2018,867668000000,,BX.GSR.NFSV.CD,"Service exports (BoP, current US$)",wdi,false
-USA,United States,2019,898997000000,,BX.GSR.NFSV.CD,"Service exports (BoP, current US$)",wdi,false
-USA,United States,2020,738992000000,,BX.GSR.NFSV.CD,"Service exports (BoP, current US$)",wdi,false
-USA,United States,2021,818216000000,,BX.GSR.NFSV.CD,"Service exports (BoP, current US$)",wdi,false
-USA,United States,2022,962870000000,,BX.GSR.NFSV.CD,"Service exports (BoP, current US$)",wdi,false
-USA,United States,2023,1045075000000,,BX.GSR.NFSV.CD,"Service exports (BoP, current US$)",wdi,false
-USA,United States,2024,1152747000000,,BX.GSR.NFSV.CD,"Service exports (BoP, current US$)",wdi,false
-USA,United States,2025,1232402000000,,BX.GSR.NFSV.CD,"Service exports (BoP, current US$)",wdi,false
+USA,United States,1999,275980000000,,BX.GSR.NFSV.CD,"Service exports (BoP, current US$)",wdi,false
+USA,United States,2000,295917000000,,BX.GSR.NFSV.CD,"Service exports (BoP, current US$)",wdi,false
+USA,United States,2001,282243000000,,BX.GSR.NFSV.CD,"Service exports (BoP, current US$)",wdi,false
+USA,United States,2002,286552000000,,BX.GSR.NFSV.CD,"Service exports (BoP, current US$)",wdi,false
+USA,United States,2003,296228000000,,BX.GSR.NFSV.CD,"Service exports (BoP, current US$)",wdi,false
+USA,United States,2004,342834000000,,BX.GSR.NFSV.CD,"Service exports (BoP, current US$)",wdi,false
+USA,United States,2005,376716000000,,BX.GSR.NFSV.CD,"Service exports (BoP, current US$)",wdi,false
+USA,United States,2006,421537000000,,BX.GSR.NFSV.CD,"Service exports (BoP, current US$)",wdi,false
+USA,United States,2007,493913000000,,BX.GSR.NFSV.CD,"Service exports (BoP, current US$)",wdi,false
+USA,United States,2008,538918000000,,BX.GSR.NFSV.CD,"Service exports (BoP, current US$)",wdi,false
+USA,United States,2009,520717000000,,BX.GSR.NFSV.CD,"Service exports (BoP, current US$)",wdi,false
+USA,United States,2010,579901000000,,BX.GSR.NFSV.CD,"Service exports (BoP, current US$)",wdi,false
+USA,United States,2011,642491000000,,BX.GSR.NFSV.CD,"Service exports (BoP, current US$)",wdi,false
+USA,United States,2012,683523000000,,BX.GSR.NFSV.CD,"Service exports (BoP, current US$)",wdi,false
+USA,United States,2013,718363000000,,BX.GSR.NFSV.CD,"Service exports (BoP, current US$)",wdi,false
+USA,United States,2014,755771000000,,BX.GSR.NFSV.CD,"Service exports (BoP, current US$)",wdi,false
+USA,United States,2015,768813000000,,BX.GSR.NFSV.CD,"Service exports (BoP, current US$)",wdi,false
+USA,United States,2016,782564000000,,BX.GSR.NFSV.CD,"Service exports (BoP, current US$)",wdi,false
+USA,United States,2017,836349000000,,BX.GSR.NFSV.CD,"Service exports (BoP, current US$)",wdi,false
+USA,United States,2018,866094000000,,BX.GSR.NFSV.CD,"Service exports (BoP, current US$)",wdi,false
+USA,United States,2019,898362000000,,BX.GSR.NFSV.CD,"Service exports (BoP, current US$)",wdi,false
+USA,United States,2020,738760000000,,BX.GSR.NFSV.CD,"Service exports (BoP, current US$)",wdi,false
+USA,United States,2021,818028000000,,BX.GSR.NFSV.CD,"Service exports (BoP, current US$)",wdi,false
+USA,United States,2022,963089000000,,BX.GSR.NFSV.CD,"Service exports (BoP, current US$)",wdi,false
+USA,United States,2023,1.050401e+12,,BX.GSR.NFSV.CD,"Service exports (BoP, current US$)",wdi,false
+USA,United States,2024,1.156672e+12,,BX.GSR.NFSV.CD,"Service exports (BoP, current US$)",wdi,false
+USA,United States,2025,1.237894e+12,,BX.GSR.NFSV.CD,"Service exports (BoP, current US$)",wdi,false
 VEN,Venezuela,1970,139000000,,BX.GSR.NFSV.CD,"Service exports (BoP, current US$)",wdi,false
 VEN,Venezuela,1971,148000000,,BX.GSR.NFSV.CD,"Service exports (BoP, current US$)",wdi,false
 VEN,Venezuela,1972,159000000,,BX.GSR.NFSV.CD,"Service exports (BoP, current US$)",wdi,false
@@ -464,14 +464,14 @@ VEN,Venezuela,2005,1346000000,,BX.GSR.NFSV.CD,"Service exports (BoP, current US$
 VEN,Venezuela,2006,1548000000,,BX.GSR.NFSV.CD,"Service exports (BoP, current US$)",wdi,false
 VEN,Venezuela,2007,1869000000,,BX.GSR.NFSV.CD,"Service exports (BoP, current US$)",wdi,false
 VEN,Venezuela,2008,2187000000,,BX.GSR.NFSV.CD,"Service exports (BoP, current US$)",wdi,false
-VEN,Venezuela,2009,2144000000,,BX.GSR.NFSV.CD,"Service exports (BoP, current US$)",wdi,false
+VEN,Venezuela,2009,2147000000,,BX.GSR.NFSV.CD,"Service exports (BoP, current US$)",wdi,false
 VEN,Venezuela,2010,1848000000,,BX.GSR.NFSV.CD,"Service exports (BoP, current US$)",wdi,false
 VEN,Venezuela,2011,1912000000,,BX.GSR.NFSV.CD,"Service exports (BoP, current US$)",wdi,false
 VEN,Venezuela,2012,2160000000,,BX.GSR.NFSV.CD,"Service exports (BoP, current US$)",wdi,false
 VEN,Venezuela,2013,2216000000,,BX.GSR.NFSV.CD,"Service exports (BoP, current US$)",wdi,false
 VEN,Venezuela,2014,2130000000,,BX.GSR.NFSV.CD,"Service exports (BoP, current US$)",wdi,false
-VEN,Venezuela,2015,1635000000,,BX.GSR.NFSV.CD,"Service exports (BoP, current US$)",wdi,false
-VEN,Venezuela,2016,1285000000,,BX.GSR.NFSV.CD,"Service exports (BoP, current US$)",wdi,false
+VEN,Venezuela,2015,1626000000,,BX.GSR.NFSV.CD,"Service exports (BoP, current US$)",wdi,false
+VEN,Venezuela,2016,1279000000,,BX.GSR.NFSV.CD,"Service exports (BoP, current US$)",wdi,false
 ARG,Argentina,1976,2859512323.5609,constant 2015 US$ (computed),BX.GSR.NFSV.COMPUTED_REAL_2015USD,"Service exports (BoP, current US$) (computed real, 2015 US$)",wdi,true
 ARG,Argentina,1977,4017987400.597,constant 2015 US$ (computed),BX.GSR.NFSV.COMPUTED_REAL_2015USD,"Service exports (BoP, current US$) (computed real, 2015 US$)",wdi,true
 ARG,Argentina,1978,3254086511.944,constant 2015 US$ (computed),BX.GSR.NFSV.COMPUTED_REAL_2015USD,"Service exports (BoP, current US$) (computed real, 2015 US$)",wdi,true
@@ -949,3 +949,14 @@ IRQ,Iraq,2021,5176700000,,BX.GSR.NFSV.CD,"Service exports (BoP, current US$)",wd
 IRQ,Iraq,2022,9034000000,,BX.GSR.NFSV.CD,"Service exports (BoP, current US$)",wdi,
 IRQ,Iraq,2023,8702700000,,BX.GSR.NFSV.CD,"Service exports (BoP, current US$)",wdi,
 IRQ,Iraq,2024,10205300000,,BX.GSR.NFSV.CD,"Service exports (BoP, current US$)",wdi,
+TUR,Turkey,2025,122604000000,,BX.GSR.NFSV.CD,"Service exports (BoP, current US$)",wdi,false
+VEN,Venezuela,2025,1137000000,,BX.GSR.NFSV.CD,"Service exports (BoP, current US$)",wdi,false
+VEN,Venezuela,2024,945000000,,BX.GSR.NFSV.CD,"Service exports (BoP, current US$)",wdi,false
+VEN,Venezuela,2023,850000000,,BX.GSR.NFSV.CD,"Service exports (BoP, current US$)",wdi,false
+VEN,Venezuela,2022,784000000,,BX.GSR.NFSV.CD,"Service exports (BoP, current US$)",wdi,false
+VEN,Venezuela,2021,763000000,,BX.GSR.NFSV.CD,"Service exports (BoP, current US$)",wdi,false
+VEN,Venezuela,2020,571000000,,BX.GSR.NFSV.CD,"Service exports (BoP, current US$)",wdi,false
+VEN,Venezuela,2019,779000000,,BX.GSR.NFSV.CD,"Service exports (BoP, current US$)",wdi,false
+VEN,Venezuela,2018,921000000,,BX.GSR.NFSV.CD,"Service exports (BoP, current US$)",wdi,false
+VEN,Venezuela,2017,956000000,,BX.GSR.NFSV.CD,"Service exports (BoP, current US$)",wdi,false
+IRQ,Iraq,2025,10490000000,,BX.GSR.NFSV.CD,"Service exports (BoP, current US$)",wdi,

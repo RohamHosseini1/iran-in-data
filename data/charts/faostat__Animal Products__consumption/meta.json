@@ -3,10 +3,10 @@
   "title": "Animal Products, Food Consumption",
   "category": "Food Consumption",
   "sources": "faostat-fbs+fbsh",
-  "n_rows": 653,
+  "n_rows": 664,
   "year_range": [
     "1961",
-    "2023"
+    "2024"
   ],
   "countries": [
     "ARG",
@@ -37,8 +37,8 @@
   ],
   "category_fa": "مصرف مواد غذایی",
   "title_fa": "مصرف سرانه فرآورده‌های دامی",
-  "last_updated": "2023",
-  "data_sha256": "1470a7e2ce2413e5c6888bc09948302b0557250c0cbadf72bcb7e1d3fc26bd88",
+  "last_updated": "2024",
+  "data_sha256": "eb528a3fead7064517efa2bbb0d8a3fe787d41eafe10b9ca41681319f9e8fb4b",
   "update_cadence": "annually",
   "source": "faostat-fbs+fbsh",
   "method": "Nominal figures are the source figures. Constant 2015 US$ (World Bank) is local prices converted at the 2015 exchange rate. US$ adjusted with US CPI-U, base 2015, multiplies a nominal dollar amount by (CPI-U 2015 / CPI-U of that year); CPI-U is the BLS annual average of FRED CPIAUCSL, rebased to 2015=100. Rial and toman series for Iran, when a real series is offered, use the Iranian CPI in data/processed/deflators_annual.json, base 2015. A real series is not a substitute for the nominal series.",

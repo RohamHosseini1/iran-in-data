@@ -3,10 +3,10 @@
   "title": "Cocoa Beans and products, Imports and Exports",
   "category": "Agriculture Trade",
   "sources": "faostat-fbs+fbsh",
-  "n_rows": 954,
+  "n_rows": 987,
   "year_range": [
     "1961",
-    "2023"
+    "2024"
   ],
   "countries": [
     "ARG",
@@ -37,8 +37,8 @@
   ],
   "category_fa": "تجارت کشاورزی",
   "title_fa": "صادرات و واردات دانه کاکائو و فرآورده‌های آن",
-  "last_updated": "2023",
-  "data_sha256": "06fbb1b10033da99d380692c410afb14168dfd74c790f1e22db3006937842c6d",
+  "last_updated": "2024",
+  "data_sha256": "244cce46df7fb296c41d03cec29985e186cbd4d4bf1e8330874d42bcf9c60b67",
   "update_cadence": "annually",
   "source": "faostat-fbs+fbsh",
   "method": "Nominal figures are the source figures. Constant 2015 US$ (World Bank) is local prices converted at the 2015 exchange rate. US$ adjusted with US CPI-U, base 2015, multiplies a nominal dollar amount by (CPI-U 2015 / CPI-U of that year); CPI-U is the BLS annual average of FRED CPIAUCSL, rebased to 2015=100. Rial and toman series for Iran, when a real series is offered, use the Iranian CPI in data/processed/deflators_annual.json, base 2015. A real series is not a substitute for the nominal series.",

@@ -3,7 +3,7 @@
   "title": "Energy use (kg of oil equivalent) per $1,000 GDP (constant 2021 PPP)",
   "category": "Energy",
   "sources": "wdi",
-  "n_rows": 346,
+  "n_rows": 350,
   "year_range": [
     "1990",
     "2024"
@@ -31,7 +31,7 @@
   "category_fa": "انرژی",
   "title_fa": "مصرف انرژی (کیلوگرم معادل نفت) به ازای هر 1000 دلار تولید ناخالص داخلی (دلار ثابت برابری قدرت خرید، پایه 2021)",
   "last_updated": "2024",
-  "data_sha256": "9cb08cf153325300b5012a7c3cfbe49c195e12eb2a498ae99823203472ad9aad",
+  "data_sha256": "65afbc05d21f12433d5a6590d2d54d5e417c75b83abf62fe2ff5153dfe6e325b",
   "update_cadence": "quarterly",
   "source": "wdi",
   "method": "Nominal figures are the source figures. Constant 2015 US$ (World Bank) is local prices converted at the 2015 exchange rate. US$ adjusted with US CPI-U, base 2015, multiplies a nominal dollar amount by (CPI-U 2015 / CPI-U of that year); CPI-U is the BLS annual average of FRED CPIAUCSL, rebased to 2015=100. Rial and toman series for Iran, when a real series is offered, use the Iranian CPI in data/processed/deflators_annual.json, base 2015. A real series is not a substitute for the nominal series.",

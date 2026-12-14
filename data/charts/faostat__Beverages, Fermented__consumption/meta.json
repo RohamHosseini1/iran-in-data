@@ -3,10 +3,10 @@
   "title": "Beverages, Fermented",
   "category": "Food Consumption",
   "sources": "faostat-fbs+fbsh",
-  "n_rows": 1176,
+  "n_rows": 1194,
   "year_range": [
     "1961",
-    "2023"
+    "2024"
   ],
   "countries": [
     "ARG",
@@ -37,8 +37,8 @@
   ],
   "category_fa": "مصرف مواد غذایی",
   "title_fa": "نوشیدنی‌های تخمیری",
-  "last_updated": "2023",
-  "data_sha256": "952ca32a6b2d0610ec1c83becf4607a0c75867219730dd7c10026b50a92cb3af",
+  "last_updated": "2024",
+  "data_sha256": "e17ccce54b90c3654842a64ddaca4c0835d5e5ea0ffa6c02ae2fd98b79fed3d7",
   "update_cadence": "annually",
   "source": "faostat-fbs+fbsh",
   "method": "Nominal figures are the source figures. Constant 2015 US$ (World Bank) is local prices converted at the 2015 exchange rate. US$ adjusted with US CPI-U, base 2015, multiplies a nominal dollar amount by (CPI-U 2015 / CPI-U of that year); CPI-U is the BLS annual average of FRED CPIAUCSL, rebased to 2015=100. Rial and toman series for Iran, when a real series is offered, use the Iranian CPI in data/processed/deflators_annual.json, base 2015. A real series is not a substitute for the nominal series.",

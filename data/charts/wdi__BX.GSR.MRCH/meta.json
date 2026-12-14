@@ -3,7 +3,7 @@
   "title": "Goods exports",
   "category": "Balance of Payments (Receipts)",
   "sources": "wdi",
-  "n_rows": 950,
+  "n_rows": 961,
   "year_range": [
     "1970",
     "2025"
@@ -38,7 +38,7 @@
   "category_fa": "تراز پرداخت‌ها (دریافت‌ها)",
   "title_fa": "صادرات کالا",
   "last_updated": "2025",
-  "data_sha256": "98e7b92672c504c87644ba1e838507b4940c1ea24727ac8fbb57e52cea7833e8",
+  "data_sha256": "ee2e2f24770130b8f3e732b79d7ac056bf291fc59df0fca3d4f7e89457394abf",
   "update_cadence": "quarterly",
   "source": "wdi",
   "method": "Nominal figures are the source figures. Constant 2015 US$ (World Bank) is local prices converted at the 2015 exchange rate. US$ adjusted with US CPI-U, base 2015, multiplies a nominal dollar amount by (CPI-U 2015 / CPI-U of that year); CPI-U is the BLS annual average of FRED CPIAUCSL, rebased to 2015=100. Rial and toman series for Iran, when a real series is offered, use the Iranian CPI in data/processed/deflators_annual.json, base 2015. A real series is not a substitute for the nominal series.",

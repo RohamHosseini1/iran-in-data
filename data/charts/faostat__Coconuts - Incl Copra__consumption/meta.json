@@ -3,10 +3,10 @@
   "title": "Coconuts - Incl Copra, Food Consumption",
   "category": "Food Consumption",
   "sources": "faostat-fbs+fbsh",
-  "n_rows": 1306,
+  "n_rows": 1328,
   "year_range": [
     "1961",
-    "2023"
+    "2024"
   ],
   "countries": [
     "ARG",
@@ -37,8 +37,8 @@
   ],
   "category_fa": "مصرف مواد غذایی",
   "title_fa": "مصرف سرانه نارگیل (شامل کوپرا)",
-  "last_updated": "2023",
-  "data_sha256": "b2f03a6e570c57a9a90284a4c8fe72eabac675b957ea442896a1e3f9b4f38ac4",
+  "last_updated": "2024",
+  "data_sha256": "296b9ef759f1440d368c295d498bee7de192c773aabd691d6e878e6be6771d90",
   "update_cadence": "annually",
   "source": "faostat-fbs+fbsh",
   "method": "Nominal figures are the source figures. Constant 2015 US$ (World Bank) is local prices converted at the 2015 exchange rate. US$ adjusted with US CPI-U, base 2015, multiplies a nominal dollar amount by (CPI-U 2015 / CPI-U of that year); CPI-U is the BLS annual average of FRED CPIAUCSL, rebased to 2015=100. Rial and toman series for Iran, when a real series is offered, use the Iranian CPI in data/processed/deflators_annual.json, base 2015. A real series is not a substitute for the nominal series.",

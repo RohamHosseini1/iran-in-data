@@ -3,7 +3,7 @@
   "title": "Current account balance",
   "category": "Balance of Payments (Net)",
   "sources": "wdi",
-  "n_rows": 950,
+  "n_rows": 954,
   "year_range": [
     "1970",
     "2025"
@@ -38,7 +38,7 @@
   "category_fa": "تراز پرداخت‌ها (خالص)",
   "title_fa": "تراز حساب جاری",
   "last_updated": "2025",
-  "data_sha256": "db8af31d1c3e7ec13faa7888d376694440d66358bb2c4ba7df800ae75e187ddc",
+  "data_sha256": "4d6e83df6ea8a887e7b1664fb7f67df4f6721b2228ac5e3323802912af061366",
   "update_cadence": "quarterly",
   "source": "wdi",
   "method": "Nominal figures are the source figures. Constant 2015 US$ (World Bank) is local prices converted at the 2015 exchange rate. US$ adjusted with US CPI-U, base 2015, multiplies a nominal dollar amount by (CPI-U 2015 / CPI-U of that year); CPI-U is the BLS annual average of FRED CPIAUCSL, rebased to 2015=100. Rial and toman series for Iran, when a real series is offered, use the Iranian CPI in data/processed/deflators_annual.json, base 2015. A real series is not a substitute for the nominal series.",

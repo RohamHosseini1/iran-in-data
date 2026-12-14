@@ -3,7 +3,7 @@
   "title": "Air transport, freight (million ton-km)",
   "category": "Infrastructure (Transport)",
   "sources": "wdi",
-  "n_rows": 548,
+  "n_rows": 550,
   "year_range": [
     "1970",
     "2023"
@@ -32,7 +32,7 @@
   "category_fa": "زیرساخت (حمل‌ونقل)",
   "title_fa": "حمل‌ونقل هوایی، بار (میلیون تن‌کیلومتر)",
   "last_updated": "2023",
-  "data_sha256": "0f628b2178137a59cd0137702ce41cf6605ec9a6091fe7aab2678fc761a914dd",
+  "data_sha256": "165dde632fceffd64ccb165ad0a3f2dc308fb6b222d419ee217e6e1139f6faad",
   "update_cadence": "quarterly",
   "source": "wdi",
   "method": "Nominal figures are the source figures. Constant 2015 US$ (World Bank) is local prices converted at the 2015 exchange rate. US$ adjusted with US CPI-U, base 2015, multiplies a nominal dollar amount by (CPI-U 2015 / CPI-U of that year); CPI-U is the BLS annual average of FRED CPIAUCSL, rebased to 2015=100. Rial and toman series for Iran, when a real series is offered, use the Iranian CPI in data/processed/deflators_annual.json, base 2015. A real series is not a substitute for the nominal series.",

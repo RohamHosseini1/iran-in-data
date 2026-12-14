@@ -3,7 +3,7 @@
   "title": "Net trade in goods and services",
   "category": "Balance of Payments (Net)",
   "sources": "wdi",
-  "n_rows": 950,
+  "n_rows": 957,
   "year_range": [
     "1970",
     "2025"
@@ -38,7 +38,7 @@
   "category_fa": "تراز پرداخت‌ها (خالص)",
   "title_fa": "تجارت خالص کالا و خدمات",
   "last_updated": "2025",
-  "data_sha256": "fdee03af0c933f5234bfc4ddf38222c27a63602ee3ffefe7cf927bb1996165d4",
+  "data_sha256": "241db11f6f57681bc2d60b28b2847fff63e9d45ed2f3f95d29a1a74775723d9a",
   "update_cadence": "quarterly",
   "source": "wdi",
   "method": "Nominal figures are the source figures. Constant 2015 US$ (World Bank) is local prices converted at the 2015 exchange rate. US$ adjusted with US CPI-U, base 2015, multiplies a nominal dollar amount by (CPI-U 2015 / CPI-U of that year); CPI-U is the BLS annual average of FRED CPIAUCSL, rebased to 2015=100. Rial and toman series for Iran, when a real series is offered, use the Iranian CPI in data/processed/deflators_annual.json, base 2015. A real series is not a substitute for the nominal series.",

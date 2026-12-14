@@ -3,10 +3,10 @@
   "title": "Stimulants, Food Consumption",
   "category": "Food Consumption",
   "sources": "faostat-fbs+fbsh",
-  "n_rows": 1306,
+  "n_rows": 1328,
   "year_range": [
     "1961",
-    "2023"
+    "2024"
   ],
   "countries": [
     "ARG",
@@ -37,8 +37,8 @@
   ],
   "category_fa": "مصرف مواد غذایی",
   "title_fa": "مصرف سرانه محصولات محرک",
-  "last_updated": "2023",
-  "data_sha256": "b6076148c30fb4f7f60aa598f36341594c2826281396328aa08501ea49e6508a",
+  "last_updated": "2024",
+  "data_sha256": "f02ebe3fd2cae15c5ac99f771a221521f8beedbe4a11f6f64ad505a15e86906b",
   "update_cadence": "annually",
   "source": "faostat-fbs+fbsh",
   "method": "Nominal figures are the source figures. Constant 2015 US$ (World Bank) is local prices converted at the 2015 exchange rate. US$ adjusted with US CPI-U, base 2015, multiplies a nominal dollar amount by (CPI-U 2015 / CPI-U of that year); CPI-U is the BLS annual average of FRED CPIAUCSL, rebased to 2015=100. Rial and toman series for Iran, when a real series is offered, use the Iranian CPI in data/processed/deflators_annual.json, base 2015. A real series is not a substitute for the nominal series.",

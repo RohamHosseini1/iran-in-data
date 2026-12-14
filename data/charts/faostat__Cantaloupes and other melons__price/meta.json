@@ -3,7 +3,7 @@
   "title": "Cantaloupes and other melons, Producer Price",
   "category": "Agriculture Prices",
   "sources": "faostat-pp+pa",
-  "n_rows": 1585,
+  "n_rows": 1717,
   "year_range": [
     "1966",
     "2025"
@@ -38,7 +38,7 @@
   "category_fa": "قیمت‌های کشاورزی",
   "title_fa": "قیمت تولیدکننده طالبی و سایر خربزه‌ها",
   "last_updated": "2025",
-  "data_sha256": "9c14222f1ab4e1505d797d9d5a9a3fef740060f5c8d9ddc12ad58f596eaa4568",
+  "data_sha256": "6939791d7c9844556183a9b7d8089d5c64e3cbf9ba879b6affbeb637482fcf2e",
   "update_cadence": "annually",
   "source": "faostat-pp+pa",
   "method": "Nominal figures are the source figures. Constant 2015 US$ (World Bank) is local prices converted at the 2015 exchange rate. US$ adjusted with US CPI-U, base 2015, multiplies a nominal dollar amount by (CPI-U 2015 / CPI-U of that year); CPI-U is the BLS annual average of FRED CPIAUCSL, rebased to 2015=100. Rial and toman series for Iran, when a real series is offered, use the Iranian CPI in data/processed/deflators_annual.json, base 2015. A real series is not a substitute for the nominal series.",

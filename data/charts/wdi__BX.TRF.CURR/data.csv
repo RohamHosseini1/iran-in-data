@@ -46,9 +46,9 @@ ARG,Argentina,2019,2528576056.946982,,BX.TRF.CURR.CD,"Secondary income receipts 
 ARG,Argentina,2020,2346545213.149252,,BX.TRF.CURR.CD,"Secondary income receipts (BoP, current US$)",wdi,false
 ARG,Argentina,2021,2902665229.418286,,BX.TRF.CURR.CD,"Secondary income receipts (BoP, current US$)",wdi,false
 ARG,Argentina,2022,3478007825.691488,,BX.TRF.CURR.CD,"Secondary income receipts (BoP, current US$)",wdi,false
-ARG,Argentina,2023,3465831982.446889,,BX.TRF.CURR.CD,"Secondary income receipts (BoP, current US$)",wdi,false
+ARG,Argentina,2023,3466993717.75,,BX.TRF.CURR.CD,"Secondary income receipts (BoP, current US$)",wdi,false
 ARG,Argentina,2024,3891388544.963618,,BX.TRF.CURR.CD,"Secondary income receipts (BoP, current US$)",wdi,false
-ARG,Argentina,2025,4656679280.88942,,BX.TRF.CURR.CD,"Secondary income receipts (BoP, current US$)",wdi,false
+ARG,Argentina,2025,4652856395.17,,BX.TRF.CURR.CD,"Secondary income receipts (BoP, current US$)",wdi,false
 IRN,Iran,1989,2500000000,,BX.TRF.CURR.CD,"Secondary income receipts (BoP, current US$)",wdi,false
 IRN,Iran,1990,2500000000,,BX.TRF.CURR.CD,"Secondary income receipts (BoP, current US$)",wdi,false
 IRN,Iran,1991,2000000000,,BX.TRF.CURR.CD,"Secondary income receipts (BoP, current US$)",wdi,false
@@ -251,7 +251,7 @@ ESP,Spain,2021,27155817938.96116,,BX.TRF.CURR.CD,"Secondary income receipts (BoP
 ESP,Spain,2022,25821578969.66999,,BX.TRF.CURR.CD,"Secondary income receipts (BoP, current US$)",wdi,false
 ESP,Spain,2023,30200901093.30675,,BX.TRF.CURR.CD,"Secondary income receipts (BoP, current US$)",wdi,false
 ESP,Spain,2024,31312948630.59211,,BX.TRF.CURR.CD,"Secondary income receipts (BoP, current US$)",wdi,false
-ESP,Spain,2025,33643791854.43254,,BX.TRF.CURR.CD,"Secondary income receipts (BoP, current US$)",wdi,false
+ESP,Spain,2025,33796199506,,BX.TRF.CURR.CD,"Secondary income receipts (BoP, current US$)",wdi,false
 TUR,Turkey,1974,1508000000,,BX.TRF.CURR.CD,"Secondary income receipts (BoP, current US$)",wdi,false
 TUR,Turkey,1975,1449000000,,BX.TRF.CURR.CD,"Secondary income receipts (BoP, current US$)",wdi,false
 TUR,Turkey,1976,1134000000,,BX.TRF.CURR.CD,"Secondary income receipts (BoP, current US$)",wdi,false
@@ -347,16 +347,16 @@ USA,United States,2010,91914000000,,BX.TRF.CURR.CD,"Secondary income receipts (B
 USA,United States,2011,101654000000,,BX.TRF.CURR.CD,"Secondary income receipts (BoP, current US$)",wdi,false
 USA,United States,2012,112065000000,,BX.TRF.CURR.CD,"Secondary income receipts (BoP, current US$)",wdi,false
 USA,United States,2013,125789000000,,BX.TRF.CURR.CD,"Secondary income receipts (BoP, current US$)",wdi,false
-USA,United States,2014,140589000000,,BX.TRF.CURR.CD,"Secondary income receipts (BoP, current US$)",wdi,false
+USA,United States,2014,140577000000,,BX.TRF.CURR.CD,"Secondary income receipts (BoP, current US$)",wdi,false
 USA,United States,2015,132864000000,,BX.TRF.CURR.CD,"Secondary income receipts (BoP, current US$)",wdi,false
 USA,United States,2016,141125000000,,BX.TRF.CURR.CD,"Secondary income receipts (BoP, current US$)",wdi,false
 USA,United States,2017,160514000000,,BX.TRF.CURR.CD,"Secondary income receipts (BoP, current US$)",wdi,false
-USA,United States,2018,148504000000,,BX.TRF.CURR.CD,"Secondary income receipts (BoP, current US$)",wdi,false
+USA,United States,2018,148501000000,,BX.TRF.CURR.CD,"Secondary income receipts (BoP, current US$)",wdi,false
 USA,United States,2019,156682000000,,BX.TRF.CURR.CD,"Secondary income receipts (BoP, current US$)",wdi,false
-USA,United States,2020,167278000000,,BX.TRF.CURR.CD,"Secondary income receipts (BoP, current US$)",wdi,false
+USA,United States,2020,165662000000,,BX.TRF.CURR.CD,"Secondary income receipts (BoP, current US$)",wdi,false
 USA,United States,2021,175170000000,,BX.TRF.CURR.CD,"Secondary income receipts (BoP, current US$)",wdi,false
-USA,United States,2022,186101000000,,BX.TRF.CURR.CD,"Secondary income receipts (BoP, current US$)",wdi,false
-USA,United States,2023,193979000000,,BX.TRF.CURR.CD,"Secondary income receipts (BoP, current US$)",wdi,false
+USA,United States,2022,186428000000,,BX.TRF.CURR.CD,"Secondary income receipts (BoP, current US$)",wdi,false
+USA,United States,2023,193058000000,,BX.TRF.CURR.CD,"Secondary income receipts (BoP, current US$)",wdi,false
 USA,United States,2024,187902000000,,BX.TRF.CURR.CD,"Secondary income receipts (BoP, current US$)",wdi,false
 USA,United States,2025,185021000000,,BX.TRF.CURR.CD,"Secondary income receipts (BoP, current US$)",wdi,false
 VEN,Venezuela,1970,2000000,,BX.TRF.CURR.CD,"Secondary income receipts (BoP, current US$)",wdi,false
@@ -394,7 +394,7 @@ VEN,Venezuela,2005,258000000,,BX.TRF.CURR.CD,"Secondary income receipts (BoP, cu
 VEN,Venezuela,2006,309000000,,BX.TRF.CURR.CD,"Secondary income receipts (BoP, current US$)",wdi,false
 VEN,Venezuela,2007,617000000,,BX.TRF.CURR.CD,"Secondary income receipts (BoP, current US$)",wdi,false
 VEN,Venezuela,2008,799000000,,BX.TRF.CURR.CD,"Secondary income receipts (BoP, current US$)",wdi,false
-VEN,Venezuela,2009,1147000000,,BX.TRF.CURR.CD,"Secondary income receipts (BoP, current US$)",wdi,false
+VEN,Venezuela,2009,1151000000,,BX.TRF.CURR.CD,"Secondary income receipts (BoP, current US$)",wdi,false
 VEN,Venezuela,2010,638000000,,BX.TRF.CURR.CD,"Secondary income receipts (BoP, current US$)",wdi,false
 VEN,Venezuela,2011,524000000,,BX.TRF.CURR.CD,"Secondary income receipts (BoP, current US$)",wdi,false
 VEN,Venezuela,2012,716000000,,BX.TRF.CURR.CD,"Secondary income receipts (BoP, current US$)",wdi,false
@@ -809,3 +809,8 @@ IRQ,Iraq,2021,1618000000,,BX.TRF.CURR.CD,"Secondary income receipts (BoP, curren
 IRQ,Iraq,2022,1742900000,,BX.TRF.CURR.CD,"Secondary income receipts (BoP, current US$)",wdi,
 IRQ,Iraq,2023,1727000000,,BX.TRF.CURR.CD,"Secondary income receipts (BoP, current US$)",wdi,
 IRQ,Iraq,2024,1244300000,,BX.TRF.CURR.CD,"Secondary income receipts (BoP, current US$)",wdi,
+TUR,Turkey,2025,4866000000,,BX.TRF.CURR.CD,"Secondary income receipts (BoP, current US$)",wdi,false
+VEN,Venezuela,2020,2744000000,,BX.TRF.CURR.CD,"Secondary income receipts (BoP, current US$)",wdi,false
+VEN,Venezuela,2018,2228000000,,BX.TRF.CURR.CD,"Secondary income receipts (BoP, current US$)",wdi,false
+VEN,Venezuela,2017,1007000000,,BX.TRF.CURR.CD,"Secondary income receipts (BoP, current US$)",wdi,false
+IRQ,Iraq,2025,1033400000,,BX.TRF.CURR.CD,"Secondary income receipts (BoP, current US$)",wdi,

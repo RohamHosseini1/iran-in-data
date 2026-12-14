@@ -3,7 +3,7 @@
   "title": "Rice, Producer Price",
   "category": "Agriculture Prices",
   "sources": "faostat-pp+pa",
-  "n_rows": 2218,
+  "n_rows": 2372,
   "year_range": [
     "1966",
     "2025"
@@ -37,7 +37,7 @@
   "category_fa": "قیمت‌های کشاورزی",
   "title_fa": "قیمت تولیدکننده برنج",
   "last_updated": "2025",
-  "data_sha256": "fdd4f9b2aecb7c558c6b5f4a18c6509c5cf28f350a967e4b16c977f5bb4cb68c",
+  "data_sha256": "386137ed0095317c331d99e75b789f9418b9bf892be0d7b55ad76ceb3f2823c7",
   "update_cadence": "annually",
   "source": "faostat-pp+pa",
   "method": "Nominal figures are the source figures. Constant 2015 US$ (World Bank) is local prices converted at the 2015 exchange rate. US$ adjusted with US CPI-U, base 2015, multiplies a nominal dollar amount by (CPI-U 2015 / CPI-U of that year); CPI-U is the BLS annual average of FRED CPIAUCSL, rebased to 2015=100. Rial and toman series for Iran, when a real series is offered, use the Iranian CPI in data/processed/deflators_annual.json, base 2015. A real series is not a substitute for the nominal series.",

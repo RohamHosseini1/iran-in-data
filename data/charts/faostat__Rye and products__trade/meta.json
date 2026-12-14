@@ -3,10 +3,10 @@
   "title": "Rye and products, Imports and Exports",
   "category": "Agriculture Trade",
   "sources": "faostat-fbs+fbsh",
-  "n_rows": 858,
+  "n_rows": 883,
   "year_range": [
     "1961",
-    "2023"
+    "2024"
   ],
   "countries": [
     "ARG",
@@ -37,8 +37,8 @@
   ],
   "category_fa": "تجارت کشاورزی",
   "title_fa": "صادرات و واردات چاودار و فرآورده‌های آن",
-  "last_updated": "2023",
-  "data_sha256": "3847f1cfff15618ceb0ed9e43d9873ddccd53428d2d0b885ca8c88c0318e02f1",
+  "last_updated": "2024",
+  "data_sha256": "3fbe02769c4419b9320c7b1a4fb35a59c777a16b0743d17ec7f6a7220c57b724",
   "update_cadence": "annually",
   "source": "faostat-fbs+fbsh",
   "method": "Nominal figures are the source figures. Constant 2015 US$ (World Bank) is local prices converted at the 2015 exchange rate. US$ adjusted with US CPI-U, base 2015, multiplies a nominal dollar amount by (CPI-U 2015 / CPI-U of that year); CPI-U is the BLS annual average of FRED CPIAUCSL, rebased to 2015=100. Rial and toman series for Iran, when a real series is offered, use the Iranian CPI in data/processed/deflators_annual.json, base 2015. A real series is not a substitute for the nominal series.",

@@ -3,7 +3,7 @@
   "title": "Cotton seed, Producer Price",
   "category": "Agriculture Prices",
   "sources": "faostat-pp+pa",
-  "n_rows": 644,
+  "n_rows": 682,
   "year_range": [
     "1966",
     "2025"
@@ -34,7 +34,7 @@
   "category_fa": "قیمت‌های کشاورزی",
   "title_fa": "قیمت تولیدکننده دانه پنبه",
   "last_updated": "2025",
-  "data_sha256": "3dabe5c55bf559bc9ccaab60c312c270dc008e3025576ac6a0745db7fd04b788",
+  "data_sha256": "e535ea0512cfcb187b5b2f9876a86409338e4b447541ad876c49b4c907dd2512",
   "update_cadence": "annually",
   "source": "faostat-pp+pa",
   "method": "Nominal figures are the source figures. Constant 2015 US$ (World Bank) is local prices converted at the 2015 exchange rate. US$ adjusted with US CPI-U, base 2015, multiplies a nominal dollar amount by (CPI-U 2015 / CPI-U of that year); CPI-U is the BLS annual average of FRED CPIAUCSL, rebased to 2015=100. Rial and toman series for Iran, when a real series is offered, use the Iranian CPI in data/processed/deflators_annual.json, base 2015. A real series is not a substitute for the nominal series.",

@@ -3,7 +3,7 @@
   "title": "Net primary income",
   "category": "Balance of Payments (Net)",
   "sources": "wdi",
-  "n_rows": 950,
+  "n_rows": 960,
   "year_range": [
     "1970",
     "2025"
@@ -38,7 +38,7 @@
   "category_fa": "تراز پرداخت‌ها (خالص)",
   "title_fa": "درآمد اولیه خالص",
   "last_updated": "2025",
-  "data_sha256": "46450dadea10e988f8b36b2f9b6d5a4c6261bff6d1847886074c2c4d2e97192f",
+  "data_sha256": "c3eb66bee35602362274fb388c909a8b83856e689f3c0f5163795b061feecc05",
   "update_cadence": "quarterly",
   "source": "wdi",
   "method": "Nominal figures are the source figures. Constant 2015 US$ (World Bank) is local prices converted at the 2015 exchange rate. US$ adjusted with US CPI-U, base 2015, multiplies a nominal dollar amount by (CPI-U 2015 / CPI-U of that year); CPI-U is the BLS annual average of FRED CPIAUCSL, rebased to 2015=100. Rial and toman series for Iran, when a real series is offered, use the Iranian CPI in data/processed/deflators_annual.json, base 2015. A real series is not a substitute for the nominal series.",

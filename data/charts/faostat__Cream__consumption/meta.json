@@ -3,10 +3,10 @@
   "title": "Cream, Food Consumption",
   "category": "Food Consumption",
   "sources": "faostat-fbs+fbsh",
-  "n_rows": 1192,
+  "n_rows": 1214,
   "year_range": [
     "1961",
-    "2023"
+    "2024"
   ],
   "countries": [
     "ARG",
@@ -37,8 +37,8 @@
   ],
   "category_fa": "مصرف مواد غذایی",
   "title_fa": "مصرف سرانه خامه",
-  "last_updated": "2023",
-  "data_sha256": "c09587bac1ded7c1e562c608421f0fd354ef57805176156c14b8b25e4344893b",
+  "last_updated": "2024",
+  "data_sha256": "e5e1c89f591cd00c67cab9129fbe7befeab500be0edd3bdccaf7a269d9bf68b7",
   "update_cadence": "annually",
   "source": "faostat-fbs+fbsh",
   "method": "Nominal figures are the source figures. Constant 2015 US$ (World Bank) is local prices converted at the 2015 exchange rate. US$ adjusted with US CPI-U, base 2015, multiplies a nominal dollar amount by (CPI-U 2015 / CPI-U of that year); CPI-U is the BLS annual average of FRED CPIAUCSL, rebased to 2015=100. Rial and toman series for Iran, when a real series is offered, use the Iranian CPI in data/processed/deflators_annual.json, base 2015. A real series is not a substitute for the nominal series.",

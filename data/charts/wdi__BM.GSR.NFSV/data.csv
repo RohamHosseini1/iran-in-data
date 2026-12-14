@@ -46,7 +46,7 @@ ARG,Argentina,2019,19645594222.0304,,BM.GSR.NFSV.CD,"Service imports (BoP, curre
 ARG,Argentina,2020,12028020373.25807,,BM.GSR.NFSV.CD,"Service imports (BoP, current US$)",wdi,false
 ARG,Argentina,2021,13288827175.81074,,BM.GSR.NFSV.CD,"Service imports (BoP, current US$)",wdi,false
 ARG,Argentina,2022,21190721716.63893,,BM.GSR.NFSV.CD,"Service imports (BoP, current US$)",wdi,false
-ARG,Argentina,2023,22572253726.78304,,BM.GSR.NFSV.CD,"Service imports (BoP, current US$)",wdi,false
+ARG,Argentina,2023,22696657399.7,,BM.GSR.NFSV.CD,"Service imports (BoP, current US$)",wdi,false
 ARG,Argentina,2024,22916771396.15093,,BM.GSR.NFSV.CD,"Service imports (BoP, current US$)",wdi,false
 ARG,Argentina,2025,29272416851.6603,,BM.GSR.NFSV.CD,"Service imports (BoP, current US$)",wdi,false
 IRN,Iran,1976,5773000000,,BM.GSR.NFSV.CD,"Service imports (BoP, current US$)",wdi,false
@@ -210,8 +210,8 @@ RUS,Russia,2020,64748160000,,BM.GSR.NFSV.CD,"Service imports (BoP, current US$)"
 RUS,Russia,2021,75875710000,,BM.GSR.NFSV.CD,"Service imports (BoP, current US$)",wdi,false
 RUS,Russia,2022,70874368684.2795,,BM.GSR.NFSV.CD,"Service imports (BoP, current US$)",wdi,false
 RUS,Russia,2023,76611480000,,BM.GSR.NFSV.CD,"Service imports (BoP, current US$)",wdi,false
-RUS,Russia,2024,81453110000,,BM.GSR.NFSV.CD,"Service imports (BoP, current US$)",wdi,false
-RUS,Russia,2025,94841060000,,BM.GSR.NFSV.CD,"Service imports (BoP, current US$)",wdi,false
+RUS,Russia,2024,81306040000,,BM.GSR.NFSV.CD,"Service imports (BoP, current US$)",wdi,false
+RUS,Russia,2025,94898680000,,BM.GSR.NFSV.CD,"Service imports (BoP, current US$)",wdi,false
 SAU,Saudi Arabia,1971,374429211.6707423,,BM.GSR.NFSV.CD,"Service imports (BoP, current US$)",wdi,false
 SAU,Saudi Arabia,1972,509077355.1997955,,BM.GSR.NFSV.CD,"Service imports (BoP, current US$)",wdi,false
 SAU,Saudi Arabia,1973,955055972.4046679,,BM.GSR.NFSV.CD,"Service imports (BoP, current US$)",wdi,false
@@ -317,7 +317,7 @@ ESP,Spain,2021,77517344277.9944,,BM.GSR.NFSV.CD,"Service imports (BoP, current U
 ESP,Spain,2022,88304601204.01813,,BM.GSR.NFSV.CD,"Service imports (BoP, current US$)",wdi,false
 ESP,Spain,2023,94571096401.72708,,BM.GSR.NFSV.CD,"Service imports (BoP, current US$)",wdi,false
 ESP,Spain,2024,111348287450.832,,BM.GSR.NFSV.CD,"Service imports (BoP, current US$)",wdi,false
-ESP,Spain,2025,126785501113.0793,,BM.GSR.NFSV.CD,"Service imports (BoP, current US$)",wdi,false
+ESP,Spain,2025,127089152999,,BM.GSR.NFSV.CD,"Service imports (BoP, current US$)",wdi,false
 TUR,Turkey,1974,366000000,,BM.GSR.NFSV.CD,"Service imports (BoP, current US$)",wdi,false
 TUR,Turkey,1975,436000000,,BM.GSR.NFSV.CD,"Service imports (BoP, current US$)",wdi,false
 TUR,Turkey,1976,517000000,,BM.GSR.NFSV.CD,"Service imports (BoP, current US$)",wdi,false
@@ -424,7 +424,7 @@ USA,United States,2021,572302000000,,BM.GSR.NFSV.CD,"Service imports (BoP, curre
 USA,United States,2022,712037000000,,BM.GSR.NFSV.CD,"Service imports (BoP, current US$)",wdi,false
 USA,United States,2023,761796000000,,BM.GSR.NFSV.CD,"Service imports (BoP, current US$)",wdi,false
 USA,United States,2024,840880000000,,BM.GSR.NFSV.CD,"Service imports (BoP, current US$)",wdi,false
-USA,United States,2025,903282000000,,BM.GSR.NFSV.CD,"Service imports (BoP, current US$)",wdi,false
+USA,United States,2025,910236000000,,BM.GSR.NFSV.CD,"Service imports (BoP, current US$)",wdi,false
 VEN,Venezuela,1970,525000000,,BM.GSR.NFSV.CD,"Service imports (BoP, current US$)",wdi,false
 VEN,Venezuela,1971,594000000,,BM.GSR.NFSV.CD,"Service imports (BoP, current US$)",wdi,false
 VEN,Venezuela,1972,665000000,,BM.GSR.NFSV.CD,"Service imports (BoP, current US$)",wdi,false
@@ -462,14 +462,14 @@ VEN,Venezuela,2003,3520000000,,BM.GSR.NFSV.CD,"Service imports (BoP, current US$
 VEN,Venezuela,2004,4505000000,,BM.GSR.NFSV.CD,"Service imports (BoP, current US$)",wdi,false
 VEN,Venezuela,2005,5345000000,,BM.GSR.NFSV.CD,"Service imports (BoP, current US$)",wdi,false
 VEN,Venezuela,2006,5990000000,,BM.GSR.NFSV.CD,"Service imports (BoP, current US$)",wdi,false
-VEN,Venezuela,2007,11006000000,,BM.GSR.NFSV.CD,"Service imports (BoP, current US$)",wdi,false
-VEN,Venezuela,2008,13274000000,,BM.GSR.NFSV.CD,"Service imports (BoP, current US$)",wdi,false
+VEN,Venezuela,2007,11008000000,,BM.GSR.NFSV.CD,"Service imports (BoP, current US$)",wdi,false
+VEN,Venezuela,2008,13273000000,,BM.GSR.NFSV.CD,"Service imports (BoP, current US$)",wdi,false
 VEN,Venezuela,2009,13348000000,,BM.GSR.NFSV.CD,"Service imports (BoP, current US$)",wdi,false
 VEN,Venezuela,2010,14336000000,,BM.GSR.NFSV.CD,"Service imports (BoP, current US$)",wdi,false
-VEN,Venezuela,2011,16890000000,,BM.GSR.NFSV.CD,"Service imports (BoP, current US$)",wdi,false
-VEN,Venezuela,2012,19428000000,,BM.GSR.NFSV.CD,"Service imports (BoP, current US$)",wdi,false
-VEN,Venezuela,2013,19285000000,,BM.GSR.NFSV.CD,"Service imports (BoP, current US$)",wdi,false
-VEN,Venezuela,2014,17028000000,,BM.GSR.NFSV.CD,"Service imports (BoP, current US$)",wdi,false
+VEN,Venezuela,2011,16979000000,,BM.GSR.NFSV.CD,"Service imports (BoP, current US$)",wdi,false
+VEN,Venezuela,2012,19298000000,,BM.GSR.NFSV.CD,"Service imports (BoP, current US$)",wdi,false
+VEN,Venezuela,2013,19283000000,,BM.GSR.NFSV.CD,"Service imports (BoP, current US$)",wdi,false
+VEN,Venezuela,2014,17123000000,,BM.GSR.NFSV.CD,"Service imports (BoP, current US$)",wdi,false
 VEN,Venezuela,2015,13826000000,,BM.GSR.NFSV.CD,"Service imports (BoP, current US$)",wdi,false
 VEN,Venezuela,2016,9472000000,,BM.GSR.NFSV.CD,"Service imports (BoP, current US$)",wdi,false
 ARG,Argentina,1976,2971650061.7397,constant 2015 US$ (computed),BM.GSR.NFSV.COMPUTED_REAL_2015USD,"Service imports (BoP, current US$) (computed real, 2015 US$)",wdi,true
@@ -949,3 +949,14 @@ IRQ,Iraq,2021,15985800000,,BM.GSR.NFSV.CD,"Service imports (BoP, current US$)",w
 IRQ,Iraq,2022,22246700000,,BM.GSR.NFSV.CD,"Service imports (BoP, current US$)",wdi,
 IRQ,Iraq,2023,25226700000,,BM.GSR.NFSV.CD,"Service imports (BoP, current US$)",wdi,
 IRQ,Iraq,2024,30218600000,,BM.GSR.NFSV.CD,"Service imports (BoP, current US$)",wdi,
+TUR,Turkey,2025,59101000000,,BM.GSR.NFSV.CD,"Service imports (BoP, current US$)",wdi,false
+VEN,Venezuela,2025,6059000000,,BM.GSR.NFSV.CD,"Service imports (BoP, current US$)",wdi,false
+VEN,Venezuela,2024,5954000000,,BM.GSR.NFSV.CD,"Service imports (BoP, current US$)",wdi,false
+VEN,Venezuela,2023,5703000000,,BM.GSR.NFSV.CD,"Service imports (BoP, current US$)",wdi,false
+VEN,Venezuela,2022,5552000000,,BM.GSR.NFSV.CD,"Service imports (BoP, current US$)",wdi,false
+VEN,Venezuela,2021,5617000000,,BM.GSR.NFSV.CD,"Service imports (BoP, current US$)",wdi,false
+VEN,Venezuela,2020,4647000000,,BM.GSR.NFSV.CD,"Service imports (BoP, current US$)",wdi,false
+VEN,Venezuela,2019,7177000000,,BM.GSR.NFSV.CD,"Service imports (BoP, current US$)",wdi,false
+VEN,Venezuela,2018,7431000000,,BM.GSR.NFSV.CD,"Service imports (BoP, current US$)",wdi,false
+VEN,Venezuela,2017,9931000000,,BM.GSR.NFSV.CD,"Service imports (BoP, current US$)",wdi,false
+IRQ,Iraq,2025,26867100000,,BM.GSR.NFSV.CD,"Service imports (BoP, current US$)",wdi,

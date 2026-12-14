@@ -3,7 +3,7 @@
   "title": "Natural honey, Producer Price",
   "category": "Agriculture Prices",
   "sources": "faostat-pp+pa",
-  "n_rows": 1459,
+  "n_rows": 1585,
   "year_range": [
     "1966",
     "2025"
@@ -37,7 +37,7 @@
   "category_fa": "قیمت‌های کشاورزی",
   "title_fa": "قیمت تولیدکننده عسل طبیعی",
   "last_updated": "2025",
-  "data_sha256": "e776bc656e0246f6cd9ace3bb6a92bc429647f18307170e53514321003e66d9d",
+  "data_sha256": "b574de37b4d51b032ac8abf0d471eb04804855600b46229a3eb75e66b59ab944",
   "update_cadence": "annually",
   "source": "faostat-pp+pa",
   "method": "Nominal figures are the source figures. Constant 2015 US$ (World Bank) is local prices converted at the 2015 exchange rate. US$ adjusted with US CPI-U, base 2015, multiplies a nominal dollar amount by (CPI-U 2015 / CPI-U of that year); CPI-U is the BLS annual average of FRED CPIAUCSL, rebased to 2015=100. Rial and toman series for Iran, when a real series is offered, use the Iranian CPI in data/processed/deflators_annual.json, base 2015. A real series is not a substitute for the nominal series.",

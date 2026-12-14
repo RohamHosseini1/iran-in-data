@@ -3,7 +3,7 @@
   "title": "Alternative and nuclear energy (% of total energy use)",
   "category": "Energy",
   "sources": "wdi",
-  "n_rows": 380,
+  "n_rows": 385,
   "year_range": [
     "1990",
     "2024"
@@ -32,7 +32,7 @@
   "category_fa": "انرژی",
   "title_fa": "انرژی جایگزین و هسته‌ای (درصد از کل مصرف انرژی)",
   "last_updated": "2024",
-  "data_sha256": "ec36b672274344a75b42876c490cd5071d5dc4d3beb7ef5913bd0c59d992e38d",
+  "data_sha256": "5f848c98194563f040fa9638f320bfab9235506fdebcf2dadd388a8e2e673368",
   "update_cadence": "quarterly",
   "source": "wdi",
   "method": "Nominal figures are the source figures. Constant 2015 US$ (World Bank) is local prices converted at the 2015 exchange rate. US$ adjusted with US CPI-U, base 2015, multiplies a nominal dollar amount by (CPI-U 2015 / CPI-U of that year); CPI-U is the BLS annual average of FRED CPIAUCSL, rebased to 2015=100. Rial and toman series for Iran, when a real series is offered, use the Iranian CPI in data/processed/deflators_annual.json, base 2015. A real series is not a substitute for the nominal series.",

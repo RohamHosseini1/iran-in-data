@@ -3,7 +3,7 @@
   "title": "Sugar cane, Producer Price",
   "category": "Agriculture Prices",
   "sources": "faostat-pp+pa",
-  "n_rows": 566,
+  "n_rows": 621,
   "year_range": [
     "1966",
     "2025"
@@ -32,7 +32,7 @@
   "category_fa": "قیمت‌های کشاورزی",
   "title_fa": "قیمت تولیدکننده نیشکر",
   "last_updated": "2025",
-  "data_sha256": "5017e6f8ed5fd4b52ee12f7260e9c5003005bf6d732892cb53d9a04c65f392b4",
+  "data_sha256": "993cb57b3d5e9aede0d67986e91544fc67e47bc2e0b76813da617cb84dc7bf3f",
   "update_cadence": "annually",
   "source": "faostat-pp+pa",
   "method": "Nominal figures are the source figures. Constant 2015 US$ (World Bank) is local prices converted at the 2015 exchange rate. US$ adjusted with US CPI-U, base 2015, multiplies a nominal dollar amount by (CPI-U 2015 / CPI-U of that year); CPI-U is the BLS annual average of FRED CPIAUCSL, rebased to 2015=100. Rial and toman series for Iran, when a real series is offered, use the Iranian CPI in data/processed/deflators_annual.json, base 2015. A real series is not a substitute for the nominal series.",

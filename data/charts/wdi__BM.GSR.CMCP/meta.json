@@ -3,7 +3,7 @@
   "title": "Communications, computer, etc. (% of service imports, BoP)",
   "category": "Balance of Payments (Payments)",
   "sources": "wdi",
-  "n_rows": 479,
+  "n_rows": 490,
   "year_range": [
     "1970",
     "2025"
@@ -32,7 +32,7 @@
   "category_fa": "تراز پرداخت‌ها (پرداخت‌ها)",
   "title_fa": "ارتباطات، رایانه و موارد مشابه (درصد از واردات خدمات، موازنه پرداخت‌ها)",
   "last_updated": "2025",
-  "data_sha256": "d35dfa35001a64358b5b5152ef075f496743acc5426a585845ad1469f15427bc",
+  "data_sha256": "d9268cbdde3e9daf0fda196bdfa7565d80ee44cb13694adfa518e89b5ed2438b",
   "update_cadence": "quarterly",
   "source": "wdi",
   "method": "Nominal figures are the source figures. Constant 2015 US$ (World Bank) is local prices converted at the 2015 exchange rate. US$ adjusted with US CPI-U, base 2015, multiplies a nominal dollar amount by (CPI-U 2015 / CPI-U of that year); CPI-U is the BLS annual average of FRED CPIAUCSL, rebased to 2015=100. Rial and toman series for Iran, when a real series is offered, use the Iranian CPI in data/processed/deflators_annual.json, base 2015. A real series is not a substitute for the nominal series.",

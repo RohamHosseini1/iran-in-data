@@ -3,10 +3,10 @@
   "title": "Rice and products, Food Consumption",
   "category": "Food Consumption",
   "sources": "faostat-fbs+fbsh",
-  "n_rows": 308,
+  "n_rows": 330,
   "year_range": [
     "2010",
-    "2023"
+    "2024"
   ],
   "countries": [
     "ARG",
@@ -37,8 +37,8 @@
   ],
   "category_fa": "مصرف مواد غذایی",
   "title_fa": "مصرف سرانه برنج و فرآورده‌های آن",
-  "last_updated": "2023",
-  "data_sha256": "83fa787766936bd9ff300062cb7eb023258af1c216d17a8b486bbf7dc94ad877",
+  "last_updated": "2024",
+  "data_sha256": "2bddf317ced9475c0359a97bb0ae672980220611e33c05905e9d061672b6ff99",
   "update_cadence": "annually",
   "source": "faostat-fbs+fbsh",
   "method": "Nominal figures are the source figures. Constant 2015 US$ (World Bank) is local prices converted at the 2015 exchange rate. US$ adjusted with US CPI-U, base 2015, multiplies a nominal dollar amount by (CPI-U 2015 / CPI-U of that year); CPI-U is the BLS annual average of FRED CPIAUCSL, rebased to 2015=100. Rial and toman series for Iran, when a real series is offered, use the Iranian CPI in data/processed/deflators_annual.json, base 2015. A real series is not a substitute for the nominal series.",

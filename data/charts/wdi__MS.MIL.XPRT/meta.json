@@ -3,10 +3,10 @@
   "title": "Arms exports (SIPRI trend indicator values)",
   "category": "Military Expenditure",
   "sources": "wdi",
-  "n_rows": 404,
+  "n_rows": 412,
   "year_range": [
     "1960",
-    "2024"
+    "2025"
   ],
   "countries": [
     "ARG",
@@ -31,8 +31,8 @@
   ],
   "category_fa": "هزینه‌های نظامی",
   "title_fa": "صادرات تسلیحات (شاخص روند SIPRI)",
-  "last_updated": "2024",
-  "data_sha256": "4f26707ab8e0a0e223b25b528ec92944c092feb2197895ce3a88d10f57a71e47",
+  "last_updated": "2025",
+  "data_sha256": "1af10429f3028852ab9ce9efe2a1af5ce87f499f79b341e8f68616a3d7356606",
   "update_cadence": "quarterly",
   "source": "wdi",
   "method": "Nominal figures are the source figures. Constant 2015 US$ (World Bank) is local prices converted at the 2015 exchange rate. US$ adjusted with US CPI-U, base 2015, multiplies a nominal dollar amount by (CPI-U 2015 / CPI-U of that year); CPI-U is the BLS annual average of FRED CPIAUCSL, rebased to 2015=100. Rial and toman series for Iran, when a real series is offered, use the Iranian CPI in data/processed/deflators_annual.json, base 2015. A real series is not a substitute for the nominal series.",

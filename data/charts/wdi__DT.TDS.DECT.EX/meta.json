@@ -3,10 +3,10 @@
   "title": "Total debt service (% of exports of goods, services and primary income)",
   "category": "External Debt",
   "sources": "wdi",
-  "n_rows": 186,
+  "n_rows": 190,
   "year_range": [
     "1974",
-    "2024"
+    "2025"
   ],
   "countries": [
     "ARG",
@@ -25,8 +25,8 @@
   ],
   "category_fa": "بدهی خارجی",
   "title_fa": "کل بازپرداخت بدهی (درصد از صادرات کالا، خدمات و درآمد اولیه)",
-  "last_updated": "2024",
-  "data_sha256": "c462d5cceb5d0c2723ee1572b978d9d03712914aabd6bb46be2601fccf42421c",
+  "last_updated": "2025",
+  "data_sha256": "c54cedaa4e97318ff81c39a5c21280579ce9b82a9596037da120c5f282827763",
   "update_cadence": "quarterly",
   "source": "wdi",
   "method": "Nominal figures are the source figures. Constant 2015 US$ (World Bank) is local prices converted at the 2015 exchange rate. US$ adjusted with US CPI-U, base 2015, multiplies a nominal dollar amount by (CPI-U 2015 / CPI-U of that year); CPI-U is the BLS annual average of FRED CPIAUCSL, rebased to 2015=100. Rial and toman series for Iran, when a real series is offered, use the Iranian CPI in data/processed/deflators_annual.json, base 2015. A real series is not a substitute for the nominal series.",

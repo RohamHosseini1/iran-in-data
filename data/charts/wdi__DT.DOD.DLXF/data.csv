@@ -53,7 +53,7 @@ ARG,Argentina,2020,164122506208.7,,DT.DOD.DLXF.CD,"External debt stocks, long-te
 ARG,Argentina,2021,154323935797.3,,DT.DOD.DLXF.CD,"External debt stocks, long-term (DOD, current US$)",wdi,false
 ARG,Argentina,2022,147336783328.3,,DT.DOD.DLXF.CD,"External debt stocks, long-term (DOD, current US$)",wdi,false
 ARG,Argentina,2023,150066299250,,DT.DOD.DLXF.CD,"External debt stocks, long-term (DOD, current US$)",wdi,false
-ARG,Argentina,2024,146597154691.5,,DT.DOD.DLXF.CD,"External debt stocks, long-term (DOD, current US$)",wdi,false
+ARG,Argentina,2024,146614161692,,DT.DOD.DLXF.CD,"External debt stocks, long-term (DOD, current US$)",wdi,false
 IRN,Iran,1980,4618915613.2,,DT.DOD.DLXF.CD,"External debt stocks, long-term (DOD, current US$)",wdi,false
 IRN,Iran,1981,3901452516.3,,DT.DOD.DLXF.CD,"External debt stocks, long-term (DOD, current US$)",wdi,false
 IRN,Iran,1982,3500536474.8,,DT.DOD.DLXF.CD,"External debt stocks, long-term (DOD, current US$)",wdi,false
@@ -96,9 +96,9 @@ IRN,Iran,2018,1636813539.8,,DT.DOD.DLXF.CD,"External debt stocks, long-term (DOD
 IRN,Iran,2019,1284768138.3,,DT.DOD.DLXF.CD,"External debt stocks, long-term (DOD, current US$)",wdi,false
 IRN,Iran,2020,1312711442.7,,DT.DOD.DLXF.CD,"External debt stocks, long-term (DOD, current US$)",wdi,false
 IRN,Iran,2021,1059723274.2,,DT.DOD.DLXF.CD,"External debt stocks, long-term (DOD, current US$)",wdi,false
-IRN,Iran,2022,1124069185.2,,DT.DOD.DLXF.CD,"External debt stocks, long-term (DOD, current US$)",wdi,false
-IRN,Iran,2023,1115504480.3,,DT.DOD.DLXF.CD,"External debt stocks, long-term (DOD, current US$)",wdi,false
-IRN,Iran,2024,1050846047.1,,DT.DOD.DLXF.CD,"External debt stocks, long-term (DOD, current US$)",wdi,false
+IRN,Iran,2022,1123542998.4,,DT.DOD.DLXF.CD,"External debt stocks, long-term (DOD, current US$)",wdi,false
+IRN,Iran,2023,1117882001.5,,DT.DOD.DLXF.CD,"External debt stocks, long-term (DOD, current US$)",wdi,false
+IRN,Iran,2024,1053153611,,DT.DOD.DLXF.CD,"External debt stocks, long-term (DOD, current US$)",wdi,false
 RUS,Russia,1992,64571299242.1,,DT.DOD.DLXF.CD,"External debt stocks, long-term (DOD, current US$)",wdi,false
 RUS,Russia,1993,101701066418.2,,DT.DOD.DLXF.CD,"External debt stocks, long-term (DOD, current US$)",wdi,false
 RUS,Russia,1994,108301652541.7,,DT.DOD.DLXF.CD,"External debt stocks, long-term (DOD, current US$)",wdi,false
@@ -181,10 +181,10 @@ TUR,Turkey,2017,336190366273.6,,DT.DOD.DLXF.CD,"External debt stocks, long-term 
 TUR,Turkey,2018,332235603967.2,,DT.DOD.DLXF.CD,"External debt stocks, long-term (DOD, current US$)",wdi,false
 TUR,Turkey,2019,317415431130.3,,DT.DOD.DLXF.CD,"External debt stocks, long-term (DOD, current US$)",wdi,false
 TUR,Turkey,2020,316519087646,,DT.DOD.DLXF.CD,"External debt stocks, long-term (DOD, current US$)",wdi,false
-TUR,Turkey,2021,309089644050.1,,DT.DOD.DLXF.CD,"External debt stocks, long-term (DOD, current US$)",wdi,false
-TUR,Turkey,2022,300805112036.2,,DT.DOD.DLXF.CD,"External debt stocks, long-term (DOD, current US$)",wdi,false
-TUR,Turkey,2023,317528965149.4,,DT.DOD.DLXF.CD,"External debt stocks, long-term (DOD, current US$)",wdi,false
-TUR,Turkey,2024,329635182803.6,,DT.DOD.DLXF.CD,"External debt stocks, long-term (DOD, current US$)",wdi,false
+TUR,Turkey,2021,309118988584,,DT.DOD.DLXF.CD,"External debt stocks, long-term (DOD, current US$)",wdi,false
+TUR,Turkey,2022,300840212776,,DT.DOD.DLXF.CD,"External debt stocks, long-term (DOD, current US$)",wdi,false
+TUR,Turkey,2023,317616159594,,DT.DOD.DLXF.CD,"External debt stocks, long-term (DOD, current US$)",wdi,false
+TUR,Turkey,2024,331441188936,,DT.DOD.DLXF.CD,"External debt stocks, long-term (DOD, current US$)",wdi,false
 ARG,Argentina,1970,37273467333.2373,constant 2015 US$ (computed),DT.DOD.DLXF.COMPUTED_REAL_2015USD,"External debt stocks, long-term (DOD, current US$) (computed real, 2015 US$)",wdi,true
 ARG,Argentina,1971,35584866786.1837,constant 2015 US$ (computed),DT.DOD.DLXF.COMPUTED_REAL_2015USD,"External debt stocks, long-term (DOD, current US$) (computed real, 2015 US$)",wdi,true
 ARG,Argentina,1972,26117040054.0729,constant 2015 US$ (computed),DT.DOD.DLXF.COMPUTED_REAL_2015USD,"External debt stocks, long-term (DOD, current US$) (computed real, 2015 US$)",wdi,true
@@ -375,6 +375,10 @@ IRQ,Iraq,2018,22475314270.2,,DT.DOD.DLXF.CD,"External debt stocks, long-term (DO
 IRQ,Iraq,2019,22705596068.1,,DT.DOD.DLXF.CD,"External debt stocks, long-term (DOD, current US$)",wdi,
 IRQ,Iraq,2020,22804738064.5,,DT.DOD.DLXF.CD,"External debt stocks, long-term (DOD, current US$)",wdi,
 IRQ,Iraq,2021,20613870737.4,,DT.DOD.DLXF.CD,"External debt stocks, long-term (DOD, current US$)",wdi,
-IRQ,Iraq,2022,17935651987.7,,DT.DOD.DLXF.CD,"External debt stocks, long-term (DOD, current US$)",wdi,
+IRQ,Iraq,2022,17943020987.7,,DT.DOD.DLXF.CD,"External debt stocks, long-term (DOD, current US$)",wdi,
 IRQ,Iraq,2023,15685589004.2,,DT.DOD.DLXF.CD,"External debt stocks, long-term (DOD, current US$)",wdi,
 IRQ,Iraq,2024,13231630316.7,,DT.DOD.DLXF.CD,"External debt stocks, long-term (DOD, current US$)",wdi,
+ARG,Argentina,2025,165841020198,,DT.DOD.DLXF.CD,"External debt stocks, long-term (DOD, current US$)",wdi,false
+IRN,Iran,2025,1046418905.7,,DT.DOD.DLXF.CD,"External debt stocks, long-term (DOD, current US$)",wdi,false
+TUR,Turkey,2025,399455888655,,DT.DOD.DLXF.CD,"External debt stocks, long-term (DOD, current US$)",wdi,false
+IRQ,Iraq,2025,13441377298.5,,DT.DOD.DLXF.CD,"External debt stocks, long-term (DOD, current US$)",wdi,

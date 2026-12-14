@@ -3,7 +3,7 @@
   "title": "Households and NPISHs final consumption expenditure: linked series",
   "category": "Macro / Expenditure & Trade Aggregates",
   "sources": "wdi",
-  "n_rows": 358,
+  "n_rows": 359,
   "year_range": [
     "1990",
     "2025"
@@ -31,7 +31,7 @@
   "category_fa": "کلان / تجمیع‌های هزینه و تجارت",
   "title_fa": "مخارج مصرف نهایی خانوارها و نهادهای غیرانتفاعی خدمت‌رسان به خانوار (سری پیوسته)",
   "last_updated": "2025",
-  "data_sha256": "01d4148f62e5aeada2e14d90dabe9545f019ad1ace14ccac5c245697e294c987",
+  "data_sha256": "1632d408641a953954d674b93a47f75c91bc71e659e98834475215864e37fadd",
   "update_cadence": "quarterly",
   "source": "wdi",
   "method": "Nominal figures are the source figures. Constant 2015 US$ (World Bank) is local prices converted at the 2015 exchange rate. US$ adjusted with US CPI-U, base 2015, multiplies a nominal dollar amount by (CPI-U 2015 / CPI-U of that year); CPI-U is the BLS annual average of FRED CPIAUCSL, rebased to 2015=100. Rial and toman series for Iran, when a real series is offered, use the Iranian CPI in data/processed/deflators_annual.json, base 2015. A real series is not a substitute for the nominal series.",

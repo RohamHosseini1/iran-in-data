@@ -3,7 +3,7 @@
   "title": "Computer, communications and other services (% of commercial service exports)",
   "category": "Trade (Exports)",
   "sources": "wdi",
-  "n_rows": 470,
+  "n_rows": 481,
   "year_range": [
     "1970",
     "2025"
@@ -32,7 +32,7 @@
   "category_fa": "تجارت (صادرات)",
   "title_fa": "خدمات رایانه‌ای، ارتباطی و سایر خدمات (درصد از صادرات خدمات تجاری)",
   "last_updated": "2025",
-  "data_sha256": "f85bb7d01833e2aea900a23e28c46a11de493f1dc89652d6254b5928c408a76f",
+  "data_sha256": "70a03aa324fcb86209013891083b2d6d85e4480639aff9b0867239811b5b20c1",
   "update_cadence": "quarterly",
   "source": "wdi",
   "method": "Nominal figures are the source figures. Constant 2015 US$ (World Bank) is local prices converted at the 2015 exchange rate. US$ adjusted with US CPI-U, base 2015, multiplies a nominal dollar amount by (CPI-U 2015 / CPI-U of that year); CPI-U is the BLS annual average of FRED CPIAUCSL, rebased to 2015=100. Rial and toman series for Iran, when a real series is offered, use the Iranian CPI in data/processed/deflators_annual.json, base 2015. A real series is not a substitute for the nominal series.",

@@ -3,7 +3,7 @@
   "title": "Combustible renewables and waste (% of total energy)",
   "category": "Energy",
   "sources": "wdi",
-  "n_rows": 380,
+  "n_rows": 385,
   "year_range": [
     "1990",
     "2024"
@@ -32,7 +32,7 @@
   "category_fa": "انرژی",
   "title_fa": "سوخت‌های تجدیدپذیر ترکیبی و زباله (درصد از کل انرژی)",
   "last_updated": "2024",
-  "data_sha256": "48c07c9c6a53cd0c767fb0bd8196733f4e84c6ef6b4c098dfba7c66d2e5c1f41",
+  "data_sha256": "52083268d16f83a7f985eea3ccaa9bf4d508f246140132eafd64daf65b4f418f",
   "update_cadence": "quarterly",
   "source": "wdi",
   "method": "Nominal figures are the source figures. Constant 2015 US$ (World Bank) is local prices converted at the 2015 exchange rate. US$ adjusted with US CPI-U, base 2015, multiplies a nominal dollar amount by (CPI-U 2015 / CPI-U of that year); CPI-U is the BLS annual average of FRED CPIAUCSL, rebased to 2015=100. Rial and toman series for Iran, when a real series is offered, use the Iranian CPI in data/processed/deflators_annual.json, base 2015. A real series is not a substitute for the nominal series.",

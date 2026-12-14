@@ -3,10 +3,10 @@
   "title": "Coconut Oil, Imports and Exports",
   "category": "Agriculture Trade",
   "sources": "faostat-fbs+fbsh",
-  "n_rows": 931,
+  "n_rows": 962,
   "year_range": [
     "1961",
-    "2023"
+    "2024"
   ],
   "countries": [
     "ARG",
@@ -37,8 +37,8 @@
   ],
   "category_fa": "تجارت کشاورزی",
   "title_fa": "صادرات و واردات روغن نارگیل",
-  "last_updated": "2023",
-  "data_sha256": "363737b67d0dbac22dbffb06321cbed549c9ac79ac9dfa409faeff7af8ccab28",
+  "last_updated": "2024",
+  "data_sha256": "b10f4c6db1389a811e373740540d0390268b4d8d8e20a871517bd47636af8de4",
   "update_cadence": "annually",
   "source": "faostat-fbs+fbsh",
   "method": "Nominal figures are the source figures. Constant 2015 US$ (World Bank) is local prices converted at the 2015 exchange rate. US$ adjusted with US CPI-U, base 2015, multiplies a nominal dollar amount by (CPI-U 2015 / CPI-U of that year); CPI-U is the BLS annual average of FRED CPIAUCSL, rebased to 2015=100. Rial and toman series for Iran, when a real series is offered, use the Iranian CPI in data/processed/deflators_annual.json, base 2015. A real series is not a substitute for the nominal series.",

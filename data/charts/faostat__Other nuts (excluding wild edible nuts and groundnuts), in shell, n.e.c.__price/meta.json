@@ -3,7 +3,7 @@
   "title": "Other nuts (excluding wild edible nuts and groundnuts), in shell, n.e.c., Producer Price",
   "category": "Agriculture Prices",
   "sources": "faostat-pp+pa",
-  "n_rows": 394,
+  "n_rows": 421,
   "year_range": [
     "1966",
     "2025"
@@ -34,7 +34,7 @@
   "category_fa": "قیمت‌های کشاورزی",
   "title_fa": "قیمت تولیدکننده سایر آجیل‌ها با پوست",
   "last_updated": "2025",
-  "data_sha256": "35da6d9f5e5e99dfa8d8e338030f2b0310418ef0afade5996937b05452794cb1",
+  "data_sha256": "726bfde194a74462d5960c6fe6d9e46be9c5ecc79dc06db73ff2410e11838d7e",
   "update_cadence": "annually",
   "source": "faostat-pp+pa",
   "method": "Nominal figures are the source figures. Constant 2015 US$ (World Bank) is local prices converted at the 2015 exchange rate. US$ adjusted with US CPI-U, base 2015, multiplies a nominal dollar amount by (CPI-U 2015 / CPI-U of that year); CPI-U is the BLS annual average of FRED CPIAUCSL, rebased to 2015=100. Rial and toman series for Iran, when a real series is offered, use the Iranian CPI in data/processed/deflators_annual.json, base 2015. A real series is not a substitute for the nominal series.",
