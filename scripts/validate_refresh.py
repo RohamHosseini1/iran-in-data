@@ -110,7 +110,9 @@ def row_key(row: dict):
 def head_values(path: str) -> dict[tuple, set[str]]:
     rel = os.path.relpath(path, ROOT)
     try:
-        raw = subprocess.check_output(["git", "show", f"HEAD:{rel}"], cwd=ROOT)
+        raw = subprocess.check_output(
+            ["git", "show", f"HEAD:{rel}"], cwd=ROOT, stderr=subprocess.DEVNULL
+        )
     except subprocess.CalledProcessError:
         return {}
     text = raw.decode("utf-8", errors="replace").splitlines()

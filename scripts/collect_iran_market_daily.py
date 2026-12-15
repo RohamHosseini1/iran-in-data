@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Daily collector for Iran market data (navasan.tech + brsapi.ir + Central Bank of Iran).
+Daily collector for Iran market data (TGJU, no key, plus optional navasan and brsapi, and the Central Bank of Iran).
 
 WHY THIS EXISTS
 ---------------
@@ -202,6 +202,88 @@ def row(indicator_id, date, value, unit, source_dataset, notes, country="IRN"):
 
 # ---------------------------------------------------------------- collectors
 
+# TGJU's public table. No key. Column order was checked against the close
+# already stored for 2026-07-11 (1,782,000 rial per USD; Bahar 1,721,800,000).
+# 0 open, 1 low, 2 high, 3 close, 4 change, 5 change percent, 6 date, 7 jalali.
+TGJU_API = "https://api.tgju.org/v1/market/indicator/summary-table-data/{symbol}"
+TGJU_ALREADY_ON_CHART = "2026/07/11"
+USD_TGJU_CSV = os.path.join(OUTDIR, "usd_irr_tgju.csv")
+BAHAR_TGJU_CSV = os.path.join(OUTDIR, "gold_coin_bahar_tgju.csv")
+EMAMI_TGJU_CSV = os.path.join(OUTDIR, "gold_coin_emami_tgju.csv")
+
+
+def tgju_number(cell):
+    text = re.sub(r"<[^>]+>", "", str(cell))
+    text = text.replace(",", "").replace("%", "").strip()
+    if not text or text in ("-", "—"):
+        return None
+    return float(text)
+
+
+def fetch_tgju(symbol):
+    """Newest-first pages until the date the charts already have."""
+    print(f"tgju: GET {symbol} (public, no API key)")
+    rows = []
+    start = 0
+    while start < 5000:
+        url = (
+            TGJU_API.format(symbol=urllib.parse.quote(symbol))
+            + f"?lang=en&order_dir=desc&draw=1&start={start}&length=200"
+        )
+        data = fetch(url)
+        batch = data.get("data") or []
+        if not batch:
+            break
+        rows.extend(batch)
+        oldest = str(batch[-1][6])
+        start += len(batch)
+        if oldest <= TGJU_ALREADY_ON_CHART or len(batch) < 200:
+            break
+    if not rows:
+        raise RuntimeError(f"TGJU returned no rows for {symbol}")
+    return rows
+
+
+def collect_tgju():
+    """Free-market USD and the two gold coins. One series per price, never a blend."""
+    usd, bahar, emami = [], [], []
+    specs = [
+        ("price_dollar_rl", "usd_irr_parallel_rate", "rial per USD", usd, False),
+        ("sekeb", "gold_coin_bahar_azadi_price", "rial per coin", bahar, True),
+        ("sekee", "gold_coin_emami_price", "rial per coin", emami, True),
+    ]
+    latest_usd = None
+    for symbol, indicator, unit, bucket, ohlc in specs:
+        for rec in fetch_tgju(symbol):
+            stamp = str(rec[6])
+            if stamp <= TGJU_ALREADY_ON_CHART:
+                continue
+            iso = stamp.replace("/", "-")
+            fields = [(3, indicator)]
+            if ohlc:
+                fields = [
+                    (0, f"{indicator}_open"),
+                    (1, f"{indicator}_low"),
+                    (2, f"{indicator}_high"),
+                    (3, f"{indicator}_close"),
+                ]
+            for idx, ind in fields:
+                value = tgju_number(rec[idx])
+                if value is None:
+                    continue
+                bucket.append(row(
+                    ind, iso, value, unit, f"tgju_api_{symbol}",
+                    f"TGJU {symbol} {'close' if idx == 3 else 'price'}, rial, "
+                    f"from api.tgju.org. Date {stamp}. Not an average of other sources.",
+                ))
+                if symbol == "price_dollar_rl" and (latest_usd is None or iso > latest_usd[0]):
+                    latest_usd = (iso, value)
+    if latest_usd is None:
+        raise RuntimeError("TGJU returned no USD close after 2026-07-11")
+    print(f"TGJU free-market USD close {latest_usd[0]}: {latest_usd[1]:,.0f} rial per USD")
+    return usd, bahar, emami
+
+
 def collect_navasan(key):
     """navasan /latest/ -- FX (plain toman) and coins (THOUSANDS of toman)."""
     url = f"http://api.navasan.tech/latest/?api_key={urllib.parse.quote(key)}"
@@ -381,6 +463,16 @@ def main():
 
     usd, bahar, emami, commodities = [], [], [], []
 
+    try:
+        t_usd, t_bahar, t_emami = collect_tgju()
+    except Exception as e:
+        print(f"FAIL: TGJU collection failed ({e})")
+        return 1
+    total = 0
+    total += append_rows(USD_TGJU_CSV, t_usd, args.dry_run)
+    total += append_rows(BAHAR_TGJU_CSV, t_bahar, args.dry_run)
+    total += append_rows(EMAMI_TGJU_CSV, t_emami, args.dry_run)
+
     if keys.get("NAVASAN_KEY"):
         try:
             n_usd, n_bahar, n_emami = collect_navasan(keys["NAVASAN_KEY"])
@@ -406,7 +498,6 @@ def main():
 
     usd += collect_cbi()
 
-    total = 0
     total += append_rows(USD_CSV, usd, args.dry_run)
     total += append_rows(BAHAR_CSV, bahar, args.dry_run)
     total += append_rows(EMAMI_CSV, emami, args.dry_run)

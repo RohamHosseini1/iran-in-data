@@ -136,6 +136,24 @@ export function friendlyVariantLabel(
   opts?: { iranOnly?: boolean }
 ): string {
   const iranOnly = opts?.iranOnly ?? false;
+  // The daily free-market series is TGJU. The label has to say so. Historical
+  // Bahmani-Oskooee points share this code; the page source line names both.
+  const sourceLabel: Record<string, { en: string; fa: string }> = {
+    "Parallel/black-market rate": {
+      en: "Free-market USD (TGJU daily from 2011), rial per US dollar",
+      fa: "نرخ آزاد دلار (TGJU، روزانه از ۲۰۱۱)، ریال برای هر دلار",
+    },
+    "Bahar Azadi gold coin price, close": {
+      en: "Bahar Azadi close (TGJU), rial per coin",
+      fa: "سکه بهار آزادی، قیمت پایانی (TGJU)، ریال",
+    },
+    "Emami gold coin price, close": {
+      en: "Emami close (TGJU), rial per coin",
+      fa: "سکه امامی، قیمت پایانی (TGJU)، ریال",
+    },
+  };
+  const named = sourceLabel[rawLabel.trim()];
+  if (named) return named[locale];
   const sliced = sliceLabel(rawLabel, locale);
   if (sliced) return sliced;
   for (const rule of RULES) {

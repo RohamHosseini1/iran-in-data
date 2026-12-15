@@ -3,7 +3,7 @@
   "title": "U.S. Dollar Exchange Rate",
   "category": "Exchange Rates",
   "sources": "wdi (PA.NUS.FCRF) + IMF IFS historical (1937-1949) for official; Bahmani-Oskooee (2005) monthly series (1979-2003) + secondary-compiled annual anchors (2004-2010) + TGJU daily data (2011-2026) for parallel",
-  "n_rows": 6893,
+  "n_rows": 7023,
   "year_range": [
     "1937",
     "2026"
@@ -38,7 +38,7 @@
     {
       "source_org": "TGJU.org (tgju.org financial data aggregator)",
       "source_url": "https://www.tgju.org/profile/price_dollar_rl",
-      "access_date": "2026-07-13",
+      "access_date": "2026-12-15",
       "time_range": "2011-2026 (parallel rate)",
       "restored_note": "citation-accuracy-audit restoration 2026-07-13: this row's audit-verified citation (originally fixed 2026-07-13T13:15 per logs/downloads/citation-accuracy-audit.log) had silently reverted to a fuzzy-matched value, likely when a later staging-merge pass re-ran build_citations.py from a pre-audit registry snapshot. Restored from the audit log's documented fix + the cited manifest.json files."
     },
@@ -51,8 +51,8 @@
   ],
   "category_fa": "نرخ ارز",
   "title_fa": "نرخ ارز دلار آمریکا",
-  "last_updated": "2026/07/14",
-  "data_sha256": "9c519ecab53a727b8680abdc5e1d8010b183154bbcc460d6714ea6f3a385007f",
+  "last_updated": "2026/12/14",
+  "data_sha256": "9c2147267fbeecac23f36c821685d872e9ab742cea93ee9e2889538764605087",
   "update_cadence": "daily",
   "source": "wdi (PA.NUS.FCRF) + IMF IFS historical (1937-1949) for official; Bahmani-Oskooee (2005) monthly series (1979-2003) + secondary-compiled annual anchors (2004-2010) + TGJU daily data (2011-2026) for parallel",
   "method": "Nominal figures are the source figures. Constant 2015 US$ (World Bank) is local prices converted at the 2015 exchange rate. US$ adjusted with US CPI-U, base 2015, multiplies a nominal dollar amount by (CPI-U 2015 / CPI-U of that year); CPI-U is the BLS annual average of FRED CPIAUCSL, rebased to 2015=100. Rial and toman series for Iran, when a real series is offered, use the Iranian CPI in data/processed/deflators_annual.json, base 2015. A real series is not a substitute for the nominal series.",

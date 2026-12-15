@@ -1,9 +1,9 @@
 {
   "chart_id": "iran_fx__gold_coin_emami_price_daily_2010_2026",
-  "title": "Emami Gold Coin Price, Rial, Daily (2010-04-04 to 2026-07-11)",
+  "title": "Emami Gold Coin Price, Rial, Daily (2010-04-04 to 2026-12-14)",
   "category": "Precious Metals Prices",
   "sources": "tgju",
-  "n_rows": 27243,
+  "n_rows": 27763,
   "year_range": [
     "2010",
     "2026"
@@ -12,6 +12,12 @@
     "IRN"
   ],
   "citations": [
+    {
+      "source_org": "TGJU.org (tgju.org financial data aggregator)",
+      "source_url": "https://www.tgju.org/profile/sekee",
+      "access_date": "2026-12-15",
+      "time_range": "2010-2026"
+    },
     {
       "source_org": "Multiple (see per-row citations in data.csv); primary sources are Bahmani-Oskooee (2005, Iranian Economic Review, University of Tehran) and World Bank Report No. 22953-IRN (2001), with 2004-2011 annual anchors compiled via Wikipedia's transcription of Central Bank of Iran Annual Review 2013/14 + CIA World Factbook, and one PBS Frontline/Tehran Bureau (2012) narrative figure",
       "source_url": "https://ier.ut.ac.ir/article_30891.html ; https://documents1.worldbank.org/curated/en/122611468752357210/pdf/multi0page.pdf ; https://en.wikipedia.org/wiki/Iranian_rial ; https://www.pbs.org/wgbh/pages/frontline/tehranbureau/2012/10/business-the-rials-freefall-a-historical-perspective.html",
@@ -27,9 +33,9 @@
     }
   ],
   "category_fa": "قیمت فلزات گران‌بها",
-  "title_fa": "قیمت سکه طلای امامی، ریال، روزانه (2010-04-04 تا 2026-07-11)",
-  "last_updated": "2026/07/14",
-  "data_sha256": "5d29e116eb541d21403e32669d5665e63c71512dd1aa5546e135150d270956ac",
+  "title_fa": "قیمت سکه طلای امامی، ریال، روزانه (2010-04-04 تا 2026-12-14)",
+  "last_updated": "2026/12/14",
+  "data_sha256": "a7ba3fcdecef05ce49533618d5c5caa162b03c4bef6d8ef52241765a7fa55a77",
   "update_cadence": "daily",
   "source": "tgju",
   "method": "Nominal figures are the source figures. Constant 2015 US$ (World Bank) is local prices converted at the 2015 exchange rate. US$ adjusted with US CPI-U, base 2015, multiplies a nominal dollar amount by (CPI-U 2015 / CPI-U of that year); CPI-U is the BLS annual average of FRED CPIAUCSL, rebased to 2015=100. Rial and toman series for Iran, when a real series is offered, use the Iranian CPI in data/processed/deflators_annual.json, base 2015. A real series is not a substitute for the nominal series.",

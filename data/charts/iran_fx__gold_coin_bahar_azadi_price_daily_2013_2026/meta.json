@@ -1,9 +1,9 @@
 {
   "chart_id": "iran_fx__gold_coin_bahar_azadi_price_daily_2013_2026",
-  "title": "Bahar Azadi Gold Coin Price, Rial, Daily (2013-07-22 to 2026-07-11)",
+  "title": "Bahar Azadi Gold Coin Price, Rial, Daily (2013-07-22 to 2026-12-14)",
   "category": "Precious Metals Prices",
   "sources": "tgju",
-  "n_rows": 22359,
+  "n_rows": 22879,
   "year_range": [
     "2013",
     "2026"
@@ -15,7 +15,7 @@
     {
       "source_org": "TGJU.org",
       "source_url": "https://www.tgju.org/profile/sekeb",
-      "access_date": "2026-07-13",
+      "access_date": "2026-12-15",
       "time_range": "2013-2026"
     },
     {
@@ -26,9 +26,9 @@
     }
   ],
   "category_fa": "قیمت فلزات گران‌بها",
-  "title_fa": "قیمت سکه طلای بهار آزادی، ریال، روزانه (2013-07-22 تا 2026-07-11)",
-  "last_updated": "2026/07/14",
-  "data_sha256": "552c15081acc285169074ebaf20e54de124b8cf759702d5e00da277775c50ce5",
+  "title_fa": "قیمت سکه طلای بهار آزادی، ریال، روزانه (2013-07-22 تا 2026-12-14)",
+  "last_updated": "2026/12/14",
+  "data_sha256": "7b217b1a81aecb97ecaa276fb5ad5ed8d9ca02c62ab9891c39a7a4d158a885fd",
   "update_cadence": "daily",
   "source": "tgju",
   "method": "Nominal figures are the source figures. Constant 2015 US$ (World Bank) is local prices converted at the 2015 exchange rate. US$ adjusted with US CPI-U, base 2015, multiplies a nominal dollar amount by (CPI-U 2015 / CPI-U of that year); CPI-U is the BLS annual average of FRED CPIAUCSL, rebased to 2015=100. Rial and toman series for Iran, when a real series is offered, use the Iranian CPI in data/processed/deflators_annual.json, base 2015. A real series is not a substitute for the nominal series.",

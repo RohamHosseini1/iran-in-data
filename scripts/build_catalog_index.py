@@ -30,11 +30,16 @@ still use the original registry chart_id as the canonical identifier.
 No fabricated metadata: every field below is either copied verbatim from
 CHART_REGISTRY.csv / meta.json, or mechanically derived (see derive_description).
 Nothing is guessed.
+
+The registry column `notes` is internal. A curation note is never copied into
+`description`. The public description says what is measured, the unit, the
+source, and the coverage.
 """
 import csv
 import json
 import os
 import re
+import sys
 
 REGISTRY = "data/processed/CHART_REGISTRY.csv"
 CHARTS_DIR = "data/charts"
@@ -50,19 +55,145 @@ def slugify(chart_id):
     return chart_id.replace("/", "_")
 
 
-def derive_description(title, notes):
-    """Short, one-sentence description. Never invents content: either the
-    first sentence of the registry's own 'notes' field (when that yields a
-    reasonably-sized, real sentence), or the chart's title verbatim."""
+# Phrases that mark a registry note rather than a public description.
+_CURATION_RE = re.compile(
+    r"quality audit|data-quality|split into|split from|commodity split|moved off|"
+    r"kept as|rather than|clean match|variant-trim|project owner|explicitly requested|"
+    r"flagship|wdi carries|wdi's|no wdi|corroborat|do not |registered as|placeholder|"
+    r"bookkeeping|this project|project's|in this database|no independent curation|"
+    r"not a numeric|worth a|companion|fundamentally different|hidden \(|this chart|"
+    r"requested by|adds |no existing|already-registered|already registered|ambiguous|"
+    r"flagged|combined into one|bundles |remaining smaller|too thin|standalone chart|"
+    r"not a snapshot|genuinely continuous|longest of the|whole project|holdings|"
+    r"real gap|honestly-disclosed|the only genuinely|different metric from|"
+    r"other datasets already|row above|chart above|caveat:|judgment call|"
+    r"reasonable match|not an exact name|same \d+-edition|cross-validation|"
+    r"deliberately excluded|not covered by|future consolidation|likely duplicat|"
+    r"chart-worthy|into one chart|do not replace|quality cull|unmerged|"
+    r"which banks stayed|not registered|complements wdi|different measure|"
+    r"different good|per-file convention|folder readme|__|daily observations|"
+    r"extends back to|genuine difference|not a search failure|compilation",
+    re.I,
+)
+
+_SOURCE_NAMES = {
+    "wdi": "World Bank, World Development Indicators",
+    "faostat": "FAOSTAT",
+    "weo": "IMF, World Economic Outlook",
+    "owid": "Our World in Data",
+    "wid": "World Inequality Database",
+    "tgju": "TGJU",
+    "sci-iran-census": "Statistical Centre of Iran, population census",
+    "cbi": "Central Bank of Iran",
+    "imf": "International Monetary Fund",
+}
+
+_COUNTRY_NAMES = {
+    "ARG": "Argentina", "ESP": "Spain", "IRN": "Iran", "IRQ": "Iraq",
+    "ITA": "Italy", "KOR": "Korea", "RUS": "Russia", "SAU": "Saudi Arabia",
+    "SUN": "the Soviet Union", "TUR": "Türkiye", "USA": "the United States",
+    "VEN": "Venezuela",
+}
+
+
+def is_curation_note(text):
+    return bool(text and _CURATION_RE.search(text))
+
+
+def units_of(dirname):
+    """Prefer the unit column. Where it is blank, the variant label carries it."""
+    path = os.path.join(CHARTS_DIR, dirname, "data.csv")
+    units, labels = [], []
+    try:
+        with open(path, newline="", encoding="utf-8", errors="replace") as f:
+            for row in csv.DictReader(f):
+                unit = (row.get("unit") or "").strip()
+                label = (row.get("variant_label") or "").strip()
+                if unit and unit not in units and len(units) < 4:
+                    units.append(unit)
+                elif not unit and label and label not in labels and len(labels) < 4:
+                    labels.append(label)
+                if len(units) >= 4:
+                    break
+    except FileNotFoundError:
+        return []
+    return units or labels
+
+
+def place_phrase(countries):
+    codes = [c for c in (countries or []) if c]
+    if not codes:
+        return ""
+    if codes == ["IRN"]:
+        return "Iran"
+    if len(codes) > 12:
+        return f"{len(codes)} countries"
+    names = [_COUNTRY_NAMES.get(c, c) for c in codes]
+    if len(names) == 1:
+        return names[0]
+    return ", ".join(names[:-1]) + ", and " + names[-1]
+
+
+def agency_description(title, source, year_range, countries, units):
+    """Public description: measure, unit, source, coverage."""
+    title = (title or "This series").strip().rstrip(".")
+    parts = [title + "."]
+    shown = []
+    for unit in units or []:
+        unit = unit.strip()
+        if unit and unit != title and unit not in shown:
+            shown.append(unit)
+    shown = shown[:4]
+    if shown:
+        if len(shown) == 1:
+            unit_text = shown[0]
+        else:
+            unit_text = ", ".join(shown[:-1]) + ", and " + shown[-1]
+        parts.append(f"Unit: {unit_text}.")
+    src = (source or "").strip()
+    low = src.lower()
+    # A long source line is already a citation. Short codes get an agency name.
+    if not (" " in src and len(src) > 24):
+        if low in _SOURCE_NAMES:
+            src = _SOURCE_NAMES[low]
+        elif low.startswith("faostat"):
+            src = "FAOSTAT"
+        elif low.startswith("owid"):
+            src = "Our World in Data"
+        elif low.startswith("weo") or low.startswith("imf"):
+            src = "International Monetary Fund"
+        elif low.startswith("wid"):
+            src = "World Inequality Database"
+        elif low.startswith("wdi"):
+            src = "World Bank, World Development Indicators"
+    if src:
+        parts.append(f"Source: {src}.")
+    place = place_phrase(countries)
+    years = ""
+    if isinstance(year_range, (list, tuple)) and len(year_range) >= 2:
+        start, end = str(year_range[0] or ""), str(year_range[1] or "")
+        if start and end:
+            years = start if start == end else f"{start} to {end}"
+    if place and years:
+        parts.append(f"Coverage: {place}, {years}.")
+    elif place:
+        parts.append(f"Coverage: {place}.")
+    elif years:
+        parts.append(f"Coverage: {years}.")
+    return " ".join(parts)
+
+
+def derive_description(title, notes, source=None, year_range=None, countries=None, units=None):
+    """Public description. Internal registry notes stay in the notes column."""
     notes = (notes or "").strip()
     if not notes:
         return title
-    # notes fields sometimes bundle multiple unrelated sub-notes separated by
-    # "||" (see docs/bookkeeping.md-adjacent convention in CHART_REGISTRY.csv);
-    # only the first sub-note is a candidate for a standalone description.
+    # "||" separates bundled sub-notes. Only the first is a description candidate.
     segment = notes.split("||")[0].strip()
     match = _SENTENCE_RE.match(segment)
     candidate = match.group(1).strip() if match else segment
+    if is_curation_note(candidate) or is_curation_note(notes[:500]):
+        return agency_description(title, source, year_range, countries, units)
     if len(candidate) < 12 or len(candidate) > 320:
         return title
     return candidate
@@ -155,7 +286,10 @@ def build_entry(row, dirs):
         row_count = None
         primary_source = row["primary_source"] or None
 
-    description = derive_description(title, row.get("notes"))
+    description = derive_description(
+        title, row.get("notes"), primary_source, year_range,
+        countries, units_of(dirname) if dirname else [],
+    )
 
     return {
         "chart_id": chart_id,
@@ -176,7 +310,39 @@ def build_entry(row, dirs):
     }
 
 
+def patch_descriptions():
+    """Replace curation-note descriptions. Leaves every other field alone."""
+    with open(OUT_INDEX, encoding="utf-8") as f:
+        entries = json.load(f)
+    dirs = index_chart_dirs()
+    changed = []
+    for entry in entries:
+        if not entry.get("materialized"):
+            continue
+        if entry.get("status") == "merged" and entry.get("merged_into"):
+            continue
+        if not is_curation_note(entry.get("description") or ""):
+            continue
+        dirname = resolve_dir(entry["chart_id"], dirs)
+        entry["description"] = agency_description(
+            entry.get("title"),
+            entry.get("primary_source"),
+            entry.get("year_range"),
+            entry.get("countries"),
+            units_of(dirname) if dirname else [],
+        )
+        changed.append(entry["chart_id"])
+    with open(OUT_INDEX, "w", encoding="utf-8") as f:
+        json.dump(entries, f, indent=2, ensure_ascii=False)
+    print(f"rewrote {len(changed)} descriptions")
+    for chart_id in changed:
+        print(chart_id)
+
+
 def main():
+    if "--patch-descriptions" in sys.argv:
+        patch_descriptions()
+        return
     registry_rows = load_registry()
     dirs = index_chart_dirs()
 
