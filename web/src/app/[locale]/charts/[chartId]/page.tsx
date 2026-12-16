@@ -7,6 +7,7 @@ import { getChartEvents } from "@/lib/data/events";
 import { getChartLaws } from "@/lib/data/annotations";
 import { friendlyVariantLabel, pickDefaultVariant } from "@/lib/charts/variant-labels";
 import { headingUnit, measureGroups } from "@/lib/charts/modality";
+import { sourceWords } from "@/lib/charts/source-label";
 import { labelUnitText } from "@/lib/charts/unit-format";
 import { toPersianDigits } from "@/lib/calendar";
 import { buildChartPayload } from "@/lib/data/payload";
@@ -130,7 +131,7 @@ export default async function ChartDetailPage({ params }: PageProps) {
     .slice(0, 4)
     .map((g) => {
       const v = g.variants[0];
-      const label = friendlyVariantLabel(v.label, locale, { iranOnly });
+      const label = friendlyVariantLabel(v.label, locale, { iranOnly, code: v.code });
       const unit = headingUnit(v);
       const svg = renderChartSvg(
         buildLineOption({
@@ -227,7 +228,7 @@ export default async function ChartDetailPage({ params }: PageProps) {
   };
 
   return (
-    <div className="mx-auto max-w-6xl px-4 py-8 sm:px-6">
+    <div className="mx-auto min-w-0 max-w-6xl px-4 py-8 sm:px-6">
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
@@ -261,14 +262,11 @@ export default async function ChartDetailPage({ params }: PageProps) {
               ↓ {t.download}
             </a>
           </div>
-          <h1 className="mt-3 text-2xl font-semibold tracking-tight sm:text-3xl">
+          <h1 className="mt-3 break-words text-2xl font-semibold tracking-tight sm:text-3xl">
             {title}
-            <span aria-hidden className="blink-cursor">
-              _
-            </span>
           </h1>
           {(fa ? entry.description_fa : entry.description) ? (
-            <p className="mt-3 max-w-prose text-sm leading-relaxed text-muted-foreground">
+            <p className="mt-3 max-w-prose break-words text-sm leading-relaxed text-muted-foreground">
               {fa ? entry.description_fa : entry.description}
             </p>
           ) : null}
@@ -278,7 +276,7 @@ export default async function ChartDetailPage({ params }: PageProps) {
       {/* Rail + visualizer, sharing the selected-measure state so the
           latest reading always describes what the chart is showing. */}
       <ChartStateProvider initialVariant={defaultVariant}>
-      <div className="mt-8 grid gap-6 lg:grid-cols-[272px_minmax(0,1fr)]">
+      <div className="mt-8 grid min-w-0 gap-6 lg:grid-cols-[272px_minmax(0,1fr)]">
         <aside className="flex flex-col gap-4">
           <LatestReading payload={payload} locale={locale} measureFallback={title} />
 
@@ -289,7 +287,7 @@ export default async function ChartDetailPage({ params }: PageProps) {
           >
             <h2 className="data-label">{t.seriesMeta}</h2>
             <dl className="mt-3 space-y-2 text-xs">
-              <MetaRow label={t.source} value={entry.primary_source} mono />
+              <MetaRow label={t.source} value={sourceWords(entry.primary_source || "", fa)} />
               <MetaRow label={t.years} value={yearRangeText(entry.year_range)} mono />
               <MetaRow label={t.countries} value={String(entry.countries.length)} mono />
               <MetaRow label={t.observations} value={entry.row_count.toLocaleString("en-US")} mono />
@@ -333,7 +331,7 @@ export default async function ChartDetailPage({ params }: PageProps) {
           ) : null}
         </aside>
 
-        <div className="rise-in min-w-0" style={{ animationDelay: "60ms" }}>
+        <div className="rise-in min-w-0 max-w-full" style={{ animationDelay: "60ms" }}>
           <ChartExplorer
             payload={payload}
             locale={locale}
@@ -374,7 +372,7 @@ export default async function ChartDetailPage({ params }: PageProps) {
                   }
                   return (
                     <tr key={v.code} className="border-t border-border/50">
-                      <td className="py-1 pr-3">{friendlyVariantLabel(v.label, locale, { iranOnly })}</td>
+                      <td className="py-1 pr-3">{friendlyVariantLabel(v.label, locale, { iranOnly, code: v.code })}</td>
                       <td className="pr-3">{v.unit}</td>
                       <td className="font-data">{latest}</td>
                     </tr>

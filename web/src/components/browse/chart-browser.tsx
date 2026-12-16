@@ -4,6 +4,7 @@ import * as React from "react";
 import Link from "@/components/link";
 
 import { toPersianDigits } from "@/lib/calendar";
+import { sourceWords } from "@/lib/charts/source-label";
 import { normalizeSearchText } from "@/lib/i18n/normalize";
 import type { SearchRecord } from "@/lib/data/types";
 import type { Locale } from "@/lib/i18n/config";
@@ -258,35 +259,6 @@ export function ChartBrowser({
       ) : null}
     </div>
   );
-}
-
-function sourceWords(raw: string, fa: boolean): string {
-  const low = raw.toLowerCase();
-  const table: [string, string, string][] = [
-    ["faostat", "Food and Agriculture Organization", "سازمان خواربار و کشاورزی"],
-    ["wdi", "World Bank", "بانک جهانی"],
-    ["weo", "International Monetary Fund", "صندوق بین‌المللی پول"],
-    ["imf", "International Monetary Fund", "صندوق بین‌المللی پول"],
-    ["wid", "World Inequality Database", "پایگاه نابرابری جهان"],
-    ["owid", "Our World in Data", "دنیای ما در داده"],
-    ["tgju", "Tehran gold and currency exchange", "شبکه اطلاع‌رسانی طلا و ارز"],
-    ["pahlavi", "Pahlavi-era statistics", "آمار دوره پهلوی"],
-    ["cbi", "Central Bank of Iran", "بانک مرکزی ایران"],
-    ["sci", "Statistical Centre of Iran", "مرکز آمار ایران"],
-    ["usgs", "US Geological Survey", "سازمان زمین‌شناسی آمریکا"],
-    ["cia", "US Central Intelligence Agency", "سازمان اطلاعات مرکزی آمریکا"],
-    ["opec", "OPEC", "اوپک"],
-    ["unctad", "UN Trade and Development", "کنفرانس تجارت و توسعه ملل متحد"],
-    ["frus", "US Foreign Relations series", "مجموعه روابط خارجی آمریکا"],
-  ];
-  for (const [key, en, faName] of table) {
-    if (low.startsWith(key) || low.includes(key)) return fa ? faName : en;
-  }
-  const words = raw.replace(/[._]+/g, " ").replace(/-/g, " ").replace(/\s+/g, " ").trim();
-  if (/[a-z]{2,}__[a-z0-9_]/i.test(raw) || /^[a-z0-9_.:-]{1,12}$/i.test(raw)) {
-    return fa ? "منبع دیگر" : "Other published source";
-  }
-  return words;
 }
 
 function FilterGroup({

@@ -169,7 +169,7 @@ export function LatestReading({
   const measureLabel =
     payload.variants.length === 1 && measureFallback
       ? measureFallback
-      : friendlyVariantLabel(variant.label, locale);
+      : friendlyVariantLabel(variant.label, locale, { code: variant.code, iranOnly: true });
 
   return (
     <section className="corner-frame rise-in border border-border/60 bg-card/40 p-4">

@@ -20,7 +20,6 @@ import {
   friendlyVariantLabel,
   pickDefaultVariant,
 } from "@/lib/charts/variant-labels";
-import { groupOf, measureGroups } from "@/lib/charts/modality";
 import { reshapeAligned, type Grain, type RangeKey } from "@/lib/charts/period";
 import { axisUnit, formatFull, labelUnitText } from "@/lib/charts/unit-format";
 import {
@@ -277,12 +276,12 @@ export function ChartExplorer({
     [payload.variants]
   );
   const activeGroup = groupOf(groups, variantCode) ?? groups[0];
-  const dropdownVariants = activeGroup?.variants ?? payload.variants;
+  const dropdownVariants = payload.variants;
   const iranOnly =
     payload.countries.length === 1 && payload.countries[0]?.iso === "IRN";
   const variant = payload.variants.find((v) => v.code === variantCode);
   const variantDisplay = variant
-    ? friendlyVariantLabel(variant.label, locale, { iranOnly })
+    ? friendlyVariantLabel(variant.label, locale, { iranOnly, code: variant.code })
     : "";
 
   // Laws are already sorted strongest-first. A broad law (a VAT act) attaches to many
@@ -397,7 +396,7 @@ export function ChartExplorer({
     fa ? countryNameFa(iso, fallback) : fallback;
 
   return (
-    <section className="corner-frame bg-dotgrid panel-boot relative border border-border/60 bg-card/40">
+    <section className="corner-frame bg-dotgrid panel-boot relative min-w-0 max-w-full border border-border/60 bg-card/40">
       {/* Panel header: identity left; view switcher with style beneath it */}
       <div className="flex items-start justify-between gap-4 border-b border-border/60 px-4 py-2.5">
         <span className="data-label pt-1.5">{t.visualizer}</span>
@@ -449,11 +448,11 @@ export function ChartExplorer({
       </div>
 
       {/* Settings: measure and calendar only — style lives with the view. */}
-      <div className="flex flex-wrap items-end gap-x-10 gap-y-4 border-b border-border/60 px-4 py-3.5">
+      <div className="flex max-w-full flex-wrap items-end gap-x-4 gap-y-4 border-b border-border/60 px-4 py-3.5 sm:gap-x-10">
         {payload.subYear ? (
           <div className="flex flex-col gap-1.5">
             <span className="data-label">{fa ? "تواتر" : "Frequency"}</span>
-            <div className="flex border border-border/70">
+            <div className="flex max-w-full flex-wrap border border-border/70">
               {(["daily", "weekly", "monthly"] as const).map((g) => (
                 <button
                   key={g}
@@ -470,7 +469,7 @@ export function ChartExplorer({
         {payload.subYear ? (
           <div className="flex flex-col gap-1.5">
             <span className="data-label">{fa ? "بازه" : "Range"}</span>
-            <div className="flex border border-border/70">
+            <div className="flex max-w-full flex-wrap border border-border/70">
               {(["1M", "6M", "1Y", "5Y", "all"] as const).map((r) => (
                 <button
                   key={r}
@@ -491,13 +490,13 @@ export function ChartExplorer({
               value={variantCode}
               onValueChange={(v) => v && setVariantCode(v as string)}
             >
-              <SelectTrigger size="sm" className="max-w-72 text-xs">
+              <SelectTrigger size="sm" className="max-w-full text-xs whitespace-normal sm:max-w-72">
                 <SelectValue>{variantDisplay}</SelectValue>
               </SelectTrigger>
               <SelectContent>
                 {dropdownVariants.map((v) => (
                   <SelectItem key={v.code} value={v.code} className="text-xs">
-                    {friendlyVariantLabel(v.label, locale, { iranOnly })}
+                    {friendlyVariantLabel(v.label, locale, { iranOnly, code: v.code })}
                   </SelectItem>
                 ))}
               </SelectContent>
@@ -601,7 +600,7 @@ export function ChartExplorer({
                     </button>
                   </figcaption>
                   <div
-                    className="overflow-hidden"
+                    className="chart-ssr overflow-hidden"
                     dangerouslySetInnerHTML={{ __html: s.svg }}
                   />
                 </figure>
@@ -984,7 +983,7 @@ function DataTable({
           {unitLabel}: <span className="normal-case">{unit}</span>
         </p>
       ) : null}
-      <div className="max-h-[480px] overflow-auto" dir="ltr">
+      <div className="max-h-[480px] min-w-0 max-w-full overflow-x-auto" dir="ltr">
         <table className="w-full text-xs">
           <thead className="sticky top-0 bg-card">
             <tr className="border-b border-border/60">

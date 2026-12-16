@@ -368,9 +368,8 @@ def prose_pair(chart_id, title, title_fa, source, year_range, countries, dirname
     place_fa = _place(countries, fa=True)
     unit_en = _unit_words(units, title, fa=False)
     unit_fa = _unit_words(units, title_fa or title, fa=True)
-    title = (title or "This series").strip().rstrip(".")
-    title_fa = (title_fa or title).strip().rstrip(".")
-    lead = title
+    title = strip_dates(title or "This series")
+    title_fa = strip_dates(title_fa or title)
     def clean_label(label):
         label = re.sub(r"\s*\([^)]*\)", "", label)
         label = _CODE_RE.sub("", label)
@@ -383,29 +382,38 @@ def prose_pair(chart_id, title, title_fa, source, year_range, countries, dirname
         if re.search(r"[A-Za-z]{2,}[_-][A-Za-z0-9_]{3,}", cleaned):
             continue
         extra.append(cleaned)
-    if extra:
-        lead += ". It reports " + _join(extra)
-    if unit_en:
-        lead += ", in " + _join(unit_en)
-    if not lead.endswith("."):
-        lead += "."
-    tail = f"{freq_en} figures"
-    if place:
-        tail += f" for {place}"
-    if years:
-        tail += f", {years}"
-    tail += f", from {src_en}."
-    en = f"{lead} {tail}"
-    fa_tail = f"ارقام {freq_fa}"
-    if place_fa:
-        fa_tail += f" برای {place_fa}"
-    if years_fa:
-        fa_tail += f"، {years_fa}"
-    if unit_fa and not any(u in title_fa for u in unit_fa):
-        fa_tail += "، به " + _join(unit_fa, "و")
-    fa_tail += f"، {src_fa}."
-    fa = f"{title_fa}. {fa_tail}"
+    where = "Iran alone" if countries == ["IRN"] else "Iran and the comparison countries on this chart"
+    where_fa = "فقط ایران" if countries == ["IRN"] else "ایران و کشورهای مقایسه‌ای همین نمودار"
+    unit_bit = f" The unit is {_join(unit_en)}." if unit_en else ""
+    fa_names = {
+        "Area harvested": "سطح برداشت", "Yield": "عملکرد", "Production": "تولید",
+        "Import quantity": "مقدار واردات", "Export quantity": "مقدار صادرات",
+    }
+    extra_fa = [fa_names.get(item, "") for item in extra]
+    extra_fa = [item for item in extra_fa if item]
+    also = f" The chart also shows {_join(extra)}." if extra else ""
+    when = f", {years}" if years else ""
+    en = (
+        f"What is measured: {title[:1].lower() + title[1:] if title else title}.{unit_bit}{also} "
+        f"{freq_en} observations{when}. Published by {src_en}. Coverage: {where}."
+    )
+    unit_bit_fa = f" واحد: {_join(unit_fa, 'و')}." if unit_fa else ""
+    also_fa = f" سنجه‌های دیگر همین صفحه: {_join(extra_fa, 'و')}." if extra_fa else ""
+    when_fa = f"، {years_fa}" if years_fa else ""
+    fa = (
+        f"این صفحه {title_fa} را اندازه می‌گیرد.{unit_bit_fa}{also_fa} "
+        f"مشاهده‌ها {freq_fa} است{when_fa}. ناشر: {src_fa}. پوشش: {where_fa}."
+    )
     return en, fa
+
+
+_DATE_IN_TITLE = re.compile(
+    r"\s*[\(（]\s*\d{4}(?:[-/]\d{2}(?:[-/]\d{2})?)?\s*(?:to|–|—|تا)\s*\d{4}(?:[-/]\d{2}(?:[-/]\d{2})?)?\s*[\)）]\s*$"
+)
+
+
+def strip_dates(title):
+    return _DATE_IN_TITLE.sub("", (title or "").strip()).strip().rstrip(".")
 
 
 def agency_description(title, source, year_range, countries, units, chart_id="", title_fa="", dirname=""):
@@ -556,6 +564,9 @@ def patch_descriptions():
         cid = entry["chart_id"]
         if cid in titles:
             entry["title"], entry["title_fa"] = titles[cid]
+        else:
+            entry["title"] = strip_dates(entry.get("title") or "")
+            entry["title_fa"] = strip_dates(entry.get("title_fa") or "")
         dirname = resolve_dir(cid, dirs) or ""
         en, fa = prose_pair(
             cid, entry.get("title"), entry.get("title_fa") or "",

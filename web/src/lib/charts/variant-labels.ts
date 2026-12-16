@@ -133,9 +133,28 @@ const LABELS_MAP: Record<string, { fa?: string; en?: string }> =
 export function friendlyVariantLabel(
   rawLabel: string,
   locale: Locale,
-  opts?: { iranOnly?: boolean }
+  opts?: { iranOnly?: boolean; code?: string }
 ): string {
   const iranOnly = opts?.iranOnly ?? false;
+  const code = opts?.code ?? "";
+  const fa = locale === "fa";
+  if (code === "GDP_PARALLEL_USD" || /parallel market rate/i.test(rawLabel)) {
+    return fa
+      ? "تولید ناخالص داخلی به نرخ بازار آزاد، دلار جاری"
+      : "GDP at the parallel market rate, current US dollars";
+  }
+  if (/NY\.GDP\.MKTP\.KD$/i.test(code)) {
+    return fa ? "تولید ناخالص واقعی (دلار ثابت ۲۰۱۵)" : "Real GDP (constant 2015 US dollars)";
+  }
+  if (/NY\.GDP\.MKTP\.CD$/i.test(code)) {
+    return fa ? "تولید ناخالص داخلی به دلار جاری" : "GDP in current US dollars";
+  }
+  if (/NY\.GDP\.MKTP\.KN$/i.test(code)) {
+    return fa ? "تولید ناخالص واقعی به ریال" : "Real GDP in rials, constant prices";
+  }
+  if (/NY\.GDP\.MKTP\.CN$/i.test(code)) {
+    return fa ? "تولید ناخالص داخلی به ریال جاری" : "GDP in current rials";
+  }
   // The daily free-market series is TGJU. The label has to say so. Historical
   // Bahmani-Oskooee points share this code; the page source line names both.
   const sourceLabel: Record<string, { en: string; fa: string }> = {
@@ -165,14 +184,12 @@ export function friendlyVariantLabel(
           : `constant ${year} US$ (World Bank)`;
       }
       if (/constant\s+LCU/i.test(rawLabel)) {
-        const year = rawLabel.match(/constant\s+(\d{4})/i)?.[1];
-        const base = year ? `, constant ${year}` : "";
-        if (locale === "fa") return iranOnly ? `ریال، تعدیل‌شده با تورم ایران${year ? `، ${year}` : ""}` : `پول ملی${base}`;
-        return iranOnly ? `rial, Iran CPI${base}` : `local currency${base}`;
+        if (fa) return iranOnly ? "ریال، قیمت ثابت" : "پول ملی، قیمت ثابت";
+        return iranOnly ? "Rials, constant prices" : "Local currency, constant prices";
       }
       if (/current\s+LCU/i.test(rawLabel)) {
-        if (locale === "fa") return iranOnly ? "ریال، اسمی" : "پول ملی، اسمی";
-        return iranOnly ? "rial, nominal" : "local currency, nominal";
+        if (fa) return iranOnly ? "ریال، قیمت جاری" : "پول ملی، قیمت جاری";
+        return iranOnly ? "Rials, current prices" : "Local currency, current prices";
       }
       return (
         rule[locale] + (rule.appendBaseYear ? baseYearSuffix(rawLabel, locale) : "")
