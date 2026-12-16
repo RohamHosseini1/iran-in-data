@@ -5,7 +5,6 @@ import { getCatalog, getCategories, getChartEntry } from "@/lib/data/catalog";
 import { isLocale, type Locale } from "@/lib/i18n/config";
 import { ChartBrowser } from "@/components/browse/chart-browser";
 import { CountUp } from "@/components/delight/count-up";
-import { ScrambleText } from "@/components/delight/scramble-text";
 import { Button } from "@/components/ui/button";
 
 const STRINGS = {
@@ -18,8 +17,8 @@ const STRINGS = {
     charts: "Charts",
     categories: "Categories",
     yearsOfRecord: "Sources",
-    featured: "Featured_Series",
-    directory: "Record_Queue",
+    featured: "Featured series",
+    directory: "Chart index",
   },
   fa: {
     eyebrow: "بایگانی داده باز · ۱۸۰۰–۲۰۲۶",
@@ -70,9 +69,7 @@ export default async function HomePage({
       {/* Hero — minimal, half-viewport, straight to the point */}
       <section className="bg-dotgrid border-b border-border/60">
         <div className="mx-auto flex min-h-[55svh] max-w-6xl flex-col items-center justify-center px-4 py-16 text-center sm:px-6">
-          <p className="data-label">
-            <ScrambleText text={t.eyebrow} duration={900} />
-          </p>
+          <p className="data-label">{t.eyebrow}</p>
           <h1 className="mt-4 text-4xl font-semibold tracking-tight sm:text-6xl">
             {locale === "fa" ? "داده‌های اقتصادی ایران" : "Iran in Data"}
           </h1>

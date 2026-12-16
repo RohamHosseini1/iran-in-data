@@ -134,69 +134,287 @@ def place_phrase(countries):
     return ", ".join(names[:-1]) + ", and " + names[-1]
 
 
-def agency_description(title, source, year_range, countries, units):
-    """Public description: measure, unit, source, coverage."""
-    title = (title or "This series").strip().rstrip(".")
-    parts = [title + "."]
-    shown = []
-    for unit in units or []:
-        unit = unit.strip()
-        if unit and unit != title and unit not in shown:
-            shown.append(unit)
-    shown = shown[:4]
-    if shown:
-        if len(shown) == 1:
-            unit_text = shown[0]
+_UNIT_EN = {
+    "ha": "hectares",
+    "t": "tonnes",
+    "kg/ha": "kilograms per hectare",
+    "1000 t": "thousands of tonnes",
+    "1000 no": "thousands of head",
+    "rials per us$": "rials per US dollar",
+    "rial per usd": "rials per US dollar",
+    "irr per coin": "rials per coin",
+    "rial per coin": "rials per coin",
+    "percent": "percent",
+    "%": "percent",
+    "years": "years",
+    "usd": "US dollars",
+}
+_UNIT_FA = {
+    "ha": "هکتار",
+    "t": "تن",
+    "kg/ha": "کیلوگرم در هکتار",
+    "1000 t": "هزار تن",
+    "1000 no": "هزار رأس",
+    "rials per us$": "ریال برای هر دلار",
+    "rial per usd": "ریال برای هر دلار",
+    "irr per coin": "ریال برای هر سکه",
+    "rial per coin": "ریال برای هر سکه",
+    "percent": "درصد",
+    "%": "درصد",
+    "years": "سال",
+    "usd": "دلار",
+}
+_COUNTRY_FA = {
+    "ARG": "آرژانتین", "ESP": "اسپانیا", "IRN": "ایران", "IRQ": "عراق",
+    "ITA": "ایتالیا", "KOR": "کره", "RUS": "روسیه", "SAU": "عربستان سعودی",
+    "SUN": "اتحاد شوروی", "TUR": "ترکیه", "USA": "ایالات متحده", "VEN": "ونزوئلا",
+}
+_CODE_RE = re.compile(r"\b[A-Z]{1,6}(?:[._][A-Z0-9]{2,})+\b|__[A-Za-z0-9]")
+
+
+def _join(items, conj="and"):
+    items = [i for i in items if i]
+    if not items:
+        return ""
+    if len(items) == 1:
+        return items[0]
+    if len(items) == 2:
+        return items[0] + (" و " if conj != "and" else " and ") + items[1]
+    if conj == "and":
+        return ", ".join(items[:-1]) + ", and " + items[-1]
+    return "، ".join(items[:-1]) + " و " + items[-1]
+
+
+def _year_span(year_range):
+    if not isinstance(year_range, (list, tuple)) or len(year_range) < 2:
+        return "", ""
+    start, end = str(year_range[0] or ""), str(year_range[1] or "")
+    if not start or not end:
+        return "", ""
+    if start == end:
+        return start, start
+    return start, end
+
+
+def _place(countries, fa=False):
+    codes = [c for c in (countries or []) if c]
+    if not codes:
+        return ""
+    names_map = _COUNTRY_FA if fa else _COUNTRY_NAMES
+    if codes == ["IRN"]:
+        return "ایران" if fa else "Iran"
+    names = [names_map.get(c, c) for c in codes]
+    if len(names) > 12:
+        n = len(names)
+        return f"{n} کشور" if fa else f"{n} countries"
+    return _join(names, "و" if fa else "and")
+
+
+def _source_pair(source, chart_id):
+    """Agency name in words. Indicator codes stay out of the sentence."""
+    if chart_id == "fx__official_vs_parallel_gap_irn":
+        return (
+            "the World Bank and the International Monetary Fund for the official rate, "
+            "Bahmani-Oskooee for the monthly free-market rate through 2010, and the "
+            "Tehran gold and currency exchange (TGJU) for the daily free-market rate from 2011",
+            "بانک جهانی و صندوق بین‌المللی پول برای نرخ رسمی، بهمنی اسکوئی برای نرخ ماهانه "
+            "بازار آزاد تا ۲۰۱۰، و شبکه اطلاع‌رسانی طلا و ارز برای نرخ روزانه بازار آزاد از ۲۰۱۱",
+        )
+    low = (source or "").strip().lower()
+    table = (
+        ("faostat", "the Food and Agriculture Organization", "سازمان خواربار و کشاورزی ملل متحد"),
+        ("imf-weo", "the International Monetary Fund, World Economic Outlook", "صندوق بین‌المللی پول، چشم‌انداز اقتصاد جهان"),
+        ("weo", "the International Monetary Fund, World Economic Outlook", "صندوق بین‌المللی پول، چشم‌انداز اقتصاد جهان"),
+        ("wid", "the World Inequality Database", "پایگاه نابرابری جهان"),
+        ("owid", "Our World in Data", "دنیای ما در داده"),
+        ("wdi", "the World Bank, World Development Indicators", "بانک جهانی، شاخص‌های توسعه جهان"),
+        ("worldbank", "the World Bank", "بانک جهانی"),
+        ("gfdd", "the World Bank Global Financial Development Database", "پایگاه توسعه مالی جهانی بانک جهانی"),
+        ("tgju", "the Tehran gold and currency exchange (TGJU)", "شبکه اطلاع‌رسانی طلا و ارز"),
+        ("pahlavi", "Pahlavi-era statistical publications", "آمارنامه‌های دوره پهلوی"),
+        ("cia", "the US Central Intelligence Agency", "سازمان اطلاعات مرکزی آمریکا"),
+        ("usgs", "the US Geological Survey", "سازمان زمین‌شناسی آمریکا"),
+        ("frus", "the Foreign Relations of the United States series", "مجموعه روابط خارجی ایالات متحده"),
+        ("sci-", "the Statistical Centre of Iran", "مرکز آمار ایران"),
+        ("sci_", "the Statistical Centre of Iran", "مرکز آمار ایران"),
+        ("cbi", "the Central Bank of Iran", "بانک مرکزی ایران"),
+        ("bimeh", "Central Insurance of Iran", "بیمه مرکزی ایران"),
+        ("unctad", "the UN Conference on Trade and Development", "کنفرانس تجارت و توسعه ملل متحد"),
+        ("bcra", "the Central Bank of Argentina", "بانک مرکزی آرژانتین"),
+        ("ine-portugal", "Statistics Portugal", "اداره آمار پرتغال"),
+        ("iran-data-portal", "the Iran Data Portal", "درگاه داده‌های ایران"),
+        ("opec", "OPEC", "اوپک"),
+        ("ussr", "historical statistical yearbooks", "سالنامه‌های آماری تاریخی"),
+        ("narodnoe", "historical statistical yearbooks", "سالنامه‌های آماری تاریخی"),
+    )
+    for key, en, fa in table:
+        if low.startswith(key) or key in low.split(":")[0]:
+            return en, fa
+    # A long citation that already names an institution, with codes removed.
+    cleaned = _CODE_RE.sub("", source or "")
+    cleaned = re.sub(r"\([^)]*\)", "", cleaned)
+    cleaned = re.sub(r"\s+", " ", cleaned).strip(" ;,+.-")
+    if cleaned and " " in cleaned and not re.search(r"[_/]", cleaned):
+        return cleaned, cleaned
+    return "the cited source", "منبع ذکرشده در بخش استنادها"
+
+
+def _unit_words(units, title, fa=False):
+    table = _UNIT_FA if fa else _UNIT_EN
+    out = []
+    title_l = (title or "").lower()
+    for raw in units or []:
+        text = (raw or "").strip()
+        if not text or _CODE_RE.search(text):
+            continue
+        mapped = table.get(text.lower())
+        if mapped:
+            word = mapped
+        elif re.fullmatch(r"[A-Za-z0-9%$/._-]{1,12}", text):
+            continue
         else:
-            unit_text = ", ".join(shown[:-1]) + ", and " + shown[-1]
-        parts.append(f"Unit: {unit_text}.")
-    src = (source or "").strip()
-    low = src.lower()
-    # A long source line is already a citation. Short codes get an agency name.
-    if not (" " in src and len(src) > 24):
-        if low in _SOURCE_NAMES:
-            src = _SOURCE_NAMES[low]
-        elif low.startswith("faostat"):
-            src = "FAOSTAT"
-        elif low.startswith("owid"):
-            src = "Our World in Data"
-        elif low.startswith("weo") or low.startswith("imf"):
-            src = "International Monetary Fund"
-        elif low.startswith("wid"):
-            src = "World Inequality Database"
-        elif low.startswith("wdi"):
-            src = "World Bank, World Development Indicators"
-    if src:
-        parts.append(f"Source: {src}.")
-    place = place_phrase(countries)
-    years = ""
-    if isinstance(year_range, (list, tuple)) and len(year_range) >= 2:
-        start, end = str(year_range[0] or ""), str(year_range[1] or "")
-        if start and end:
-            years = start if start == end else f"{start} to {end}"
-    if place and years:
-        parts.append(f"Coverage: {place}, {years}.")
-    elif place:
-        parts.append(f"Coverage: {place}.")
-    elif years:
-        parts.append(f"Coverage: {years}.")
-    return " ".join(parts)
+            word = text
+        if word.lower() in title_l or word in (title or ""):
+            continue
+        if word not in out:
+            out.append(word)
+        if len(out) >= 4:
+            break
+    return out
 
 
-def derive_description(title, notes, source=None, year_range=None, countries=None, units=None):
-    """Public description. Internal registry notes stay in the notes column."""
-    notes = (notes or "").strip()
-    if not notes:
-        return title
-    # "||" separates bundled sub-notes. Only the first is a description candidate.
-    segment = notes.split("||")[0].strip()
-    match = _SENTENCE_RE.match(segment)
-    candidate = match.group(1).strip() if match else segment
-    if is_curation_note(candidate) or is_curation_note(notes[:500]):
-        return agency_description(title, source, year_range, countries, units)
-    if len(candidate) < 12 or len(candidate) > 320:
-        return title
-    return candidate
+def _profile(dirname):
+    labels, units = [], []
+    freq = "annual"
+    if not dirname:
+        return labels, units, freq
+    path = os.path.join(CHARTS_DIR, dirname, "data.csv")
+    try:
+        handle = open(path, newline="", encoding="utf-8", errors="replace")
+    except FileNotFoundError:
+        return labels, units, freq
+    with handle as f:
+        for row in csv.DictReader(f):
+            label = (row.get("variant_label") or "").strip()
+            unit = (row.get("unit") or "").strip()
+            if label and label not in labels and len(labels) < 4 and not _CODE_RE.search(label):
+                labels.append(label)
+            if unit and unit not in units and len(units) < 4:
+                units.append(unit)
+            period = (row.get("original_period_label") or "").strip()
+            if re.match(r"\d{4}[/-]\d{1,2}[/-]\d{1,2}$", period):
+                freq = "daily"
+            elif freq == "annual" and re.match(r"\d{4}[/-]\d{1,2}$", period):
+                freq = "monthly"
+    return labels, units, freq
+
+
+def _special(chart_id, year_range):
+    start, end = _year_span(year_range)
+    span = f"{start} to {end}" if start and start != end else (start or "")
+    span_fa = f"از {start} تا {end}" if start and start != end else (start or "")
+    if chart_id == "fx__official_vs_parallel_gap_irn":
+        return (
+            "The price of one US dollar in Iranian rials on the free market and at the "
+            "official rate, and the percentage premium of the free-market rate over the "
+            "official rate. The daily free-market series from 2011 is the closing rate "
+            "from the Tehran gold and currency exchange (TGJU). The official rate is the "
+            "World Bank and International Monetary Fund series, and the free-market rate "
+            f"from 1979 to 2010 is the monthly series compiled by Bahmani-Oskooee. Iran, {span}.",
+            "قیمت یک دلار آمریکا به ریال در بازار آزاد و به نرخ رسمی، و درصد اختلاف نرخ آزاد "
+            "نسبت به نرخ رسمی. سری روزانه بازار آزاد از ۲۰۱۱ قیمت پایانی شبکه اطلاع‌رسانی طلا و ارز است. "
+            "نرخ رسمی از بانک جهانی و صندوق بین‌المللی پول است و نرخ آزاد سال‌های ۱۹۷۹ تا ۲۰۱۰ "
+            f"سری ماهانه بهمنی اسکوئی است. ایران، {span_fa}.",
+        )
+    if chart_id == "wdi__NY.GDP.MKTP":
+        return (
+            "Gross domestic product for Iran and ten other countries, in current US dollars, "
+            "constant 2015 US dollars, and current and constant local currency. Annual figures, "
+            f"{span}, from the World Bank, World Development Indicators.",
+            "تولید ناخالص داخلی ایران و ده کشور دیگر، به دلار جاری، دلار ثابت ۲۰۱۵، و پول ملی "
+            f"جاری و ثابت. ارقام سالانه {span_fa}، بانک جهانی، شاخص‌های توسعه جهان.",
+        )
+    if chart_id == "iran_fx__gold_coin_bahar_azadi_price_daily_2013_2026":
+        return (
+            "The daily market price of the Bahar Azadi gold coin in rials, as the opening, "
+            "high, low, and closing price. Figures are from the Tehran gold and currency "
+            f"exchange (TGJU). Iran, {span}.",
+            "قیمت روزانه سکه بهار آزادی به ریال، شامل قیمت آغاز، بیشترین، کمترین و پایانی. "
+            f"ارقام از شبکه اطلاع‌رسانی طلا و ارز است. ایران، {span_fa}.",
+        )
+    if chart_id == "iran_fx__gold_coin_emami_price_daily_2010_2026":
+        return (
+            "The daily market price of the Emami gold coin in rials, as the opening, high, "
+            "low, and closing price. Figures are from the Tehran gold and currency exchange "
+            f"(TGJU). Iran, {span}.",
+            "قیمت روزانه سکه امامی به ریال، شامل قیمت آغاز، بیشترین، کمترین و پایانی. "
+            f"ارقام از شبکه اطلاع‌رسانی طلا و ارز است. ایران، {span_fa}.",
+        )
+    return None
+
+
+def prose_pair(chart_id, title, title_fa, source, year_range, countries, dirname):
+    special = _special(chart_id, year_range)
+    if special:
+        return special
+    labels, units, freq = _profile(dirname)
+    start, end = _year_span(year_range)
+    years = f"{start} to {end}" if start and start != end else start
+    years_fa = f"از {start} تا {end}" if start and start != end else start
+    freq_en = {"daily": "Daily", "monthly": "Monthly", "annual": "Annual"}[freq]
+    freq_fa = {"daily": "روزانه", "monthly": "ماهانه", "annual": "سالانه"}[freq]
+    src_en, src_fa = _source_pair(source, chart_id)
+    place = _place(countries, fa=False)
+    place_fa = _place(countries, fa=True)
+    unit_en = _unit_words(units, title, fa=False)
+    unit_fa = _unit_words(units, title_fa or title, fa=True)
+    title = (title or "This series").strip().rstrip(".")
+    title_fa = (title_fa or title).strip().rstrip(".")
+    lead = title
+    def clean_label(label):
+        label = re.sub(r"\s*\([^)]*\)", "", label)
+        label = _CODE_RE.sub("", label)
+        return re.sub(r"\s+", " ", label).strip(" ,")
+    extra = []
+    for label in labels:
+        cleaned = clean_label(label)
+        if cleaned and cleaned.lower() not in title.lower() and cleaned not in extra:
+            extra.append(cleaned)
+    if extra:
+        lead += ". It reports " + _join(extra)
+    if unit_en:
+        lead += ", in " + _join(unit_en)
+    if not lead.endswith("."):
+        lead += "."
+    tail = f"{freq_en} figures"
+    if place:
+        tail += f" for {place}"
+    if years:
+        tail += f", {years}"
+    tail += f", from {src_en}."
+    en = f"{lead} {tail}"
+    fa_tail = f"ارقام {freq_fa}"
+    if place_fa:
+        fa_tail += f" برای {place_fa}"
+    if years_fa:
+        fa_tail += f"، {years_fa}"
+    if unit_fa and not any(u in title_fa for u in unit_fa):
+        fa_tail += "، به " + _join(unit_fa, "و")
+    fa_tail += f"، {src_fa}."
+    fa = f"{title_fa}. {fa_tail}"
+    return en, fa
+
+
+def agency_description(title, source, year_range, countries, units, chart_id="", title_fa="", dirname=""):
+    en, _fa = prose_pair(chart_id, title, title_fa, source, year_range, countries, dirname)
+    return en
+
+
+def derive_description(title, notes, source=None, year_range=None, countries=None, units=None, chart_id="", title_fa="", dirname=""):
+    """Public description. Registry notes are never copied onto the page."""
+    del notes, units
+    en, _fa = prose_pair(chart_id, title, title_fa, source, year_range, countries, dirname)
+    return en
 
 
 def parse_time_range(time_range_str):
@@ -286,9 +504,9 @@ def build_entry(row, dirs):
         row_count = None
         primary_source = row["primary_source"] or None
 
-    description = derive_description(
-        title, row.get("notes"), primary_source, year_range,
-        countries, units_of(dirname) if dirname else [],
+    description, description_fa = prose_pair(
+        chart_id, title, row.get("title_fa") or "", primary_source,
+        year_range, countries, dirname or "",
     )
 
     return {
@@ -298,6 +516,7 @@ def build_entry(row, dirs):
         "category": category,
         "category_fa": row.get("category_fa") or None,
         "description": description,
+        "description_fa": description_fa,
         "year_range": year_range,
         "countries": countries,
         "primary_source": primary_source,
@@ -311,32 +530,41 @@ def build_entry(row, dirs):
 
 
 def patch_descriptions():
-    """Replace curation-note descriptions. Leaves every other field alone."""
+    """Plain-language descriptions for every live page, in English and Persian."""
     with open(OUT_INDEX, encoding="utf-8") as f:
         entries = json.load(f)
     dirs = index_chart_dirs()
-    changed = []
+    titles = {
+        "fx__official_vs_parallel_gap_irn": (
+            "US Dollar Exchange Rate (Free Market and Official)",
+            "نرخ دلار آمریکا (بازار آزاد و رسمی)",
+        ),
+        "wdi__NY.GDP.MKTP": (
+            "Gross Domestic Product",
+            "تولید ناخالص داخلی",
+        ),
+    }
+    changed = 0
     for entry in entries:
         if not entry.get("materialized"):
             continue
         if entry.get("status") == "merged" and entry.get("merged_into"):
             continue
-        if not is_curation_note(entry.get("description") or ""):
-            continue
-        dirname = resolve_dir(entry["chart_id"], dirs)
-        entry["description"] = agency_description(
-            entry.get("title"),
-            entry.get("primary_source"),
-            entry.get("year_range"),
-            entry.get("countries"),
-            units_of(dirname) if dirname else [],
+        cid = entry["chart_id"]
+        if cid in titles:
+            entry["title"], entry["title_fa"] = titles[cid]
+        dirname = resolve_dir(cid, dirs) or ""
+        en, fa = prose_pair(
+            cid, entry.get("title"), entry.get("title_fa") or "",
+            entry.get("primary_source"), entry.get("year_range"),
+            entry.get("countries"), dirname,
         )
-        changed.append(entry["chart_id"])
+        entry["description"] = en
+        entry["description_fa"] = fa
+        changed += 1
     with open(OUT_INDEX, "w", encoding="utf-8") as f:
         json.dump(entries, f, indent=2, ensure_ascii=False)
-    print(f"rewrote {len(changed)} descriptions")
-    for chart_id in changed:
-        print(chart_id)
+    print(f"rewrote {changed} descriptions")
 
 
 def main():

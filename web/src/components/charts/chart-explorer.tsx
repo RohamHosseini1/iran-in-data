@@ -22,7 +22,7 @@ import {
 } from "@/lib/charts/variant-labels";
 import { groupOf, measureGroups } from "@/lib/charts/modality";
 import { reshapeAligned, type Grain, type RangeKey } from "@/lib/charts/period";
-import { formatFull, labelUnitText } from "@/lib/charts/unit-format";
+import { axisUnit, formatFull, labelUnitText } from "@/lib/charts/unit-format";
 import {
   formatYearFor,
   calendarLabels,
@@ -70,9 +70,9 @@ const STRINGS = {
     year: "Year",
     period: "Period",
     unit: "Unit",
-    visualizer: "Visualizer_Mode",
+    visualizer: "Chart",
     projection: "Projection",
-    eventLog: "Event_Log",
+    eventLog: "Events",
     association: "Association",
     lag: "Lag",
     caveat: "Caveat",
@@ -81,7 +81,7 @@ const STRINGS = {
     correlation: "Correlation",
     expectedCausation: "Expected causation",
     law: "Law",
-    lawLog: "Related_Laws",
+    lawLog: "Related laws",
     lawsNote:
       "Laws related to this measure. Correlation = how closely this law tracks this measure's story. Expected causation = how strongly we would expect it to have moved the line. Neither is a claim of proof.",
     moreLaws: "more related laws",
@@ -344,7 +344,7 @@ export function ChartExplorer({
       formatYear,
       dataFont: fa ? FA_DATA_FONT : undefined,
       chartType,
-      unit: variant?.unit || labelUnitText(variant?.label) || undefined,
+      unit: axisUnit(variant?.unit || labelUnitText(variant?.label), iranOnly, fa),
       displayNames,
       nowYear: NOW_YEAR,
       projectionLabel: t.projection,

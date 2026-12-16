@@ -67,6 +67,28 @@ export function pickPrimaryCode(variants: VariantRef[], title = ""): string {
     const y = variants.find((v) => /^yield$/i.test(v.label));
     if (y) return y.code;
   }
+  const shareTitle = /percent|share|%/.test(titleL);
+  if (shareTitle) {
+    const share = variants.find(
+      (v) =>
+        /\.ZS$/i.test(v.code) ||
+        /% of gdp|percent of gdp|share of gdp/i.test(`${v.unit} ${v.label}`)
+    );
+    if (share) return share.code;
+  }
+  // A page titled GDP opens on constant-price GDP, not current dollars.
+  if (/\bgdp\b/.test(titleL) && !/per capita|growth|deflator|share|%/.test(titleL)) {
+    const real = variants.find(
+      (v) =>
+        /NY\.GDP\.MKTP\.KD$/i.test(v.code) ||
+        (/constant 2015 US\$/i.test(`${v.unit} ${v.label}`) && /gdp/i.test(v.label))
+    );
+    if (real) return real.code;
+  }
+  if (/per capita/.test(titleL) && !/share|%/.test(titleL)) {
+    const realCap = variants.find((v) => /\.KD$/i.test(v.code) && !/\.ZG$/i.test(v.code));
+    if (realCap) return realCap.code;
+  }
   const parallel = variants.find(
     (v) =>
       /parallel|black[\s_-]?market|بازار\s*آزاد/i.test(`${v.code} ${v.label}`) &&

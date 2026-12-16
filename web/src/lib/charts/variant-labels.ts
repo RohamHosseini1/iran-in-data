@@ -186,7 +186,19 @@ export function friendlyVariantLabel(
   }
   // House style: em dashes never reach the UI, even from raw dataset labels.
   const comma = locale === "fa" ? "، " : ", ";
-  return rawLabel.replace(/\s*[—–]\s*/g, comma);
+  let text = rawLabel.replace(/\s*[—–]\s*/g, comma);
+  // A raw code is not a name. Turn NY.GDP.MKTP.KD and snake_case slugs into words.
+  if (/[a-z]__[a-z0-9_]|[A-Z]{1,6}(?:[._][A-Z0-9]{2,})+|^[A-Z0-9._:-]{6,}$/.test(text)) {
+    text = text
+      .replace(/^[a-z]+__/i, "")
+      .replace(/[._]+/g, " ")
+      .replace(/_/g, " ")
+      .replace(/\s+/g, " ")
+      .trim();
+    if (locale === "fa") return text;
+    return text.replace(/\b[a-z]/g, (c) => c.toUpperCase());
+  }
+  return text;
 }
 
 /**
