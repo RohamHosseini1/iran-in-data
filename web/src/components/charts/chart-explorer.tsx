@@ -271,11 +271,6 @@ export function ChartExplorer({
     );
   }, [fa, payload.countries]);
 
-  const groups = React.useMemo(
-    () => measureGroups(payload.variants),
-    [payload.variants]
-  );
-  const activeGroup = groupOf(groups, variantCode) ?? groups[0];
   const dropdownVariants = payload.variants;
   const iranOnly =
     payload.countries.length === 1 && payload.countries[0]?.iso === "IRN";
