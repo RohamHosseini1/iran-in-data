@@ -378,8 +378,11 @@ def prose_pair(chart_id, title, title_fa, source, year_range, countries, dirname
     extra = []
     for label in labels:
         cleaned = clean_label(label)
-        if cleaned and cleaned.lower() not in title.lower() and cleaned not in extra:
-            extra.append(cleaned)
+        if not cleaned or cleaned.lower() in title.lower() or cleaned in extra:
+            continue
+        if re.search(r"[A-Za-z]{2,}[_-][A-Za-z0-9_]{3,}", cleaned):
+            continue
+        extra.append(cleaned)
     if extra:
         lead += ". It reports " + _join(extra)
     if unit_en:

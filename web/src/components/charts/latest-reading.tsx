@@ -22,6 +22,7 @@ const STRINGS = {
     latestReading: "آخرین مقدار",
     vsPrevYear: "نسبت به سال قبل",
     vsPrev: "نسبت به مقدار قبلی",
+    vsYear: "نسبت به",
     iranSeries: "ایران",
   },
 };

@@ -350,9 +350,6 @@ export default async function ChartDetailPage({ params }: PageProps) {
                 ? "ارقام اسمی همان رقمی است که منبع منتشر کرده. دلار ثابت ۲۰۱۵ بانک جهانی یعنی قیمت محلی، سپس نرخ ارز سال ۲۰۱۵. دلار تعدیل‌شده با تورم آمریکا یعنی دلار اسمی ضربدر شاخص قیمت مصرف‌کننده آمریکا در ۲۰۱۵ تقسیم بر همان شاخص در سال مشاهده. ریال تعدیل‌شده با تورم ایران از شاخص قیمت مصرف‌کننده ایران با پایه ۲۰۱۵ است. واحد هر نمودار در عنوان همان نمودار آمده است."
                 : "Nominal figures are the ones the source published. Constant 2015 US dollars (World Bank) means local prices, then the 2015 exchange rate. US dollars adjusted for US inflation means the nominal dollar amount times the 2015 US consumer price index divided by that year's index (US Bureau of Labor Statistics, annual average). Rial and toman series adjusted for Iranian inflation use the Iranian consumer price index, base 2015. Each chart heading states its unit."}
             </p>
-            <p className="mt-2 text-sm text-muted-foreground">
-              {(entry.citations ?? []).map((c) => c.source_org).filter(Boolean).join("; ")}
-            </p>
           </section>
           {payload.variants.length > 0 ? (
             <table className="mt-4 w-full text-sm">

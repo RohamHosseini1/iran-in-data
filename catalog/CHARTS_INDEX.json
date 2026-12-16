@@ -5,7 +5,7 @@
     "title_fa": "گاه‌شمار ملی‌شدن و ادغام بانک‌ها در 1979",
     "category": "Financial Sector (Banking Access)",
     "category_fa": "بخش مالی (دسترسی بانکی)",
-    "description": "1979 Bank Nationalization & Consolidation Event Log. It reports nationalization_decree, news_report, pre_nationalization_baseline, and execution. Daily figures for Iran, 1979 to 1984, from the cited source.",
+    "description": "1979 Bank Nationalization & Consolidation Event Log. It reports execution. Daily figures for Iran, 1979 to 1984, from the cited source.",
     "year_range": [
       "1979",
       "1984"
@@ -129,7 +129,7 @@
     "title_fa": "دسته‌های کوچک‌تر متفرقه (سند چشم‌انداز تیره 1987)",
     "category": "Other / Mixed",
     "category_fa": "سایر / ترکیبی",
-    "description": "Miscellaneous Smaller Categories (1987 Gloomy-Prospects Document). It reports Labor & Employment — Iraq foreign workers, baseline total before the remittance-curb exodus, Foreign aid — Free oil provided by Iran to Syria, continued at 1986 level, Foreign aid — Value of Iran's free-oil subsidy to Syria, annualized, and Foreign exchange — Share of Iran export revenues turned over to the central bank, in percent (about four-fifths). Monthly figures for Iran, 1984 to 1987, from the US Central Intelligence Agency.",
+    "description": "Miscellaneous Smaller Categories (1987 Gloomy-Prospects Document). It reports Foreign aid — Free oil provided by Iran to Syria, continued at 1986 level and Foreign exchange — Share of Iran export revenues turned over to the central bank, in percent (about four-fifths). Monthly figures for Iran, 1984 to 1987, from the US Central Intelligence Agency.",
     "year_range": [
       "1984",
       "1987"
@@ -160,7 +160,7 @@
     "title_fa": "استنادات تجارت و درآمد صادرات نفت ایران/عراق (1987)",
     "category": "Trade",
     "category_fa": "تجارت",
-    "description": "Iran/Iraq Trade & Oil-Export-Revenue Citations (1987). It reports Trade — Iraq foreign workers reduced by currency-remittance curbs, Oil production & trade — Iran oil exports, 1987 estimate under moderate Iraqi air pressure, Oil production & trade — Iran oil exports during intensive Iraqi air attacks, Aug-Oct 1986, and Oil production & trade — Iran OPEC production quota, 1987, in persons (about), million barrels/day, and barrels/day (no more than). Monthly figures for Iran, 1983 to 1987, from the US Central Intelligence Agency.",
+    "description": "Iran/Iraq Trade & Oil-Export-Revenue Citations (1987). It reports Oil production & trade — Iran oil exports, 1987 estimate under moderate Iraqi air pressure and Oil production & trade — Iran OPEC production quota, 1987, in persons (about), million barrels/day, and barrels/day (no more than). Monthly figures for Iran, 1983 to 1987, from the US Central Intelligence Agency.",
     "year_range": [
       "1983",
       "1987"
@@ -191,7 +191,7 @@
     "title_fa": "توازن اقتصادی ایران و عراق در پی سقوط قیمت نفت در 1986",
     "category": "Macro / National Accounts",
     "category_fa": "کلان / حساب‌های ملی",
-    "description": "Iran-Iraq Economic Balance Under the 1986 Oil-Price Collapse. It reports Oil production & trade — Iran average oil export level, last year, Oil production & trade — Assumed oil price for 1986 FX-earnings estimate, Foreign exchange — Iran estimated drop in real foreign exchange earnings, and Oil production & trade — Iran intended oil export increase target, in million barrels/day, percent, and percent (over). Monthly figures for Iran, 1985 to 1987, from the US Central Intelligence Agency.",
+    "description": "Iran-Iraq Economic Balance Under the 1986 Oil-Price Collapse. It reports Oil production & trade — Iran average oil export level, last year, Foreign exchange — Iran estimated drop in real foreign exchange earnings, and Oil production & trade — Iran intended oil export increase target, in million barrels/day, percent, and percent (over). Monthly figures for Iran, 1985 to 1987, from the US Central Intelligence Agency.",
     "year_range": [
       "1985",
       "1987"
@@ -373,7 +373,7 @@
     "title_fa": "مشخصات فنی و اقتصادی سدهای مخزنی بزرگ ایران",
     "category": "Infrastructure (Dams & Water)",
     "category_fa": "زیرساخت (سدها و آب)",
-    "description": "Major Reservoir Dams of Iran, Technical & Economic Specifications. It reports Dams constructed — Shah Esmail — Golpayegan — height_from_foundation_m, Dams constructed — Shah Esmail — Golpayegan — reservoir_capacity_million_m3, Dams constructed — Shah Esmail — Golpayegan — regulated_annual_capacity_million_m3, and Dams constructed — Shah Esmail — Golpayegan — area_under_cultivation_final_phase_1000ha. Annual figures for Iran, 1958 to 1975, from Pahlavi-era statistical publications.",
+    "description": "Major Reservoir Dams of Iran, Technical & Economic Specifications. Annual figures for Iran, 1958 to 1975, from Pahlavi-era statistical publications.",
     "year_range": [
       "1958",
       "1975"
@@ -433,7 +433,7 @@
     "title_fa": "مشخصات سدهای انحرافی آبیاری کوچک‌مقیاس ایران",
     "category": "Infrastructure (Dams & Water)",
     "category_fa": "زیرساخت (سدها و آب)",
-    "description": "Small-Scale Irrigation Diversion Dams of Iran, Specifications. It reports Shavor — Ahvaz — overall_length_at_crest_m, Shavor — Ahvaz — height_from_foundation_m, Shavor — Ahvaz — area_under_cultivation_ha, and Kheyrabad — Ahvaz — overall_length_at_crest_m. Annual figures for Iran, 1937 to 1967, from Pahlavi-era statistical publications.",
+    "description": "Small-Scale Irrigation Diversion Dams of Iran, Specifications. Annual figures for Iran, 1937 to 1967, from Pahlavi-era statistical publications.",
     "year_range": [
       "1937",
       "1967"
@@ -37956,7 +37956,7 @@
     "title_fa": "کمک خارجی آمریکا و مذاکرات وام بانک اکسیم با ایران (1951-54)",
     "category": "Foreign Aid & Development Finance",
     "category_fa": "کمک‌های خارجی و تأمین مالی توسعه",
-    "description": "US Foreign Aid & EXIM Bank Loan Negotiations with Iran (1951-54). It reports Foreign aid — Export-Import Bank loan, Foreign aid — Point Four aid offered to Iran, and Foreign aid — Recent IMF drawing, in US dollars and USD million. Daily figures for Iran, 1951 to 1956, from the Foreign Relations of the United States series.",
+    "description": "US Foreign Aid & EXIM Bank Loan Negotiations with Iran (1951-54). It reports Foreign aid — Point Four aid offered to Iran and Foreign aid — Recent IMF drawing, in US dollars and USD million. Daily figures for Iran, 1951 to 1956, from the Foreign Relations of the United States series.",
     "year_range": [
       "1951",
       "1956"
@@ -37987,7 +37987,7 @@
     "title_fa": "دسته‌های کوچک‌تر متفرقه استنادات اقتصادی (FRUS 1951-54)",
     "category": "Other / Mixed",
     "category_fa": "سایر / ترکیبی",
-    "description": "Miscellaneous Smaller Economic Citation Categories (FRUS 1951-54). It reports Employment — Iranians unemployed if Abadan refinery closes, Prices — Forecast 1953 price increase, Trade — Iran imports as share of pre-oil-dispute import level, and Money supply — Non-admitted increase in note circulation, in percent, percent (approx, 'about one-half'), and rials (approx). Daily figures for Iran, 1951 to 1953, from the Foreign Relations of the United States series.",
+    "description": "Miscellaneous Smaller Economic Citation Categories (FRUS 1951-54). It reports Employment — Iranians unemployed if Abadan refinery closes and Prices — Forecast 1953 price increase, in percent, percent (approx, 'about one-half'), and rials (approx). Daily figures for Iran, 1951 to 1953, from the Foreign Relations of the United States series.",
     "year_range": [
       "1951",
       "1953"
@@ -38018,7 +38018,7 @@
     "title_fa": "تولید، پالایش و تجارت نفت در جریان بحران ملی‌شدن نفت و آبادان",
     "category": "Energy / Oil Production & Trade",
     "category_fa": "انرژی / تولید و تجارت نفت",
-    "description": "Oil Production, Refining & Trade During the Abadan Nationalization Crisis. It reports Oil production & trade — Iranian oil share of free world crude oil supply, Oil production & trade — Iranian oil share of free world refined products supply, Oil production & trade — Continental Western Europe refined-products dependence on Iran, and Oil production & trade — Continental Western Europe crude-oil dependence on Iran, in percent, percent of 85000 bbl/day capacity, and metric tons. Daily figures for Iran, 1945 to 1975, from the Foreign Relations of the United States series.",
+    "description": "Oil Production, Refining & Trade During the Abadan Nationalization Crisis. It reports Oil production & trade — Iranian oil share of free world crude oil supply and Oil production & trade — Iranian oil share of free world refined products supply, in percent, percent of 85000 bbl/day capacity, and metric tons. Daily figures for Iran, 1945 to 1975, from the Foreign Relations of the United States series.",
     "year_range": [
       "1945",
       "1975"
@@ -38049,7 +38049,7 @@
     "title_fa": "معاملات تسلیحاتی آمریکا و ایران و زنجیره افزایش هزینه برنامه‌های تسلیحاتی",
     "category": "Military Expenditure",
     "category_fa": "هزینه‌های نظامی",
-    "description": "US-Iran Arms Deals & Weapons-Program Cost-Escalation Chains. It reports Military expenditure — MAAG advisors in Iran, Military expenditure — Iranian military personnel trained in the US, Military expenditure — US grant assistance to Iran, and Military expenditure — US-Iran arms purchase commitments, FY1973, in million USD and billion USD. Annual figures for Iran and Iraq, 1973 to 1980, from the Foreign Relations of the United States series.",
+    "description": "US-Iran Arms Deals & Weapons-Program Cost-Escalation Chains. It reports Military expenditure — MAAG advisors in Iran, Military expenditure — Iranian military personnel trained in the US, and Military expenditure — US grant assistance to Iran, in million USD and billion USD. Annual figures for Iran and Iraq, 1973 to 1980, from the Foreign Relations of the United States series.",
     "year_range": [
       "1973",
       "1980"
@@ -38145,7 +38145,7 @@
     "title_fa": "اهداف تولید ناخالص ملی و درآمد سرانه ایران برای سال 1983 در برابر نرخ رشد OECD/ژاپن",
     "category": "Macro / National Accounts",
     "category_fa": "کلان / حساب‌های ملی",
-    "description": "Iran's 1983 GNP & Per-Capita Income Targets vs. OECD/Japan Growth Rates. It reports Macro / National Accounts — OECD average economic growth rate forecast, 1974, Macro / National Accounts — Japan's average growth rate over the prior decade, Macro / National Accounts — Iran's per-capita income base, cited by Amouzegar, and Macro / National Accounts — Iran's targeted GNP by 1983, in percent, US dollars, and billion USD. Annual figures for Iran and Iraq, 1973 to 1983, from the Foreign Relations of the United States series.",
+    "description": "Iran's 1983 GNP & Per-Capita Income Targets vs. OECD/Japan Growth Rates. It reports Macro / National Accounts — OECD average economic growth rate forecast, 1974, Macro / National Accounts — Japan's average growth rate over the prior decade, and Macro / National Accounts — Iran's targeted GNP by 1983, in percent, US dollars, and billion USD. Annual figures for Iran and Iraq, 1973 to 1983, from the Foreign Relations of the United States series.",
     "year_range": [
       "1973",
       "1983"
@@ -38272,7 +38272,7 @@
     "title_fa": "شوک قیمت نفت 1973-74: قیمت‌های اعلامی و درآمد صادراتی اوپک (ایران/عراق/OECD)",
     "category": "Energy / Oil Production & Trade",
     "category_fa": "انرژی / تولید و تجارت نفت",
-    "description": "1973-74 Oil Price Shock: Posted Prices & OPEC Export Earnings (Iran/Iraq/OECD). It reports Oil production & trade — Consortium's 1954 operating concession extension under 1972 agreement, Oil production & trade — NIOC direct-marketed oil, planned increase, Oil production & trade — Saudi Arabia oil production cutback, and Oil production & trade — Iran oil production, present level, in percent and million barrels/day. Annual figures for Iran and Iraq, 1970 to 1982, from the Foreign Relations of the United States series.",
+    "description": "1973-74 Oil Price Shock: Posted Prices & OPEC Export Earnings (Iran/Iraq/OECD). It reports Oil production & trade — Consortium's 1954 operating concession extension under 1972 agreement, Oil production & trade — Saudi Arabia oil production cutback, and Oil production & trade — Iran oil production, present level, in percent and million barrels/day. Annual figures for Iran and Iraq, 1970 to 1982, from the Foreign Relations of the United States series.",
     "year_range": [
       "1970",
       "1982"
@@ -38336,7 +38336,7 @@
     "title_fa": "اهداف حجم تجارت ایران، استنادات رشد و مقایسه تاریخی 1930-1976",
     "category": "Trade",
     "category_fa": "تجارت",
-    "description": "Iran Trade-Volume Targets, Growth Citations & 1930-1976 Historical Comparison. It reports Trade — Total Iranian imports, expected rise, Trade — Iran's targeted annual trade volume by 1983, Trade — Iran imports, this year vs last year, and Trade — Target total US-Iran trade, excluding oil and military goods, in percent, billion USD, US dollars, and million tons. Annual figures for Iran and Iraq, 1972 to 1983, from the Foreign Relations of the United States series.",
+    "description": "Iran Trade-Volume Targets, Growth Citations & 1930-1976 Historical Comparison. It reports Trade — Total Iranian imports, expected rise, Trade — Iran's targeted annual trade volume by 1983, and Trade — Iran imports, this year vs last year, in percent, billion USD, US dollars, and million tons. Annual figures for Iran and Iraq, 1972 to 1983, from the Foreign Relations of the United States series.",
     "year_range": [
       "1972",
       "1983"
@@ -38368,7 +38368,7 @@
     "title_fa": "شوک قیمت نفت 1974: تأثیر بر هزینه واردات اقتصادهای غربی",
     "category": "Balance of Payments (Payments)",
     "category_fa": "تراز پرداخت‌ها (پرداخت‌ها)",
-    "description": "1974 Oil Price Shock: Import-Cost Impact on Western Economies. It reports Balance of Payments — Projected additional US oil import cost, 1974, Balance of Payments — Projected additional Western Europe oil import cost, 1974, Balance of Payments — Projected additional Japan oil import cost, 1974, and Balance of Payments — Projected additional developing-country oil import cost, 1974, in billion USD. Annual figures for Iran, 1974 to 1975, from the Foreign Relations of the United States series.",
+    "description": "1974 Oil Price Shock: Import-Cost Impact on Western Economies. It reports Balance of Payments — Projected additional US oil import cost, 1974, Balance of Payments — Projected additional Western Europe oil import cost, 1974, and Balance of Payments — Projected additional Japan oil import cost, 1974, in billion USD. Annual figures for Iran, 1974 to 1975, from the Foreign Relations of the United States series.",
     "year_range": [
       "1974",
       "1975"
@@ -38457,7 +38457,7 @@
     "title_fa": "نرخ سود سپرده بانکی بخش خصوصی BADLAR در آرژانتین، روزانه",
     "category": "Comparator: Argentina FX & Rates",
     "category_fa": "مقایسه‌ای: ارز و نرخ‌های آرژانتین",
-    "description": "Argentina BADLAR Private-Bank Deposit Rate, Daily. It reports tasa_interes_badlar_bancos_privados, in BADLAR private-bank deposit interest rate, percent. Daily figures for Argentina, 1999 to 2026, from the Central Bank of Argentina.",
+    "description": "Argentina BADLAR Private-Bank Deposit Rate, Daily, in BADLAR private-bank deposit interest rate, percent. Daily figures for Argentina, 1999 to 2026, from the Central Bank of Argentina.",
     "year_range": [
       "1999",
       "2026"
@@ -38487,7 +38487,7 @@
     "title_fa": "نرخ ارز خرده‌فروشی پزو/دلار آرژانتین (BCRA)، روزانه (2010-2026)",
     "category": "Comparator: Argentina FX & Rates",
     "category_fa": "مقایسه‌ای: ارز و نرخ‌های آرژانتین",
-    "description": "Argentina (BCRA) Retail ARS/USD Exchange Rate, Daily (2010-2026). It reports tipo_cambio_minorista, in ARS_per_USD retail exchange rate. Daily figures for Argentina, 2010 to 2026, from the Central Bank of Argentina.",
+    "description": "Argentina (BCRA) Retail ARS/USD Exchange Rate, Daily (2010-2026), in ARS_per_USD retail exchange rate. Daily figures for Argentina, 2010 to 2026, from the Central Bank of Argentina.",
     "year_range": [
       "2010",
       "2026"
@@ -38517,7 +38517,7 @@
     "title_fa": "نرخ ارز مرجع عمده‌فروشی پزو/دلار آرژانتین (BCRA)، روزانه (2010-2026)",
     "category": "Comparator: Argentina FX & Rates",
     "category_fa": "مقایسه‌ای: ارز و نرخ‌های آرژانتین",
-    "description": "Argentina (BCRA) Wholesale Reference ARS/USD Exchange Rate, Daily (2010-2026). It reports tipo_cambio_mayorista_referencia, in ARS_per_USD wholesale reference exchange rate. Daily figures for Argentina, 2002 to 2026, from the Central Bank of Argentina.",
+    "description": "Argentina (BCRA) Wholesale Reference ARS/USD Exchange Rate, Daily (2010-2026), in ARS_per_USD wholesale reference exchange rate. Daily figures for Argentina, 2002 to 2026, from the Central Bank of Argentina.",
     "year_range": [
       "2002",
       "2026"
@@ -38547,7 +38547,7 @@
     "title_fa": "ذخایر بین‌المللی آرژانتین، میلیون دلار، روزانه (1996-2026)",
     "category": "Comparator: Argentina FX & Rates",
     "category_fa": "مقایسه‌ای: ارز و نرخ‌های آرژانتین",
-    "description": "Argentina International Reserves, Millions USD, Daily (1996-2026). It reports reservas_internacionales. Daily figures for Argentina, 1996 to 2026, from the Central Bank of Argentina.",
+    "description": "Argentina International Reserves, Millions USD, Daily (1996-2026). Daily figures for Argentina, 1996 to 2026, from the Central Bank of Argentina.",
     "year_range": [
       "1996",
       "2026"
@@ -38577,7 +38577,7 @@
     "title_fa": "نرخ سیاست پولی آرژانتین، روزانه",
     "category": "Comparator: Argentina FX & Rates",
     "category_fa": "مقایسه‌ای: ارز و نرخ‌های آرژانتین",
-    "description": "Argentina Monetary Policy Rate, Daily. It reports tasa_interes_politica_monetaria, in Monetary policy interest rate, percent. Daily figures for Argentina, 2015 to 2025, from the Central Bank of Argentina.",
+    "description": "Argentina Monetary Policy Rate, Daily, in Monetary policy interest rate, percent. Daily figures for Argentina, 2015 to 2025, from the Central Bank of Argentina.",
     "year_range": [
       "2015",
       "2025"
@@ -38607,7 +38607,7 @@
     "title_fa": "نرخ ارز رسمی ونزوئلا در برابر بازار سیاه، نقاط عطف کاهش ارزش پول (2003-2020)",
     "category": "Comparator: Venezuela FX",
     "category_fa": "مقایسه‌ای: ارز ونزوئلا",
-    "description": "Venezuela Official vs. Black-Market FX Rate, Devaluation Milestones (2003-2020). It reports official_fixed — rate_low, official_fixed — rate_high, black_market — rate_low, and black_market — rate_high. Daily figures for Venezuela, 2003 to 2020, from the cited source.",
+    "description": "Venezuela Official vs. Black-Market FX Rate, Devaluation Milestones (2003-2020). Daily figures for Venezuela, 2003 to 2020, from the cited source.",
     "year_range": [
       "2003",
       "2020"
@@ -38894,7 +38894,7 @@
     "title_fa": "ارزیابی طرح توسعه منطقه قزوین در برابر نتایج واقعی حسابرسی‌شده",
     "category": "Infrastructure (Dams & Water)",
     "category_fa": "زیرساخت (سدها و آب)",
-    "description": "Ghazvin (Qazvin) Area Development Project, Appraisal vs. Audited Actual Outcomes. It reports cost_estimate — Civil works — local_currency_usd_million, cost_estimate — Civil works — foreign_exchange_usd_million, cost_estimate — Civil works — total_usd_million, and cost_estimate — Agricultural development, equipment and supplies — local_currency_usd_million, in million USD. Annual figures for Iran, 1967 to 1978, from Pahlavi-era statistical publications.",
+    "description": "Ghazvin (Qazvin) Area Development Project, Appraisal vs. Audited Actual Outcomes, in million USD. Annual figures for Iran, 1967 to 1978, from Pahlavi-era statistical publications.",
     "year_range": [
       "1967",
       "1978"
@@ -39058,7 +39058,7 @@
     "title_fa": "تأسیس ایران‌ایر، اندازه ناوگان، نیروی کار و سوانح عمده (1952-1988)",
     "category": "Infrastructure (Transport)",
     "category_fa": "زیرساخت (حمل‌ونقل)",
-    "description": "Iran Air Founding, Fleet Size, Workforce & Major Accidents (1952-1988). It reports iran_air_startup_capital and iran_air_workforce, in current US$ (computed) and constant 2015 US$ (computed). Annual figures for Iran, 1952 to 1988, from the cited source.",
+    "description": "Iran Air Founding, Fleet Size, Workforce & Major Accidents (1952-1988), in current US$ (computed) and constant 2015 US$ (computed). Annual figures for Iran, 1952 to 1988, from the cited source.",
     "year_range": [
       "1952",
       "1988"
@@ -39222,7 +39222,7 @@
     "title_fa": "جمعیت به تفکیک وضعیت فعالیت/اشتغال، سرشماری 1996",
     "category": "Labor & Employment",
     "category_fa": "نیروی کار و اشتغال",
-    "description": "Population by Activity/Employment Status, 1996 Census. It reports Total — pct_non_resident_female, Total — pct_non_resident_male, Total — pct_rural_female, and Total — pct_rural_male, in percent. Annual figures for Iran, 1996, from the Statistical Centre of Iran.",
+    "description": "Population by Activity/Employment Status, 1996 Census, in percent. Annual figures for Iran, 1996, from the Statistical Centre of Iran.",
     "year_range": [
       "1996",
       "1996"
@@ -39252,7 +39252,7 @@
     "title_fa": "واحدهای تقسیمات کشوری به تفکیک استان، سرشماری 1996",
     "category": "Demographics & Population",
     "category_fa": "جمعیت‌شناسی و جمعیت",
-    "description": "Administrative Units by Province, 1996 Census. It reports Total country — num_shahrestan, Total country — num_bakhsh, Total country — num_shahr, and Total country — num_dehestan. Annual figures for Iran, 1996, from the Statistical Centre of Iran.",
+    "description": "Administrative Units by Province, 1996 Census. Annual figures for Iran, 1996, from the Statistical Centre of Iran.",
     "year_range": [
       "1996",
       "1996"
@@ -39282,7 +39282,7 @@
     "title_fa": "نرخ باسوادی به تفکیک گروه سنی، جنس و شهری/روستایی/غیرمقیم، سرشماری 1996",
     "category": "Education",
     "category_fa": "آموزش",
-    "description": "Literacy Rate by Age Group x Sex x Urban/Rural/Non-Resident, 1996 Census. It reports Population 6+ years — non_resident — literacy_rate_pct_female, Population 6+ years — non_resident — literacy_rate_pct_male, Population 6+ years — rural — literacy_rate_pct_female, and Population 6+ years — rural — literacy_rate_pct_male, in percent. Annual figures for Iran, 1996, from the Statistical Centre of Iran.",
+    "description": "Literacy Rate by Age Group x Sex x Urban/Rural/Non-Resident, 1996 Census, in percent. Annual figures for Iran, 1996, from the Statistical Centre of Iran.",
     "year_range": [
       "1996",
       "1996"
@@ -39312,7 +39312,7 @@
     "title_fa": "جمعیت به تفکیک 8 گروه سنی عمده به‌همراه نسبت جنسی، سرشماری 1996",
     "category": "Demographics & Population",
     "category_fa": "جمعیت‌شناسی و جمعیت",
-    "description": "Population by 8 Broad Age Groups incl. Sex Ratio, 1996 Census. It reports Total — population, Total — pct_of_total, Total — male, and Total — female, in percent and males per 100 females. Annual figures for Iran, 1996, from the Statistical Centre of Iran.",
+    "description": "Population by 8 Broad Age Groups incl. Sex Ratio, 1996 Census. It reports Total — population, Total — male, and Total — female, in percent and males per 100 females. Annual figures for Iran, 1996, from the Statistical Centre of Iran.",
     "year_range": [
       "1996",
       "1996"
@@ -39342,7 +39342,7 @@
     "title_fa": "جمعیت به تفکیک جنس و وضعیت اقامت شهری/روستایی/غیرمقیم، سرشماری 1996",
     "category": "Demographics & Population",
     "category_fa": "جمعیت‌شناسی و جمعیت",
-    "description": "Population by Sex and Urban/Rural-Resident/Non-Resident Status, 1996 Census. It reports Both, Total population, Both, Urban resident, Both, Rural resident, and Both, Non-resident. Annual figures for Iran, 1996, from the Statistical Centre of Iran.",
+    "description": "Population by Sex and Urban/Rural-Resident/Non-Resident Status, 1996 Census. It reports Both, Total population, Both, Urban resident, and Both, Rural resident. Annual figures for Iran, 1996, from the Statistical Centre of Iran.",
     "year_range": [
       "1996",
       "1996"
@@ -39372,7 +39372,7 @@
     "title_fa": "ثبت‌نام تحصیلی (درصد در حال تحصیل) به تفکیک گروه سنی، سرشماری 1996",
     "category": "Education",
     "category_fa": "آموزش",
-    "description": "School Enrollment (% in Education) by Age Group, 1996 Census. It reports Population 6-24 years — non_resident — in_education_pct_female, Population 6-24 years — non_resident — in_education_pct_male, Population 6-24 years — rural — in_education_pct_female, and Population 6-24 years — rural — in_education_pct_male, in percent. Annual figures for Iran, 1996, from the Statistical Centre of Iran.",
+    "description": "School Enrollment (% in Education) by Age Group, 1996 Census, in percent. Annual figures for Iran, 1996, from the Statistical Centre of Iran.",
     "year_range": [
       "1996",
       "1996"
@@ -39402,7 +39402,7 @@
     "title_fa": "باروری، تنظیم خانواده و توزیع وسایل پیشگیری از بارداری (1956-1991)",
     "category": "Health",
     "category_fa": "سلامت",
-    "description": "Fertility, Family Planning & Contraceptive Distribution (1956-1991). It reports Fertility rate, Average number of children born per woman, and Private-sector sales of birth-control pill sets, in children per woman, percent, and million people/year. Annual figures for Iran, 1971 to 1991, from the cited source.",
+    "description": "Fertility, Family Planning & Contraceptive Distribution (1956-1991). It reports Fertility rate and Average number of children born per woman, in children per woman, percent, and million people/year. Annual figures for Iran, 1971 to 1991, from the cited source.",
     "year_range": [
       "1971",
       "1991"
@@ -39984,7 +39984,7 @@
     "title_fa": "مشارکت‌های خارجی مجوزدهی/مونتاژ خودرو پیش از 1979",
     "category": "Foreign Concessions & Industrial Licensing",
     "category_fa": "امتیازات خارجی و صدور مجوز صنعتی",
-    "description": "Pre-1979 Automotive Foreign Licensing/Assembly Joint Ventures. It reports Jeep Iran Trading Company, Iran National / Peykan-Rootes licence, Iran National / Mercedes-Benz bus-truck licence, and Khawar Industrial Group. Monthly figures for Iran, 1956 to 1972, from the cited source.",
+    "description": "Pre-1979 Automotive Foreign Licensing/Assembly Joint Ventures. It reports Jeep Iran Trading Company and Khawar Industrial Group. Monthly figures for Iran, 1956 to 1972, from the cited source.",
     "year_range": [
       "1956",
       "1972"
@@ -40238,7 +40238,7 @@
     "title_fa": "نرخ طلاق و قیمت واقعی سکه طلا: آمار توصیفی (1980-2014)",
     "category": "Social Statistics (Marriage & Vital Registration)",
     "category_fa": "آمار اجتماعی (ازدواج و ثبت احوال)",
-    "description": "Divorce Rate & Real Gold-Coin Price: Descriptive Statistics (1980-2014). It reports divorce_rate_mean, divorce_rate_max, divorce_rate_min, and real_gold_coin_price_mean, in per_1000_population. Annual figures for Iran, from the cited source.",
+    "description": "Divorce Rate & Real Gold-Coin Price: Descriptive Statistics (1980-2014), in per_1000_population. Annual figures for Iran, from the cited source.",
     "year_range": null,
     "countries": [
       "IRN"
@@ -40677,7 +40677,7 @@
     "title_fa": "نوسان نرخ ارز ریال/دلار در بازار موازی: آمار توصیفی (1978-1990)",
     "category": "Exchange Rates (Parallel/Black Market)",
     "category_fa": "نرخ ارز (بازار موازی/آزاد)",
-    "description": "Parallel-Market Rial/Dollar FX Rate Volatility: Descriptive Statistics (1978-1990). It reports rial_dollar_parallel_market_rate_of_change — maximum_monthly_increase, rial_dollar_parallel_market_rate_of_change — maximum_monthly_decrease, rial_dollar_parallel_market_rate_of_change — mean, and rial_dollar_parallel_market_rate_of_change — standard_deviation, in percent. Annual figures for Iran, from the cited source.",
+    "description": "Parallel-Market Rial/Dollar FX Rate Volatility: Descriptive Statistics (1978-1990), in percent. Annual figures for Iran, from the cited source.",
     "year_range": null,
     "countries": [
       "IRN"
@@ -41101,7 +41101,7 @@
     "title_fa": "روند الحاق ایران به WTO/GATT: پس از سه دهه همچنان ناتمام (1995-2026)",
     "category": "Trade Institutions & Policy History",
     "category_fa": "نهادهای تجاری و تاریخچه سیاست‌گذاری",
-    "description": "WTO/GATT Accession Timeline for Iran: Still Incomplete After 3 Decades (1995-2026). It reports Iran's first WTO-era approach, Iran formally applies for WTO membership, Application blocked / not considered, and Application repeatedly raised and blocked. Daily figures for Iran, 1995 to 2026, from the cited source.",
+    "description": "WTO/GATT Accession Timeline for Iran: Still Incomplete After 3 Decades (1995-2026). It reports Iran formally applies for WTO membership, Application blocked / not considered, and Application repeatedly raised and blocked. Daily figures for Iran, 1995 to 2026, from the cited source.",
     "year_range": [
       "1995",
       "2026"
@@ -41611,7 +41611,7 @@
     "title_fa": "حواله‌های ارسالی و جمعیت ایرانیان مقیم خارج به تفکیک کشور میزبان (2000-2023)",
     "category": "Migration",
     "category_fa": "مهاجرت",
-    "description": "Remittances & Iranian Diaspora Stock by Host Country (2000-2023). It reports WB_KNOMAD_MRI_aggregate_remittance_inflows — World, WB_KNOMAD_MRO_aggregate_remittance_outflows — World, WB_KNOMAD_BRE_bilateral_outflow_from_Iran — Iraq, and WB_KNOMAD_BRE_bilateral_outflow_from_Iran — Pakistan, in millions_current_USD. Annual figures for Iran, 2000 to 2023, from the World Bank.",
+    "description": "Remittances & Iranian Diaspora Stock by Host Country (2000-2023), in millions_current_USD. Annual figures for Iran, 2000 to 2023, from the World Bank.",
     "year_range": [
       "2000",
       "2023"
@@ -41763,7 +41763,7 @@
     "title_fa": "نقدینگی و پایه پولی",
     "category": "Government Finance",
     "category_fa": null,
-    "description": "Money Supply and Monetary Base. It reports Liquidity, Liquidity, real 2015 US$, and Monetary base, real 2015 US$, in billion rials and million US$. Annual figures for Iran, 2001 to 2023, from the Central Bank of Iran.",
+    "description": "Money Supply and Monetary Base. It reports Liquidity, Liquidity, billion 2015 US$, and Monetary base, billion 2015 US$, in billion rials, billion US$, percent, and GDP rials per rial of M2. Annual figures for Iran, 2001 to 2023, from the Central Bank of Iran.",
     "year_range": [
       "2001",
       "2023"
@@ -41786,7 +41786,7 @@
     "status": "new",
     "merged_into": null,
     "materialized": true,
-    "description_fa": "نقدینگی و پایه پولی. ارقام سالانه برای ایران، از 2001 تا 2023، به billion rials و million US$، بانک مرکزی ایران."
+    "description_fa": "نقدینگی و پایه پولی. ارقام سالانه برای ایران، از 2001 تا 2023، به billion rials، billion US$، درصد و GDP rials per rial of M2، بانک مرکزی ایران."
   },
   {
     "chart_id": "iran_new_mineral_reserves_valuation_2014_2021",
@@ -41794,7 +41794,7 @@
     "title_fa": "ارزش‌گذاری ذخایر معدنی تازه‌کشف‌شده به تفکیک کالا (IMIDRO)",
     "category": "Mining & Minerals Production",
     "category_fa": "تولید معدن و مواد معدنی",
-    "description": "Newly Discovered Mineral Reserves, Valuation by Commodity. It reports Gold — new_reserves_quantity, Gold — unit_price_usd, Gold — price_percentage, and Gold — total_value_usd, in US dollars, percent, and million tons. Annual figures for Iran, from the cited source.",
+    "description": "Newly Discovered Mineral Reserves, Valuation by Commodity, in US dollars, percent, and million tons. Annual figures for Iran, from the cited source.",
     "year_range": null,
     "countries": [
       "IRN"
@@ -42067,7 +42067,7 @@
     "title_fa": "بنادر جنوبی ایران: عوارض بندری کشتی به ازای هر تن ظرفیت ناخالص (تجاری در برابر نفتکش)",
     "category": "Infrastructure & Technology",
     "category_fa": "زیرساخت و فناوری",
-    "description": "Iran Southern Ports: Ship Port Dues per Gross Tonnage (Commercial vs. Tanker). It reports Entrance dues — commercial_non_tanker, Loading_discharge_dues_at_berth — commercial_non_tanker, Light dues — commercial_non_tanker, and Ship_clearance_group_charges_foreign_entry — commercial_non_tanker, in USD_cents_per_GT, USD_cents_per_ton, and USD_cents_per_GT_per_hour. Annual figures for Iran, 2024, from the cited source.",
+    "description": "Iran Southern Ports: Ship Port Dues per Gross Tonnage (Commercial vs. Tanker), in USD_cents_per_GT, USD_cents_per_ton, and USD_cents_per_GT_per_hour. Annual figures for Iran, 2024, from the cited source.",
     "year_range": [
       "2024",
       "2024"
@@ -42097,7 +42097,7 @@
     "title_fa": "بنادر جنوبی ایران: هزینه جابه‌جایی پایانه (THC) به ازای هر کانتینر",
     "category": "Infrastructure & Technology",
     "category_fa": "زیرساخت و فناوری",
-    "description": "Iran Southern Ports: Terminal Handling Charge (THC) per Container. It reports 20ft — export_import_returned_transfer, 40ft — export_import_returned_transfer, 20ft — empty_incoming_outgoing, and 40ft — empty_incoming_outgoing, in US dollars. Annual figures for Iran, 2024, from the cited source.",
+    "description": "Iran Southern Ports: Terminal Handling Charge (THC) per Container, in US dollars. Annual figures for Iran, 2024, from the cited source.",
     "year_range": [
       "2024",
       "2024"
@@ -42634,7 +42634,7 @@
     "title_fa": "کنترل آب مخازن و پیش‌بینی تأمین آب شرب به تفکیک منطقه (برنامه چهارم/پنجم)",
     "category": "Infrastructure (Dams & Water)",
     "category_fa": "زیرساخت (سدها و آب)",
-    "description": "Reservoir Water Control & Public Water Supply Forecast, by Regional Zone (4th/5th Plan). It reports Total — water_controlled_end_4th_plan_Mm3, Total — water_controlled_during_5th_plan_Mm3, Total — water_controlled_end_5th_plan_Mm3, and Total — public_supply_end_4th_plan_cities_industries_Mm3, in million m3. Annual figures for Iran, from Pahlavi-era statistical publications.",
+    "description": "Reservoir Water Control & Public Water Supply Forecast, by Regional Zone (4th/5th Plan), in million m3. Annual figures for Iran, from Pahlavi-era statistical publications.",
     "year_range": null,
     "countries": [
       "IRN"
@@ -42826,7 +42826,7 @@
     "title_fa": "بودجه کل کشور: تفکیک منابع و مصارف (SH1385-1400)",
     "category": "Government Finance",
     "category_fa": "مالیه دولت",
-    "description": "Total Country Budget: Resources & Uses Breakdown (SH1385-1400). It reports Total budget resources, Government general budget resources, Government special resources, and Resources of public corporations, banks and government-affiliated for-profit institutions, in billion rials. Annual figures for Iran, 2006 to 2021, from the Statistical Centre of Iran.",
+    "description": "Total Country Budget: Resources & Uses Breakdown (SH1385-1400). It reports Total budget resources, Government general budget resources, and Government special resources, in billion rials. Annual figures for Iran, 2006 to 2021, from the Statistical Centre of Iran.",
     "year_range": [
       "2006",
       "2021"
@@ -42970,7 +42970,7 @@
     "title_fa": "مالکیت دستگاه رادیو و تأسیس تلویزیون/دامنه مخاطبان آن (1940-1989)",
     "category": "Infrastructure & Technology",
     "category_fa": "زیرساخت و فناوری",
-    "description": "Radio Set Ownership & Television Founding/Audience Reach (1940-1989). It reports radio — radio_sets_total, radio — radio_ownership_urban, radio — radio_ownership_rural, and radio — radio_stations_broadcasting_programs_1_2, in percent. Annual figures for Iran, 1940 to 1989, from the cited source.",
+    "description": "Radio Set Ownership & Television Founding/Audience Reach (1940-1989), in percent. Annual figures for Iran, 1940 to 1989, from the cited source.",
     "year_range": [
       "1940",
       "1989"
@@ -43060,7 +43060,7 @@
     "title_fa": "ظرفیت، اشتغال و تولید پنبه در بخش نساجی",
     "category": "Industry / Textiles",
     "category_fa": "صنعت / نساجی",
-    "description": "Textile Sector Capacity, Employment & Cotton Production. It reports Number of textile factories, Large-scale mills established, Cotton-ginning factories, and Modern textile factory employment, in mills (cumulative, minimum). Annual figures for Iran, 1931 to 2002, from the cited source.",
+    "description": "Textile Sector Capacity, Employment & Cotton Production. It reports Number of textile factories and Modern textile factory employment, in mills (cumulative, minimum). Annual figures for Iran, 1931 to 2002, from the cited source.",
     "year_range": [
       "1931",
       "2002"
@@ -43386,7 +43386,7 @@
     "title_fa": "رتبه و امتیاز شاخص عملکرد رقابتی صنعتی (CIP) یونیدو، ایران در برابر اقتصادهای منطقه",
     "category": "Industry / Value Added by Sector",
     "category_fa": "صنعت / ارزش افزوده بخشی",
-    "description": "UNIDO Competitive Industrial Performance (CIP) Rank & Score, Iran vs. Regional Economies. It reports CIP cip_rank and CIP cip_score. Annual figures for ARE, BHR, EGY, Iran, ISR, KAZ, KWT, OMN, QAT, Saudi Arabia, and Türkiye, 2010 to 2014, from the cited source.",
+    "description": "UNIDO Competitive Industrial Performance (CIP) Rank & Score, Iran vs. Regional Economies. Annual figures for ARE, BHR, EGY, Iran, ISR, KAZ, KWT, OMN, QAT, Saudi Arabia, and Türkiye, 2010 to 2014, from the cited source.",
     "year_range": [
       "2010",
       "2014"
@@ -43552,7 +43552,7 @@
     "title_fa": "ارقام کل قانون بودجه سالانه",
     "category": "Government Finance",
     "category_fa": null,
-    "description": "Annual Budget Law Totals. It reports Revenue / resources, Expenditure / uses, Revenue, real 2015 US$, and Expenditure, real 2015 US$. Annual figures for Iran, 1992 to 2022, from the cited source.",
+    "description": "Annual Budget Law Totals. It reports Budget law, resources = uses, not an outturn and Budget law in 2015 US dollars, resources = uses, not an outturn, in percent. Annual figures for Iran, 1992 to 2022, from the cited source.",
     "year_range": [
       "1992",
       "2022"
@@ -43575,7 +43575,7 @@
     "status": "new",
     "merged_into": null,
     "materialized": true,
-    "description_fa": "ارقام کل قانون بودجه سالانه. ارقام سالانه برای ایران، از 1992 تا 2022، منبع ذکرشده در بخش استنادها."
+    "description_fa": "ارقام کل قانون بودجه سالانه. ارقام سالانه برای ایران، از 1992 تا 2022، به درصد، منبع ذکرشده در بخش استنادها."
   },
   {
     "chart_id": "iranplanbudgetorg__five_year_plan_gdp_growth_targets",
@@ -43583,7 +43583,7 @@
     "title_fa": "اهداف اصلی رشد تولید ناخالص داخلی در برنامه‌های توسعه پنج‌ساله (برنامه‌های دوم، ششم و هفتم)",
     "category": "Government Finance",
     "category_fa": "مالیه دولت",
-    "description": "Five-Year Development Plan Headline GDP Growth Targets (Plans 2, 6, 7). It reports Plan 2 — GDP growth rate — avg_annual_growth_pct, Plan 2 — GDP per capita, target at program end — final_value, Plan 6 — GDP growth rate — avg_annual_growth_pct, and Plan 6 — GDP — base_value, in % avg annual, rials/person, constant 1361 prices, thousand billion rials, and million rials/person. Annual figures for Iran, from the cited source.",
+    "description": "Five-Year Development Plan Headline GDP Growth Targets (Plans 2, 6, 7), in % avg annual, rials/person, constant 1361 prices, thousand billion rials, and million rials/person. Annual figures for Iran, from the cited source.",
     "year_range": null,
     "countries": [
       "IRN"
@@ -43610,7 +43610,7 @@
     "title_fa": "سقف سرمایه‌گذاری و اعتبارات در برنامه‌های توسعه پنج‌ساله به تفکیک سال (برنامه‌های اول و دوم)",
     "category": "Government Finance",
     "category_fa": "مالیه دولت",
-    "description": "Five-Year Development Plan Investment & Credit Ceilings by Year (Plans 1-2). It reports Plan 1 — Fixed capital-investment credits from general revenue — final_value, Plan 1 — Fixed capital-investment credits from state companies'/profit-institutions' internal resources — final_value, Plan 1 — Current credits from general revenue — final_value, and Plan 1 — Annual bank-facility ceiling, FY1368 — final_value, in billion rials, % avg annual, and thousand billion rials. Annual figures for Iran, from the cited source.",
+    "description": "Five-Year Development Plan Investment & Credit Ceilings by Year (Plans 1-2), in billion rials, % avg annual, and thousand billion rials. Annual figures for Iran, from the cited source.",
     "year_range": null,
     "countries": [
       "IRN"
@@ -43637,7 +43637,7 @@
     "title_fa": "اهداف رشد ارزش‌افزوده بخشی و اشتغال در برنامه‌های توسعه پنج‌ساله (برنامه‌های ششم و هفتم)",
     "category": "Industry / Value Added by Sector",
     "category_fa": "صنعت / ارزش افزوده بخشی",
-    "description": "Five-Year Development Plan Sectoral Value-Added & Employment Growth Targets (Plans 6-7). It reports Plan 6 — Agriculture value-added growth — avg_annual_growth_pct, Plan 6 — Oil value-added growth — avg_annual_growth_pct, Plan 6 — Mining value-added growth — avg_annual_growth_pct, and Plan 6 — Industry value-added growth — avg_annual_growth_pct, in % avg annual. Annual figures for Iran, from the cited source.",
+    "description": "Five-Year Development Plan Sectoral Value-Added & Employment Growth Targets (Plans 6-7), in % avg annual. Annual figures for Iran, from the cited source.",
     "year_range": null,
     "countries": [
       "IRN"
@@ -43664,7 +43664,7 @@
     "title_fa": "قانون سقف تخصیص ارز در اقتصاد جنگی (سال مالی 1364)",
     "category": "Government Finance",
     "category_fa": "مالیه دولت",
-    "description": "War-Economy Foreign-Exchange Allocation Ceiling Law (FY1364). It reports Maximum foreign-currency allocation ceiling for the fiscal year, in US dollars. Annual figures for Iran, 1364, from the cited source.",
+    "description": "War-Economy Foreign-Exchange Allocation Ceiling Law (FY1364), in US dollars. Annual figures for Iran, 1364, from the cited source.",
     "year_range": [
       "1364",
       "1364"
@@ -43694,7 +43694,7 @@
     "title_fa": "متمم‌های بودجه در میانه سال (سال‌های مالی 1357، 1358 و 1369)",
     "category": "Government Finance",
     "category_fa": "مالیه دولت",
-    "description": "Mid-Year Supplementary Budget Additions (FY1357, 1358, 1369). It reports Salary/pension reform payments, Other necessary expenses, Foreign loan repayments due in-year, and Utility-price compensation + Supreme Labour Council wage increase. Annual figures for Iran, 1357 to 1369, from the cited source.",
+    "description": "Mid-Year Supplementary Budget Additions (FY1357, 1358, 1369). It reports Salary/pension reform payments and Other necessary expenses. Annual figures for Iran, 1357 to 1369, from the cited source.",
     "year_range": [
       "1357",
       "1369"
@@ -44057,7 +44057,7 @@
     "title_fa": "استنادات کلان اقتصادی / حساب‌های ملی",
     "category": "Macro / National Accounts",
     "category_fa": "کلان / حساب‌های ملی",
-    "description": "Macro / National Accounts Citations. It reports Macro / National Accounts — Real GNP average annual growth rate, Macro / National Accounts — Figure 1/2 GNP-growth index charts -- SKIPPED, Macro / National Accounts — Agriculture share of national output, and Macro / National Accounts — Petroleum share of GNP, in percent, percent of GNP, and percent (about). Monthly figures for Iran, 1960 to 1972, from the US Central Intelligence Agency.",
+    "description": "Macro / National Accounts Citations. It reports Macro / National Accounts — Real GNP average annual growth rate, Macro / National Accounts — Agriculture share of national output, and Macro / National Accounts — Petroleum share of GNP, in percent, percent of GNP, and percent (about). Monthly figures for Iran, 1960 to 1972, from the US Central Intelligence Agency.",
     "year_range": [
       "1960",
       "1972"
@@ -44257,7 +44257,7 @@
     "title_fa": "تولید نفت، محتوای انرژی",
     "category": "Energy",
     "category_fa": "انرژی",
-    "description": "Oil production measured as energy content, in terawatt-hours. This is not a crude-oil series in barrels. Annual figures, from Our World in Data.",
+    "description": "Oil production, energy content. Annual figures for Argentina, Spain, Iran, Iraq, Italy, Korea, Russia, Saudi Arabia, Türkiye, the United States, and Venezuela, 1900 to 2024, from the World Inequality Database.",
     "year_range": [
       "1900",
       "2024"
@@ -44289,7 +44289,7 @@
     "status": "new",
     "merged_into": null,
     "materialized": true,
-    "description_fa": "تولید نفت به محتوای انرژی، تراوات‌ساعت. این سری نفت خام به بشکه نیست. ارقام سالانه، دنیای ما در داده."
+    "description_fa": "تولید نفت، محتوای انرژی. ارقام سالانه برای آرژانتین، اسپانیا، ایران، عراق، ایتالیا، کره، روسیه، عربستان سعودی، ترکیه، ایالات متحده و ونزوئلا، از 1900 تا 2024، پایگاه نابرابری جهان."
   },
   {
     "chart_id": "pahlavi__aioc_profits_taxes_royalties_1910_51",
@@ -46073,7 +46073,7 @@
     "title_fa": "اشتغال در صنعت نفت به تفکیک ملیت، 1939-1960",
     "category": "Labor & Employment",
     "category_fa": "نیروی کار و اشتغال",
-    "description": "Oil Industry Employment by Nationality, 1939-1960. It reports Oil Industry Employment by Nationality, Iranian, Oil Industry Employment by Nationality, Non-Iranian, Oil Industry Employment by Nationality, Total, and Oil Industry Employment by Nationality, Not Specified, in count (persons employed). Annual figures for Iran, 1939 to 1960, from Pahlavi-era statistical publications.",
+    "description": "Oil Industry Employment by Nationality, 1939-1960. It reports Oil Industry Employment by Nationality, Iranian, Oil Industry Employment by Nationality, Total, and Oil Industry Employment by Nationality, Not Specified, in count (persons employed). Annual figures for Iran, 1939 to 1960, from Pahlavi-era statistical publications.",
     "year_range": [
       "1939",
       "1960"
@@ -46104,7 +46104,7 @@
     "title_fa": "کارکنان صنعت نفت به تفکیک شرکت و رده شغلی، 1955-1961",
     "category": "Labor & Employment",
     "category_fa": "نیروی کار و اشتغال",
-    "description": "Oil Industry Personnel by Company & Labor Category, 1955-1961. It reports Consortium, Labor, Consortium, Iranian staff, Consortium, Non-Iranian staff, and Consortium, Total, in count (persons employed). Annual figures for Iran, 1955 to 1961, from Pahlavi-era statistical publications.",
+    "description": "Oil Industry Personnel by Company & Labor Category, 1955-1961. It reports Consortium, Labor, Consortium, Iranian staff, and Consortium, Total, in count (persons employed). Annual figures for Iran, 1955 to 1961, from Pahlavi-era statistical publications.",
     "year_range": [
       "1955",
       "1961"
@@ -46692,7 +46692,7 @@
     "title_fa": "توزیع خانوارها بر حسب دامنه هزینه ماهانه، شهری/روستایی/کل (1971)",
     "category": "Household Consumption & Expenditure",
     "category_fa": "مصرف و هزینه خانوار",
-    "description": "Households by Monthly Expenditure Bracket, Urban/Rural/Total (1971). It reports under_2000 — total — pct_households, under_2000 — total — cumulative_pct, under_2000 — urban — pct_households, and under_2000 — urban — cumulative_pct, in percent of households and cumulative percent. Annual figures for Iran, 1971, from Pahlavi-era statistical publications.",
+    "description": "Households by Monthly Expenditure Bracket, Urban/Rural/Total (1971), in percent of households and cumulative percent. Annual figures for Iran, 1971, from Pahlavi-era statistical publications.",
     "year_range": [
       "1971",
       "1971"
@@ -46785,7 +46785,7 @@
     "title_fa": "تقاضای مواد غذایی، مقدار واقعی (1972) و سناریوهای پیش‌بینی‌شده حداقل/حداکثر (1977، 1982)، به تفکیک کالا",
     "category": "Household Consumption & Expenditure",
     "category_fa": "مصرف و هزینه خانوار",
-    "description": "Food Demand, Actual (1972) & Projected Low/High Scenarios (1977, 1982), by Commodity. It reports wheat — rural_000tons, wheat — urban_000tons, wheat — total_000tons, and meat_red — rural_000tons, in '000 tons. Annual figures for Iran, 1972 to 1982, from Pahlavi-era statistical publications.",
+    "description": "Food Demand, Actual (1972) & Projected Low/High Scenarios (1977, 1982), by Commodity, in '000 tons. Annual figures for Iran, 1972 to 1982, from Pahlavi-era statistical publications.",
     "year_range": [
       "1972",
       "1982"
@@ -47553,7 +47553,7 @@
     "title_fa": "شاخص قیمت مصرف‌کننده عربستان سعودی، سالانه و ماهانه (GASTAT)",
     "category": "Comparator: Prices & Inflation",
     "category_fa": "مقایسه‌ای: قیمت‌ها و تورم",
-    "description": "Saudi Arabia, Consumer Price Index, Annual & Monthly (GASTAT). It reports annual_average_index_by_section — General Index — index_level, annual_average_index_by_section — General Index — pct_change_vs_2024, annual_average_index_by_section — Food and beverages — index_level, and annual_average_index_by_section — Food and beverages — pct_change_vs_2024. Monthly figures for Saudi Arabia, 2024 to 2026, from the cited source.",
+    "description": "Saudi Arabia, Consumer Price Index, Annual & Monthly (GASTAT). Monthly figures for Saudi Arabia, 2024 to 2026, from the cited source.",
     "year_range": [
       "2024",
       "2026"
@@ -47796,7 +47796,7 @@
     "title_fa": "انحصار توتون و تنباکو: امتیاز رژی تنباکو، تبدیل به شرکت دخانیات و نیروی کار (1890-1995)",
     "category": "Trade Institutions & Policy History",
     "category_fa": "نهادهای تجاری و تاریخچه سیاست‌گذاری",
-    "description": "Tobacco Monopoly: Regie Concession, Dokhaniyat Conversion & Workforce (1890-1995). It reports Annual concession payment to Imperial Treasury, Immediate concession payment to Shah, Imperial Tobacco Corporation of Persia prospectus-projected annual net profit, and Cigarette tobacco excise tax rate, in percent ad valorem and percent. Annual figures for Iran, 1890 to 1995, from the cited source.",
+    "description": "Tobacco Monopoly: Regie Concession, Dokhaniyat Conversion & Workforce (1890-1995). It reports Annual concession payment to Imperial Treasury, Immediate concession payment to Shah, and Cigarette tobacco excise tax rate, in percent ad valorem and percent. Annual figures for Iran, 1890 to 1995, from the cited source.",
     "year_range": [
       "1890",
       "1995"
@@ -47856,7 +47856,7 @@
     "title_fa": "هزینه تجمعی تأمین مالی راه‌آهن سراسری ایران (1938-39)",
     "category": "Infrastructure (Transport) / Government Finance",
     "category_fa": "زیرساخت (حمل‌ونقل) / مالیه دولت",
-    "description": "Trans-Iranian Railway Cumulative Financing Cost (1938-39). It reports Cumulative Trans-Iranian Railway cost through FY1938-39, in current US$ (computed) and constant 2015 US$ (computed). Annual figures for Iran, 1939, from the cited source.",
+    "description": "Trans-Iranian Railway Cumulative Financing Cost (1938-39), in current US$ (computed) and constant 2015 US$ (computed). Annual figures for Iran, 1939, from the cited source.",
     "year_range": [
       "1939",
       "1939"
@@ -47916,7 +47916,7 @@
     "title_fa": "خط مبنای اصلاحات ارضی دهه‌های 1950 و 1960: گزارش Motheral و بازتوزیع روستایی",
     "category": "Agriculture & Rural Development",
     "category_fa": "کشاورزی و توسعه روستایی",
-    "description": "1950s-60s Land Reform Baseline: Motheral Report & Village Redistribution. It reports Land Use — Iranian population share living and working as tenant farmers under the land-tenure system, Land Use — Villages within the Shah's own landholdings ordered divided among the local population, Land Use — Villages targeted for land redistribution under the 1952 Point Four-incorporated program, and Land Use — Villages targeted for land redistribution under Motheral's proposed five-year program, in percent (up to) and institutional founding (no dollar figure printed). Annual figures for Iran, 1951 to 1963, from the cited source.",
+    "description": "1950s-60s Land Reform Baseline: Motheral Report & Village Redistribution. It reports Land Use — Villages within the Shah's own landholdings ordered divided among the local population, in percent (up to) and institutional founding (no dollar figure printed). Annual figures for Iran, 1951 to 1963, from the cited source.",
     "year_range": [
       "1951",
       "1963"
@@ -48097,7 +48097,7 @@
     "title_fa": "روسیه تزاری در برابر سایر قدرت‌های بزرگ، جمعیت (آمار رسمی دوران تزاری)",
     "category": "Demographics & Population",
     "category_fa": "جمعیت‌شناسی و جمعیت",
-    "description": "Imperial Russia vs. Other Great Powers, Population (Tsarist-era official statistics). It reports United States, Austria-Hungary, and Italy. Annual figures for BEL, BGR, CHE, DNK, Italy, JPN, NOR, ROU, Russia, and the United States, from historical statistical yearbooks.",
+    "description": "Imperial Russia vs. Other Great Powers, Population (Tsarist-era official statistics). It reports United States and Italy. Annual figures for BEL, BGR, CHE, DNK, Italy, JPN, NOR, ROU, Russia, and the United States, from historical statistical yearbooks.",
     "year_range": null,
     "countries": [
       "BEL",
@@ -48261,7 +48261,7 @@
     "title_fa": "تعداد رأس دام شوروی، شامل گاو، خوک، گوسفند و بز (آمار رسمی شوروی)",
     "category": "Agriculture Production",
     "category_fa": "تولید کشاورزی",
-    "description": "USSR Livestock Headcount, Cattle, Pigs, Sheep & Goats (official Soviet statistics). It reports 1916 — cattle_million_head, 1916 — of_which_cows_million_head, 1916 — pigs_million_head, and 1916 — sheep_and_goats_million_head, in million head. Annual figures for the Soviet Union, 1916 to 1956, from historical statistical yearbooks.",
+    "description": "USSR Livestock Headcount, Cattle, Pigs, Sheep & Goats (official Soviet statistics), in million head. Annual figures for the Soviet Union, 1916 to 1956, from historical statistical yearbooks.",
     "year_range": [
       "1916",
       "1956"
@@ -48351,7 +48351,7 @@
     "title_fa": "جمعیت شوروی، شهری/روستایی (آمار رسمی شوروی)",
     "category": "Demographics & Population",
     "category_fa": "جمعیت‌شناسی و جمعیت",
-    "description": "USSR Population, Urban/Rural (official Soviet statistics). It reports 1913 — total_population_millions, 1913 — urban_population_millions, 1913 — rural_population_millions, and 1913 — urban_pct_of_total, in percent. Annual figures for the Soviet Union, 1913 to 1940, from historical statistical yearbooks.",
+    "description": "USSR Population, Urban/Rural (official Soviet statistics), in percent. Annual figures for the Soviet Union, 1913 to 1940, from historical statistical yearbooks.",
     "year_range": [
       "1913",
       "1940"
@@ -52599,7 +52599,7 @@
     "title_fa": "بدهی کوتاه‌مدت (درصد از کل بدهی خارجی)",
     "category": "External Debt",
     "category_fa": "بدهی خارجی",
-    "description": "Short-term debt (% of total external debt). It reports External debt stocks, short-term, in constant 2015 US$ (computed). Annual figures for Argentina, Iran, Iraq, Russia, and Türkiye, 1970 to 2024, from the World Bank, World Development Indicators.",
+    "description": "Short-term debt (% of total external debt), in constant 2015 US$ (computed). Annual figures for Argentina, Iran, Iraq, Russia, and Türkiye, 1970 to 2024, from the World Bank, World Development Indicators.",
     "year_range": [
       "1970",
       "2024"
@@ -56510,7 +56510,7 @@
     "title_fa": "خالص انتشار دی‌اکسید کربن از تغییر کاربری اراضی و جنگل‌داری (به استثنای آتش‌سوزی‌های غیرگرمسیری)",
     "category": "Environment",
     "category_fa": "محیط‌زیست",
-    "description": "Carbon dioxide (CO2) net fluxes from LULUCF - Total excluding non-tropical fires. It reports Carbon dioxide net fluxes from LULUCF - Total excluding non-tropical fires. Annual figures for Argentina, Spain, Iran, Italy, Korea, Russia, Saudi Arabia, Türkiye, the United States, and Venezuela, 2000 to 2023, from the World Bank, World Development Indicators.",
+    "description": "Carbon dioxide (CO2) net fluxes from LULUCF - Total excluding non-tropical fires. Annual figures for Argentina, Spain, Iran, Italy, Korea, Russia, Saudi Arabia, Türkiye, the United States, and Venezuela, 2000 to 2023, from the World Bank, World Development Indicators.",
     "year_range": [
       "2000",
       "2023"
@@ -61746,7 +61746,7 @@
     "title_fa": "شاخص سرمایه انسانی به‌علاوه (HCI+): امتیاز رکن یادگیری حین کار، مردان (مقیاس 30- تا 87)",
     "category": "Human Capital",
     "category_fa": "سرمایه انسانی",
-    "description": "Human capital index plus (HCI+): on-the-job learning pillar score, male (scale -30, 87). It reports Human capital index plus: on-the-job learning pillar score, male. Annual figures for Argentina, Iran, Italy, Korea, Russia, Saudi Arabia, Spain, Türkiye, the United States, Venezuela, and Iraq, 2010 to 2025, from the World Bank, World Development Indicators.",
+    "description": "Human capital index plus (HCI+): on-the-job learning pillar score, male (scale -30, 87). Annual figures for Argentina, Iran, Italy, Korea, Russia, Saudi Arabia, Spain, Türkiye, the United States, Venezuela, and Iraq, 2010 to 2025, from the World Bank, World Development Indicators.",
     "year_range": [
       "2010",
       "2025"
@@ -61786,7 +61786,7 @@
     "title_fa": "شاخص سرمایه انسانی، یادگیری حین کار، زنان",
     "category": "Human Capital",
     "category_fa": "سرمایه انسانی",
-    "description": "Human capital index plus (HCI+): on-the-job learning pillar score, female (scale -30, 87). It reports Human capital index plus: on-the-job learning pillar score, female. Annual figures for Argentina, Iran, Italy, Korea, Russia, Saudi Arabia, Spain, Türkiye, the United States, Venezuela, and Iraq, 2010 to 2025, from the World Bank, World Development Indicators.",
+    "description": "Human capital index plus (HCI+): on-the-job learning pillar score, female (scale -30, 87). Annual figures for Argentina, Iran, Italy, Korea, Russia, Saudi Arabia, Spain, Türkiye, the United States, Venezuela, and Iraq, 2010 to 2025, from the World Bank, World Development Indicators.",
     "year_range": [
       "2010",
       "2025"
@@ -61826,7 +61826,7 @@
     "title_fa": "شاخص سرمایه انسانی، یادگیری حین کار",
     "category": "Human Capital",
     "category_fa": "سرمایه انسانی",
-    "description": "Human capital index plus (HCI+): on-the-job learning pillar score, total (scale -30, 87). It reports Human capital index plus: on-the-job learning pillar score, total. Annual figures for Argentina, Iran, Italy, Korea, Russia, Saudi Arabia, Spain, Türkiye, the United States, Venezuela, and Iraq, 2010 to 2025, from the World Bank, World Development Indicators.",
+    "description": "Human capital index plus (HCI+): on-the-job learning pillar score, total (scale -30, 87). Annual figures for Argentina, Iran, Italy, Korea, Russia, Saudi Arabia, Spain, Türkiye, the United States, Venezuela, and Iraq, 2010 to 2025, from the World Bank, World Development Indicators.",
     "year_range": [
       "2010",
       "2025"
@@ -68087,7 +68087,7 @@
     "title_fa": "شاخص نرخ ارز مؤثر واقعی (100=2010)",
     "category": "Price Indices",
     "category_fa": "شاخص‌های قیمت",
-    "description": "Real effective exchange rate index (2010 = 100). Annual figures for Spain, Iran, Italy, Korea, Russia, Saudi Arabia, the United States, and Venezuela, 1979 to 2025, from the World Bank, World Development Indicators.",
+    "description": "Real effective exchange rate index (2010 = 100). It reports Real effective exchange rate, official rate and Real bilateral price of the US dollar, parallel rate, in index, 2010 = 100 and index, 2015 = 100. Annual figures for Spain, Iran, Italy, Korea, Russia, Saudi Arabia, the United States, and Venezuela, 1979 to 2025, from the World Bank, World Development Indicators.",
     "year_range": [
       "1979",
       "2025"
@@ -68116,7 +68116,7 @@
     "status": "new",
     "merged_into": null,
     "materialized": true,
-    "description_fa": "شاخص نرخ ارز مؤثر واقعی (100=2010). ارقام سالانه برای اسپانیا، ایران، ایتالیا، کره، روسیه، عربستان سعودی، ایالات متحده و ونزوئلا، از 1979 تا 2025، بانک جهانی، شاخص‌های توسعه جهان."
+    "description_fa": "شاخص نرخ ارز مؤثر واقعی (100=2010). ارقام سالانه برای اسپانیا، ایران، ایتالیا، کره، روسیه، عربستان سعودی، ایالات متحده و ونزوئلا، از 1979 تا 2025، به index, 2010 = 100 و index, 2015 = 100، بانک جهانی، شاخص‌های توسعه جهان."
   },
   {
     "chart_id": "wdi__SE.ADT.1524.LT",
@@ -68635,7 +68635,7 @@
     "title_fa": "کودکان بازمانده از تحصیل در سن آموزش ابتدایی",
     "category": "Education",
     "category_fa": "آموزش",
-    "description": "Primary school age children out-of-school. It reports Learning poverty: Share of Female Children at the End-of-Primary age below minimum reading proficiency adjusted by Out-of-School Children and Learning poverty: Share of Male Children at the End-of-Primary age below minimum reading proficiency adjusted by Out-of-School Children. Annual figures for Argentina, Iran, Italy, Korea, Saudi Arabia, Spain, Türkiye, and the United States, 2001 to 2021, from the World Bank, World Development Indicators.",
+    "description": "Primary school age children out-of-school. Annual figures for Argentina, Iran, Italy, Korea, Saudi Arabia, Spain, Türkiye, and the United States, 2001 to 2021, from the World Bank, World Development Indicators.",
     "year_range": [
       "2001",
       "2021"
@@ -68710,7 +68710,7 @@
     "title_fa": "کودکان بازمانده از تحصیل در سن آموزش ابتدایی، به تفکیک جنسیت",
     "category": "Education",
     "category_fa": "آموزش",
-    "description": "Primary school age children out-of-school, by sex. It reports Male primary school age children out-of-school and Female primary school age children out-of-school. Annual figures for Argentina, Iran, Italy, Korea, Saudi Arabia, Spain, Türkiye, the United States, and Russia, 2001 to 2021, from the World Bank, World Development Indicators.",
+    "description": "Primary school age children out-of-school, by sex. Annual figures for Argentina, Iran, Italy, Korea, Saudi Arabia, Spain, Türkiye, the United States, and Russia, 2001 to 2021, from the World Bank, World Development Indicators.",
     "year_range": [
       "2001",
       "2021"
@@ -73569,7 +73569,7 @@
     "title_fa": "تعداد مرگ‌ومیر نوزادان",
     "category": "Health",
     "category_fa": "سلامت",
-    "description": "Number of infant deaths. It reports Number of under-five deaths, Number of deaths ages 20-24 years, and Number of deaths ages 10-14 years. Annual figures for Argentina, Spain, Iran, Iraq, Italy, Korea, Russia, Saudi Arabia, Türkiye, the United States, and Venezuela, 1960 to 2024, from the World Bank, World Development Indicators.",
+    "description": "Number of infant deaths. It reports Number of deaths ages 20-24 years and Number of deaths ages 10-14 years. Annual figures for Argentina, Spain, Iran, Iraq, Italy, Korea, Russia, Saudi Arabia, Türkiye, the United States, and Venezuela, 1960 to 2024, from the World Bank, World Development Indicators.",
     "year_range": [
       "1960",
       "2024"
@@ -77482,7 +77482,7 @@
     "title_fa": "نسبت جمعیت با مخارج بالای مستقیم سلامت، بدون فقیرسازی",
     "category": "Health",
     "category_fa": "سلامت",
-    "description": "Proportion of population facing large (but non-impoverishing) out-of-pocket health expenditure. It reports Proportion of population facing large out-of-pocket health expenditure. Annual figures for Argentina, Iran, Italy, Korea, Russia, Spain, Türkiye, the United States, and Iraq, 1996 to 2023, from the World Bank, World Development Indicators.",
+    "description": "Proportion of population facing large (but non-impoverishing) out-of-pocket health expenditure. Annual figures for Argentina, Iran, Italy, Korea, Russia, Spain, Türkiye, the United States, and Iraq, 1996 to 2023, from the World Bank, World Development Indicators.",
     "year_range": [
       "1996",
       "2023"
@@ -77595,7 +77595,7 @@
     "title_fa": "جمعیتی که هزینه درمان آن‌ها را به فقر می‌راند (درصد)",
     "category": "Health",
     "category_fa": "سلامت",
-    "description": "Proportion of population pushed into poverty (based on the societal poverty line) due to out-of-pocket health expenditure (%). It reports Proportion of population pushed into poverty due to out-of-pocket health expenditure. Annual figures for Argentina, Iran, Italy, Russia, Spain, Türkiye, the United States, and Iraq, 1996 to 2023, from the World Bank, World Development Indicators.",
+    "description": "Proportion of population pushed into poverty (based on the societal poverty line) due to out-of-pocket health expenditure (%). Annual figures for Argentina, Iran, Italy, Russia, Spain, Türkiye, the United States, and Iraq, 1996 to 2023, from the World Bank, World Development Indicators.",
     "year_range": [
       "1996",
       "2023"
@@ -90118,7 +90118,7 @@
     "title_fa": "مجموعه آمار سپاه‌های انقلاب سفید (1963-1978)",
     "category": "Social Programs & Rural Development",
     "category_fa": "برنامه‌های اجتماعی و توسعه روستایی",
-    "description": "White Revolution Corps Statistics Bundle (1963-1978). It reports health-corps — medical groups trained, health-corps — cases treated, reconstruction-development-corps — agricultural production change tonnage, and reconstruction-development-corps — agricultural production change value, in percent_increase and percent. Annual figures for Iran, 1963 to 1978, from the cited source.",
+    "description": "White Revolution Corps Statistics Bundle (1963-1978), in percent_increase and percent. Annual figures for Iran, 1963 to 1978, from the cited source.",
     "year_range": [
       "1963",
       "1978"
@@ -90148,7 +90148,7 @@
     "title_fa": "ساختار خدمات و میزان کاربرد کود شیمیایی سپاه ترویج و آبادانی",
     "category": "Social Programs & Rural Development",
     "category_fa": "برنامه‌های اجتماعی و توسعه روستایی",
-    "description": "Extension & Development Corps (Sepah-e Tarvij), Service Structure & Fertilizer Adoption. It reports fertilizer_use_by_farmers_edc_attributed, edc_service_term_total, edc_service_term_training, and edc_service_term_rural_residential, in percent. Annual figures for Iran, 1964 to 2003, from the cited source.",
+    "description": "Extension & Development Corps (Sepah-e Tarvij), Service Structure & Fertilizer Adoption, in percent. Annual figures for Iran, 1964 to 2003, from the cited source.",
     "year_range": [
       "1964",
       "2003"
@@ -90246,7 +90246,7 @@
     "title_fa": "سهم درآمد پیش از مالیات، 1 درصد برتر",
     "category": "Inequality & Wealth",
     "category_fa": "نابرابری و ثروت",
-    "description": "Pre-Tax Income Share, Top 1%. It reports P99p100. Annual figures for Spain, Iran, Korea, Russia, Saudi Arabia, Türkiye, the United States, and Venezuela, 1820 to 2024, from the World Inequality Database.",
+    "description": "Pre-Tax Income Share, Top 1%. It reports P99p100, in percent. Annual figures for Spain, Iran, Korea, Russia, Saudi Arabia, Türkiye, the United States, and Venezuela, 1820 to 2024, from the World Inequality Database.",
     "year_range": [
       "1820",
       "2024"
@@ -90283,7 +90283,7 @@
     "title_fa": "سهم درآمد پیش از مالیات، 10 درصد برتر",
     "category": "Inequality & Wealth",
     "category_fa": "نابرابری و ثروت",
-    "description": "Pre-Tax Income Share, Top 10%. It reports P90p100. Annual figures for Spain, Iran, Korea, Russia, Saudi Arabia, Türkiye, the United States, and Venezuela, 1820 to 2024, from the World Inequality Database.",
+    "description": "Pre-Tax Income Share, Top 10%. It reports P90p100, in percent. Annual figures for Spain, Iran, Korea, Russia, Saudi Arabia, Türkiye, the United States, and Venezuela, 1820 to 2024, from the World Inequality Database.",
     "year_range": [
       "1820",
       "2024"
@@ -90320,7 +90320,7 @@
     "title_fa": "سهم خالص ثروت، 1 درصد برتر",
     "category": "Inequality & Wealth",
     "category_fa": "نابرابری و ثروت",
-    "description": "Net Wealth Share, Top 1%. It reports P99p100. Annual figures for Spain, Iran, Korea, Russia, Saudi Arabia, Türkiye, the United States, and Venezuela, 1820 to 2024, from the World Inequality Database.",
+    "description": "Net Wealth Share, Top 1%. It reports P99p100 and Top 1% wealth share, in percent. Annual figures for Spain, Iran, Korea, Russia, Saudi Arabia, Türkiye, the United States, and Venezuela, 1820 to 2024, from the World Inequality Database.",
     "year_range": [
       "1820",
       "2024"
@@ -90357,7 +90357,7 @@
     "title_fa": "سهم خالص ثروت، 10 درصد برتر",
     "category": "Inequality & Wealth",
     "category_fa": "نابرابری و ثروت",
-    "description": "Net Wealth Share, Top 10%. It reports P90p100. Annual figures for Spain, Iran, Korea, Russia, Saudi Arabia, Türkiye, the United States, and Venezuela, 1820 to 2024, from the World Inequality Database.",
+    "description": "Net Wealth Share, Top 10%. It reports P90p100 and Top 10% wealth share, in percent. Annual figures for Spain, Iran, Korea, Russia, Saudi Arabia, Türkiye, the United States, and Venezuela, 1820 to 2024, from the World Inequality Database.",
     "year_range": [
       "1820",
       "2024"
