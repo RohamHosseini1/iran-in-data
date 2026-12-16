@@ -1,3 +1,5 @@
+import re
+
 """Series descriptions in agency prose.
 
 The wording follows the series. Shared frames such as "publishes the annual
@@ -11,11 +13,12 @@ def _n(chart_id, modulo):
 
 
 def _commodity(title):
-    head = (title or "").split(",")[0].strip() or (title or "")
+    head = re.split(r"[,،]", title or "", maxsplit=1)[0].strip()
+    head = re.split(r"\s*[\(（]", head, maxsplit=1)[0].strip()
     words = head.split()
-    if len(words) > 6:
-        head = " ".join(words[:6])
-    return head
+    if len(words) > 4:
+        head = " ".join(words[:4])
+    return head or (title or "this series")
 
 
 def _place(countries, chart_id):
