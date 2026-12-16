@@ -559,7 +559,9 @@ export function ChartExplorer({
           {variant ? (
             <p className="data-label px-2 pt-1">
               {variantDisplay}
-              {variant.unit ? ` · ${variant.unit}` : ""}
+              {axisUnit(variant.unit, iranOnly, fa)
+                ? ` · ${axisUnit(variant.unit, iranOnly, fa)}`
+                : ""}
             </p>
           ) : null}
           {primaryCode && variantCode !== primaryCode ? (

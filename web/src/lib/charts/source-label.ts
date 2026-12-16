@@ -43,7 +43,7 @@ const RULES: [RegExp, string, string][] = [
   [/stimson/, "Stimson Center", "مرکز استیمسون"],
   [/tehran times/, "Tehran Times", "تهران تایمز"],
   [/presstv/, "PressTV", "پرس‌تی‌وی"],
-  [/wikipedia/, "Wikipedia", "ویکی‌پدیا"],
+  [/wikipedia/, "Wikipedia", "ویکی‌پدیا"], // only when the string is prose; see pageSources
   [/(^|[^a-z])rusi([^a-z]|$)/, "RUSI", "RUSI"],
   [/merip/, "MERIP", "MERIP"],
   [/(^|[^a-z])agsi([^a-z]|$)/, "Arab Gulf States Institute", "Arab Gulf States Institute"],
@@ -74,6 +74,8 @@ export function pageSources(datasets: string[], fa: boolean): string {
     if (!low || low.includes("computed")) continue;
     let matched = false;
     for (const [pattern, en, faName] of RULES) {
+      // A dataset id such as bahmani_oskooee_tgju_wikipedia is not a Wikipedia citation.
+      if (pattern.source === "wikipedia" && !/\s/.test(raw)) continue;
       if (pattern.test(low)) {
         add(fa ? faName : en);
         matched = true;
@@ -82,6 +84,38 @@ export function pageSources(datasets: string[], fa: boolean): string {
     if (!matched) add(citationHead(raw));
   }
   return names.join(fa ? "، " : ", ");
+}
+
+const INDICATOR_CODE = /\b[A-Z]{1,8}(?:[._][A-Z0-9]{2,})+\b/g;
+
+/** Publishers named in the chart's citations, not inferred from a dataset tag. */
+export function citationPublishers(orgs: string[], fa: boolean): string {
+  return pageSources(
+    (orgs || []).filter((org) => org && !/bookkeeping|compiled by this project/i.test(org)),
+    fa
+  );
+}
+
+/** Visible citation. Indicator codes stay out. Persian pages get the Persian publisher name. */
+export function citationText(org: string, fa: boolean): string {
+  if (/compiled by this project|bookkeeping/i.test(org || "")) {
+    return fa ? "گردآوری از منابع ثانویه" : "Compiled from secondary sources";
+  }
+  if (fa) {
+    const named = pageSources([org], true);
+    if (named) return named;
+  }
+  let text = (org || "")
+    .replace(INDICATOR_CODE, "")
+    .replace(/\(\s*,?\s*\)/g, "")
+    .replace(/,\s*,/g, ",")
+    .replace(/\(\s*,/g, "(")
+    .replace(/,\s*\)/g, ")")
+    .replace(/\s{2,}/g, " ")
+    .replace(/\s+,/g, ",")
+    .trim()
+    .replace(/^[,.\s]+|[,.\s]+$/g, "");
+  return text || (fa ? "منبع منتشرشده" : "Published source");
 }
 
 /** Publisher name for the directory filter, from the chart's primary source. */

@@ -1,5 +1,6 @@
 import { pickPrimaryCode, type VariantRef } from "@/lib/charts/modality";
 import { sliceLabel } from "@/lib/charts/slice-labels";
+import { persianizeLabel } from "@/lib/charts/fa-lexicon";
 import type { Locale } from "@/lib/i18n/config";
 
 /**
@@ -160,15 +161,15 @@ export function friendlyVariantLabel(
   const sourceLabel: Record<string, { en: string; fa: string }> = {
     "Parallel/black-market rate": {
       en: "Free-market USD (TGJU daily from 2011), rial per US dollar",
-      fa: "نرخ آزاد دلار (TGJU، روزانه از ۲۰۱۱)، ریال برای هر دلار",
+      fa: "نرخ آزاد دلار (شبکه اطلاع‌رسانی طلا و ارز، روزانه از ۲۰۱۱)، ریال برای هر دلار",
     },
     "Bahar Azadi gold coin price, close": {
       en: "Bahar Azadi close (TGJU), rial per coin",
-      fa: "سکه بهار آزادی، قیمت پایانی (TGJU)، ریال",
+      fa: "سکه بهار آزادی، قیمت پایانی (شبکه اطلاع‌رسانی طلا و ارز)، ریال",
     },
     "Emami gold coin price, close": {
       en: "Emami close (TGJU), rial per coin",
-      fa: "سکه امامی، قیمت پایانی (TGJU)، ریال",
+      fa: "سکه امامی، قیمت پایانی (شبکه اطلاع‌رسانی طلا و ارز)، ریال",
     },
   };
   const named = sourceLabel[rawLabel.trim()];
@@ -217,10 +218,11 @@ export function friendlyVariantLabel(
       .replace(/_/g, " ")
       .replace(/\s+/g, " ")
       .trim();
-    if (locale === "fa") return text;
+    if (locale === "fa") return persianizeLabel(text);
     return text.replace(/\b[a-z]/g, (c) => c.toUpperCase());
   }
-  return text;
+  if (locale === "fa") return persianizeLabel(text);
+  return text.replace(/[A-Za-z0-9]+(?:_[A-Za-z0-9]+)+/g, (slug) => slug.replace(/_/g, " "));
 }
 
 /**

@@ -8,6 +8,8 @@ import csv
 import os
 import re
 
+from series_copy import narrate
+
 CHARTS_DIR = "data/charts"
 
 _CODE_RE = re.compile(r"\b[A-Z]{1,6}(?:[._][A-Z0-9]{2,})+\b|__[A-Za-z0-9]")
@@ -20,7 +22,7 @@ _UNIT_EN = {
     "ha": "hectares", "t": "tonnes", "kg/ha": "kilograms per hectare",
     "1000 t": "thousands of tonnes", "1000 no": "thousands", "1000 an": "thousands of animals",
     "rials per us$": "rials per US dollar", "rial per usd": "rials per US dollar",
-    "lcu per us$": "local currency per US dollar",
+    "lcu per us$": "each country's currency per US dollar, rials for Iran",
     "irr per coin": "rials per coin", "rial per coin": "rials per coin",
     "percent": "percent", "%": "percent", "percent of total": "percent of the total",
     "percent/year": "percent per year", "% avg annual": "percent per year",
@@ -49,7 +51,7 @@ _UNIT_FA = {
     "ha": "هکتار", "t": "تن", "kg/ha": "کیلوگرم در هکتار",
     "1000 t": "هزار تن", "1000 no": "هزار عدد", "1000 an": "هزار رأس",
     "rials per us$": "ریال برای هر دلار", "rial per usd": "ریال برای هر دلار",
-    "lcu per us$": "پول ملی برای هر دلار",
+    "lcu per us$": "ارز هر کشور برای هر دلار، و ریال برای ایران",
     "irr per coin": "ریال برای هر سکه", "rial per coin": "ریال برای هر سکه",
     "percent": "درصد", "%": "درصد", "percent of total": "درصد از کل",
     "percent/year": "درصد در سال", "% avg annual": "درصد در سال",
@@ -162,7 +164,7 @@ def _unit_word(raw, fa, iran_only):
     if key in ("lcu", "slc", "domestic currency"):
         if iran_only:
             return "ریال" if fa else "rials"
-        return "پول ملی" if fa else "local currency"
+        return "ارز هر کشور، و ریال برای ایران" if fa else "each country's currency, rials for Iran"
     table = _UNIT_FA if fa else _UNIT_EN
     if key in table:
         return table[key]
@@ -238,12 +240,13 @@ def _load(dirname):
     variants = []
     seen = set()
     datasets = []
-    freq = "annual"
+    daily_n = 0
+    monthly_n = 0
     path = os.path.join(CHARTS_DIR, dirname, "data.csv") if dirname else ""
     try:
         handle = open(path, newline="", encoding="utf-8", errors="replace")
     except FileNotFoundError:
-        return variants, datasets, freq
+        return variants, datasets, "annual"
     with handle as f:
         for row in csv.DictReader(f):
             label = (row.get("variant_label") or "").strip()
@@ -251,15 +254,17 @@ def _load(dirname):
             code = (row.get("variant_code") or "").strip()
             source = (row.get("source_dataset") or "").strip()
             period = (row.get("original_period_label") or "").strip()
-            if re.match(r"\d{4}[/-]\d{1,2}[/-]\d{1,2}$", period):
-                freq = "daily"
-            elif re.search(r"january|february|march|april|may|june|july|august|september|october|november|december|farvardin|ordibehesht|khordad|tir|mordad|shahrivar|mehr|aban|azar|dey|bahman|esfand", period, re.I):
-                if freq != "daily":
-                    freq = "monthly"
-            elif freq == "annual" and re.match(r"\d{4}[/-]\d{1,2}$", period):
-                freq = "monthly"
-            elif freq == "annual" and re.search(r"\b(q[1-4]|quarter)\b", period, re.I):
-                freq = "quarterly"
+            if re.match(r"\d{4}[/-]\d{1,2}[/-]\d{1,2}$", period) or re.search(
+                r"january|february|march|april|may|june|july|august|september|october|november|december|farvardin|ordibehesht|khordad|tir|mordad|shahrivar|mehr|aban|azar|dey|bahman|esfand",
+                period,
+                re.I,
+            ):
+                if re.match(r"\d{4}[/-]\d{1,2}[/-]\d{1,2}$", period):
+                    daily_n += 1
+                else:
+                    monthly_n += 1
+            elif re.match(r"\d{4}[/-]\d{1,2}$", period):
+                monthly_n += 1
             if source and source not in datasets:
                 datasets.append(source)
             if "computed" in f"{label} {unit} {source}".lower():
@@ -268,6 +273,12 @@ def _load(dirname):
                 continue
             seen.add(code)
             variants.append({"code": code, "label": label, "unit": _implied_unit(unit, label)})
+    if daily_n >= 24:
+        freq = "daily"
+    elif monthly_n >= 8:
+        freq = "monthly"
+    else:
+        freq = "annual"
     return variants, datasets, freq
 
 
@@ -590,16 +601,25 @@ def _special(chart_id, year_range):
         )
     if chart_id == "wdi__NY.GDP.MKTP":
         return (
-            "Gross domestic product opens on the real series, in constant 2015 US dollars. "
-            "Current US dollars, current rials, constant-price rials, and a separate series "
-            "converted at the parallel market rate are on the same page and are not averaged together. "
-            f"The World Bank figures are annual, {span}, for Iran and ten other countries. "
-            "The parallel-rate series is calculated from rial GDP and the free-market exchange rate.",
-            "تولید ناخالص داخلی با سری واقعی باز می‌شود، به دلار ثابت ۲۰۱۵. "
-            "دلار جاری، ریال جاری، ریال به قیمت ثابت، و سری جداگانه‌ای که با نرخ بازار آزاد حساب شده "
-            "در همین صفحه هستند و با هم میانگین گرفته نمی‌شوند. "
-            f"ارقام بانک جهانی سالانه است، {span_fa}، برای ایران و ده کشور دیگر. "
-            "سری نرخ بازار آزاد از تولید ناخالص به ریال و نرخ آزاد دلار به دست آمده است.",
+            "Gross domestic product in constant 2015 US dollars, the real level of output. "
+            "Current US dollars, current rials, rials at constant prices, and a conversion at the "
+            "parallel-market rate are kept apart and are not averaged. "
+            f"World Bank, yearly, {span}, Iran and ten other countries. "
+            "The parallel-market series divides rial GDP by the free-market dollar rate.",
+            "تولید ناخالص داخلی به دلار ثابت ۲۰۱۵، سطح واقعی تولید است. "
+            "دلار جاری، ریال جاری، ریال به قیمت ثابت، و تبدیل با نرخ بازار آزاد جدا نگه‌داشته شده‌اند "
+            "و میانگین گرفته نمی‌شوند. "
+            f"بانک جهانی، سالانه، {span_fa}، ایران و ده کشور دیگر. "
+            "سری بازار آزاد، تولید ناخالص ریالی را بر نرخ آزاد دلار تقسیم می‌کند.",
+        )
+    if chart_id == "iran_aviation__events_fleet_workforce_1952_1988":
+        return (
+            "Iran Air from its founding through 1988: startup capital in rials, staff and "
+            "fatalities in people, the fleet in aircraft, and the number of destinations. "
+            f"Encyclopaedia Iranica, yearly, {span}, Iran.",
+            "ایران‌ایر از تأسیس تا ۱۹۸۸: سرمایه اولیه به ریال، کارکنان و تلفات به نفر، "
+            "ناوگان به فروند، و شمار مقصدها. "
+            f"دانشنامه ایرانیکا، سالانه، {span_fa}، ایران.",
         )
     if chart_id == "iran_fx__gold_coin_bahar_azadi_price_daily_2013_2026":
         return (
@@ -620,7 +640,7 @@ def _special(chart_id, year_range):
     return None
 
 
-def prose_pair(chart_id, title, title_fa, source, year_range, countries, dirname):
+def prose_pair(chart_id, title, title_fa, source, year_range, countries, dirname, category=""):
     special = _special(chart_id, year_range)
     if special:
         return special
@@ -640,20 +660,7 @@ def prose_pair(chart_id, title, title_fa, source, year_range, countries, dirname
         return f"{title}. {en}", f"{title_fa}. {fa}"
     unit_en = _unit_word(lead["unit"], False, iran_only)
     unit_fa = _unit_word(lead["unit"], True, iran_only)
-    labeled, bare_en, bare_fa = _others(variants, lead, title, iran_only)
-    if _heterogeneous(variants):
-        first_en = f"{title} brings together different measures. The series the page opens on is in {unit_en}." if unit_en else f"{title} brings together different measures."
-        first_fa = f"{title_fa} چند سنجه متفاوت را کنار هم گذاشته است. سری آغاز صفحه به {unit_fa} است." if unit_fa else f"{title_fa} چند سنجه متفاوت را کنار هم گذاشته است."
-        also_en = f"Other series on the page are in {_join(bare_en)}." if bare_en else ""
-        also_fa = f"سری‌های دیگر به {_join(bare_fa, 'و')} هستند." if bare_fa else ""
-    else:
-        kind = _kind(title, lead)
-        first_en = _opening_en(kind, title, unit_en, freq)
-        first_fa = _opening_fa(kind, title_fa, unit_fa, freq)
-        also_en = _also_en(labeled, bare_en)
-        also_fa = _also_fa(labeled, bare_fa)
-    second_en = _publish_en(pubs_en, freq, years, where)
-    second_fa = _publish_fa(pubs_fa, freq, years_fa, where_fa)
-    en = " ".join(part for part in (first_en, also_en, second_en) if part)
-    fa = " ".join(part for part in (first_fa, also_fa, second_fa) if part)
-    return en, fa
+    return narrate(
+        chart_id, title, title_fa, category, unit_en, unit_fa,
+        pubs_en, pubs_fa, freq, years, years_fa, countries,
+    )

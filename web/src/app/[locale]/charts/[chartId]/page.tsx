@@ -7,8 +7,8 @@ import { getChartEvents } from "@/lib/data/events";
 import { getChartLaws } from "@/lib/data/annotations";
 import { friendlyVariantLabel, pickDefaultVariant } from "@/lib/charts/variant-labels";
 import { headingUnit, measureGroups } from "@/lib/charts/modality";
-import { pageSources, sourceWords } from "@/lib/charts/source-label";
-import { labelUnitText } from "@/lib/charts/unit-format";
+import { citationPublishers, citationText, pageSources, sourceWords } from "@/lib/charts/source-label";
+import { axisUnit, labelUnitText } from "@/lib/charts/unit-format";
 import { toPersianDigits } from "@/lib/calendar";
 import { buildChartPayload } from "@/lib/data/payload";
 import { buildLineOption } from "@/lib/charts/line-option";
@@ -132,7 +132,7 @@ export default async function ChartDetailPage({ params }: PageProps) {
     .map((g) => {
       const v = g.variants[0];
       const label = friendlyVariantLabel(v.label, locale, { iranOnly, code: v.code });
-      const unit = headingUnit(v);
+      const unit = axisUnit(headingUnit(v), iranOnly, fa) || "";
       const svg = renderChartSvg(
         buildLineOption({
           payload,
@@ -159,10 +159,11 @@ export default async function ChartDetailPage({ params }: PageProps) {
       countries: initialCountries,
       chrome: LIGHT_CHROME,
       animate: false,
-      unit:
-        defaultVariantEntry?.unit ||
-        labelUnitText(defaultVariantEntry?.label) ||
-        undefined,
+      unit: axisUnit(
+        defaultVariantEntry?.unit || labelUnitText(defaultVariantEntry?.label),
+        iranOnly,
+        fa
+      ),
       subYear: payload.subYear,
     }),
     { width: 860, height: 430 }
@@ -290,6 +291,10 @@ export default async function ChartDetailPage({ params }: PageProps) {
               <MetaRow
                 label={t.source}
                 value={
+                  citationPublishers(
+                    (entry.citations || []).map((c) => c.source_org),
+                    fa
+                  ) ||
                   pageSources(rows.map((r) => r.source_dataset), fa) ||
                   sourceWords(entry.primary_source || "", fa)
                 }
@@ -311,7 +316,7 @@ export default async function ChartDetailPage({ params }: PageProps) {
               <ul className="mt-3 space-y-3">
                 {entry.citations.map((c, i) => (
                   <li key={i} className="text-xs leading-relaxed">
-                    <span className="text-foreground/90">{c.source_org}</span>
+                    <span className="text-foreground/90">{citationText(c.source_org, fa)}</span>
                     {c.source_url ? (
                       <>
                         {", "}
@@ -380,7 +385,7 @@ export default async function ChartDetailPage({ params }: PageProps) {
                   return (
                     <tr key={v.code} className="border-t border-border/50">
                       <td className="py-1 pr-3">{friendlyVariantLabel(v.label, locale, { iranOnly, code: v.code })}</td>
-                      <td className="pr-3">{v.unit}</td>
+                      <td className="pr-3">{axisUnit(v.unit, iranOnly, fa) || ""}</td>
                       <td className="font-data">{latest}</td>
                     </tr>
                   );

@@ -238,7 +238,7 @@ def build_entry(row, dirs):
 
     description, description_fa = prose_pair(
         chart_id, title, row.get("title_fa") or "", primary_source,
-        year_range, countries, dirname or "",
+        year_range, countries, dirname or "", category or "",
     )
 
     return {
@@ -292,7 +292,7 @@ def patch_descriptions():
         en, fa = prose_pair(
             cid, entry.get("title"), entry.get("title_fa") or "",
             entry.get("primary_source"), entry.get("year_range"),
-            entry.get("countries"), dirname,
+            entry.get("countries"), dirname, entry.get("category") or "",
         )
         entry["description"] = en
         entry["description_fa"] = fa
