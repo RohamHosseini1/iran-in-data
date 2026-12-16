@@ -488,7 +488,7 @@ export function ChartExplorer({
               <SelectTrigger size="sm" className="max-w-full text-xs whitespace-normal sm:max-w-72">
                 <SelectValue>{variantDisplay}</SelectValue>
               </SelectTrigger>
-              <SelectContent align="start" alignItemWithTrigger={false} className="min-w-72">
+              <SelectContent align="start" alignItemWithTrigger={false} className="w-[min(32rem,calc(100vw-1.5rem))]">
                 {dropdownVariants.map((v) => (
                   <SelectItem key={v.code} value={v.code} className="text-xs">
                     {friendlyVariantLabel(v.label, locale, { iranOnly, code: v.code })}

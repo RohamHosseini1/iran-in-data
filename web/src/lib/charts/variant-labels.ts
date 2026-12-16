@@ -205,9 +205,14 @@ export function friendlyVariantLabel(
   const comma = locale === "fa" ? "، " : ", ";
   let text = rawLabel.replace(/\s*[—–]\s*/g, comma);
   // A raw code is not a name. Turn NY.GDP.MKTP.KD and snake_case slugs into words.
-  if (/[a-z]__[a-z0-9_]|[A-Z]{1,6}(?:[._][A-Z0-9]{2,})+|^[A-Z0-9._:-]{6,}$/.test(text)) {
+  const coded =
+    /[a-z]__[a-z0-9_]|[A-Z]{1,6}(?:[._][A-Z0-9]{2,})+|^[A-Z0-9._:-]{6,}$/.test(text) ||
+    /^[a-z0-9]+(?:_[a-z0-9]+)+$/i.test(text) ||
+    /^[a-z0-9]+(?:_[a-z0-9]+)+\b/i.test(text);
+  if (coded) {
     text = text
-      .replace(/^[a-z]+__/i, "")
+      .replace(/^[a-z0-9]+__/i, "")
+      .replace(/^[a-z0-9]+(?:_[a-z0-9]+)+/i, (slug) => slug.replace(/_/g, " "))
       .replace(/[._]+/g, " ")
       .replace(/_/g, " ")
       .replace(/\s+/g, " ")

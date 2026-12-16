@@ -356,7 +356,8 @@ export default async function ChartDetailPage({ params }: PageProps) {
             </p>
           </section>
           {payload.variants.length > 0 ? (
-            <table className="mt-4 w-full text-sm">
+            <div className="mt-4 min-w-0 max-w-full overflow-x-auto">
+            <table className="w-full text-sm">
               <thead>
                 <tr className="data-label text-left">
                   <th className="py-1">{fa ? "سنجه" : "Measure"}</th>
@@ -386,6 +387,7 @@ export default async function ChartDetailPage({ params }: PageProps) {
                 })}
               </tbody>
             </table>
+            </div>
           ) : null}
         </div>
       </div>
