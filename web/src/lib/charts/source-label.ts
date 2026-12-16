@@ -1,3 +1,32 @@
+/** Publishers actually present on a chart, in words. Computed columns are not publishers. */
+export function pageSources(datasets: string[], fa: boolean): string {
+  const names: string[] = [];
+  const add = (name: string) => {
+    if (name && !names.includes(name)) names.push(name);
+  };
+  for (const raw of datasets) {
+    const low = (raw || "").toLowerCase();
+    if (!low || low.includes("computed")) continue;
+    if (low.includes("tgju")) add(fa ? "شبکه اطلاع‌رسانی طلا و ارز" : "Tehran gold and currency exchange");
+    if (low.includes("navasan")) add(fa ? "نوسان" : "Navasan");
+    if (low.includes("bahmani")) add(fa ? "بهمنی اسکوئی" : "Bahmani-Oskooee");
+    if (low.includes("imf") || low.includes("ifs")) add(fa ? "صندوق بین‌المللی پول" : "International Monetary Fund");
+    if (low.includes("wdi") || low.includes("worldbank") || low.includes("world bank"))
+      add(fa ? "بانک جهانی" : "World Bank");
+    if (low.includes("faostat") || low.includes("fao")) add(fa ? "سازمان خواربار و کشاورزی" : "Food and Agriculture Organization");
+    if (low.includes("weo")) add(fa ? "صندوق بین‌المللی پول" : "International Monetary Fund");
+    if (low.includes("wid")) add(fa ? "پایگاه نابرابری جهان" : "World Inequality Database");
+    if (low.includes("owid")) add(fa ? "دنیای ما در داده" : "Our World in Data");
+    if (low.includes("cbi")) add(fa ? "بانک مرکزی ایران" : "Central Bank of Iran");
+    if (low.includes("sci") || low.includes("amar")) add(fa ? "مرکز آمار ایران" : "Statistical Centre of Iran");
+    if (low.includes("opec")) add(fa ? "اوپک" : "OPEC");
+    if (low.includes("usgs")) add(fa ? "سازمان زمین‌شناسی آمریکا" : "US Geological Survey");
+    if (low.includes("pahlavi")) add(fa ? "آمار دوره پهلوی" : "Pahlavi-era statistics");
+    if (low.includes("cia")) add(fa ? "سازمان اطلاعات مرکزی آمریکا" : "US Central Intelligence Agency");
+  }
+  return names.join(fa ? "، " : ", ");
+}
+
 /** Publisher name for the series-details line and the directory filter. */
 export function sourceWords(raw: string, fa: boolean): string {
   const low = (raw || "").toLowerCase();

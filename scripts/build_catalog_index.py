@@ -148,6 +148,21 @@ _UNIT_EN = {
     "%": "percent",
     "years": "years",
     "usd": "US dollars",
+    "persons": "people",
+    "aircraft": "aircraft",
+    "destinations": "destinations",
+    "count": "a count",
+    "lcu": "local currency",
+    "slc": "local currency",
+    "twh": "terawatt-hours",
+    "an": "animals",
+    "rials": "rials",
+    "billion rials": "billions of rials",
+    "million rials": "millions of rials",
+    "domestic currency": "local currency",
+    "metric tons": "metric tons",
+    "kcal/cap/d": "kilocalories per person per day",
+    "kg/cap": "kilograms per person",
 }
 _UNIT_FA = {
     "ha": "هکتار",
@@ -163,6 +178,30 @@ _UNIT_FA = {
     "%": "درصد",
     "years": "سال",
     "usd": "دلار",
+    "persons": "نفر",
+    "aircraft": "فروند",
+    "destinations": "مقصد",
+    "count": "شمارش",
+    "lcu": "پول ملی",
+    "slc": "پول ملی",
+    "twh": "تراوات‌ساعت",
+    "an": "رأس",
+    "1000 an": "هزار رأس",
+    "kg/an": "کیلوگرم برای هر رأس",
+    "g/an": "گرم برای هر رأس",
+    "kg/cap": "کیلوگرم برای هر نفر",
+    "kcal/cap/d": "کیلوکالری برای هر نفر در روز",
+    "no": "شمارش",
+    "1000 no": "هزار عدد",
+    "no/an": "تعداد برای هر رأس",
+    "billion rials": "میلیارد ریال",
+    "million rials": "میلیون ریال",
+    "domestic currency": "پول ملی",
+    "metric tons": "تن",
+    "metric tons, gross weight": "تن، وزن ناخالص",
+    "million usd": "میلیون دلار",
+    "us dollar millions": "میلیون دلار",
+    "rials": "ریال",
 }
 _COUNTRY_FA = {
     "ARG": "آرژانتین", "ESP": "اسپانیا", "IRN": "ایران", "IRQ": "عراق",
@@ -274,6 +313,8 @@ def _unit_words(units, title, fa=False):
             continue
         else:
             word = text
+        if fa and re.search(r"[A-Za-z]{4,}", word):
+            continue
         if word.lower() in title_l or word in (title or ""):
             continue
         if word not in out:
@@ -297,9 +338,16 @@ def _profile(dirname):
         for row in csv.DictReader(f):
             label = (row.get("variant_label") or "").strip()
             unit = (row.get("unit") or "").strip()
+            if "computed" in f"{label} {unit}".lower():
+                period = (row.get("original_period_label") or "").strip()
+                if re.match(r"\d{4}[/-]\d{1,2}[/-]\d{1,2}$", period):
+                    freq = "daily"
+                elif freq == "annual" and re.match(r"\d{4}[/-]\d{1,2}$", period):
+                    freq = "monthly"
+                continue
             if label and label not in labels and len(labels) < 4 and not _CODE_RE.search(label):
                 labels.append(label)
-            if unit and unit not in units and len(units) < 4:
+            if unit and unit not in units and len(units) < 5:
                 units.append(unit)
             period = (row.get("original_period_label") or "").strip()
             if re.match(r"\d{4}[/-]\d{1,2}[/-]\d{1,2}$", period):
@@ -328,11 +376,16 @@ def _special(chart_id, year_range):
         )
     if chart_id == "wdi__NY.GDP.MKTP":
         return (
-            "Gross domestic product for Iran and ten other countries, in current US dollars, "
-            "constant 2015 US dollars, and current and constant local currency. Annual figures, "
-            f"{span}, from the World Bank, World Development Indicators.",
-            "تولید ناخالص داخلی ایران و ده کشور دیگر، به دلار جاری، دلار ثابت ۲۰۱۵، و پول ملی "
-            f"جاری و ثابت. ارقام سالانه {span_fa}، بانک جهانی، شاخص‌های توسعه جهان.",
+            "Gross domestic product opens on the real series, in constant 2015 US dollars. "
+            "Current US dollars, current rials, constant-price rials, and a separate series "
+            "converted at the parallel market rate are on the same page and are not averaged together. "
+            f"The World Bank figures are annual, {span}, for Iran and ten other countries. "
+            "The parallel-rate series is calculated from rial GDP and the free-market exchange rate.",
+            "تولید ناخالص داخلی با سری واقعی باز می‌شود، به دلار ثابت ۲۰۱۵. "
+            "دلار جاری، ریال جاری، ریال به قیمت ثابت، و سری جداگانه‌ای که با نرخ بازار آزاد حساب شده "
+            "در همین صفحه هستند و با هم میانگین گرفته نمی‌شوند. "
+            f"ارقام بانک جهانی سالانه است، {span_fa}، برای ایران و ده کشور دیگر. "
+            "سری نرخ بازار آزاد از تولید ناخالص به ریال و نرخ آزاد دلار به دست آمده است.",
         )
     if chart_id == "iran_fx__gold_coin_bahar_azadi_price_daily_2013_2026":
         return (
@@ -382,29 +435,52 @@ def prose_pair(chart_id, title, title_fa, source, year_range, countries, dirname
         if re.search(r"[A-Za-z]{2,}[_-][A-Za-z0-9_]{3,}", cleaned):
             continue
         extra.append(cleaned)
-    where = "Iran alone" if countries == ["IRN"] else "Iran and the comparison countries on this chart"
-    where_fa = "فقط ایران" if countries == ["IRN"] else "ایران و کشورهای مقایسه‌ای همین نمودار"
-    unit_bit = f" The unit is {_join(unit_en)}." if unit_en else ""
+    where = "Iran" if countries == ["IRN"] else "Iran and the comparison countries shown here"
+    where_fa = "ایران" if countries == ["IRN"] else "ایران و کشورهای مقایسه‌ای همین نمودار"
     fa_names = {
         "Area harvested": "سطح برداشت", "Yield": "عملکرد", "Production": "تولید",
         "Import quantity": "مقدار واردات", "Export quantity": "مقدار صادرات",
     }
-    extra_fa = [fa_names.get(item, "") for item in extra]
+    extra_fa = [fa_names.get(item) for item in extra]
     extra_fa = [item for item in extra_fa if item]
-    also = f" The chart also shows {_join(extra)}." if extra else ""
-    when = f", {years}" if years else ""
-    en = (
-        f"What is measured: {title[:1].lower() + title[1:] if title else title}.{unit_bit}{also} "
-        f"{freq_en} observations{when}. Published by {src_en}. Coverage: {where}."
-    )
-    unit_bit_fa = f" واحد: {_join(unit_fa, 'و')}." if unit_fa else ""
-    also_fa = f" سنجه‌های دیگر همین صفحه: {_join(extra_fa, 'و')}." if extra_fa else ""
-    when_fa = f"، {years_fa}" if years_fa else ""
-    fa = (
-        f"این صفحه {title_fa} را اندازه می‌گیرد.{unit_bit_fa}{also_fa} "
-        f"مشاهده‌ها {freq_fa} است{when_fa}. ناشر: {src_fa}. پوشش: {where_fa}."
-    )
+    en = _prose_en(chart_id, title, unit_en[:3], extra, freq_en, years, src_en, where)
+    fa = _prose_fa(chart_id, title_fa, unit_fa[:3], extra_fa, freq_fa, years_fa, src_fa, where_fa)
     return en, fa
+
+
+def _prose_en(chart_id, title, units, extra, freq, years, source, where):
+    n = sum(ord(c) for c in chart_id) % 3
+    unit = _join(units)
+    also = f", alongside {_join(extra)}" if extra else ""
+    span = f" from {years}" if years else ""
+    freq_l = freq.lower()
+    if n == 0:
+        first = f"{title} is recorded" + (f" in {unit}" if unit else "") + f"{also}."
+        second = f"{source} publishes the {freq_l} figures{span} for {where}."
+    elif n == 1:
+        first = f"{source} reports {title}" + (f" in {unit}" if unit else "") + f"{also}."
+        second = f"The observations are {freq_l}{span} and take in {where}."
+    else:
+        first = f"Read {title}" + (f" in {unit}" if unit else "") + f"{also}."
+        second = f"These are {freq_l} figures{span}, issued by {source}, for {where}."
+    return f"{first} {second}"
+
+
+def _prose_fa(chart_id, title, units, extra, freq, years, source, where):
+    n = sum(ord(c) for c in chart_id) % 3
+    unit = _join(units, "و")
+    also = f"، و در کنار آن {_join(extra, 'و')}" if extra else ""
+    span = f"، {years}" if years else ""
+    if n == 0:
+        first = f"{title}" + (f" به {unit}" if unit else "") + f" ثبت شده است{also}."
+        second = f"{source} این ارقام {freq} را{span} برای {where} منتشر می‌کند."
+    elif n == 1:
+        first = f"{source}، {title} را" + (f" به {unit}" if unit else "") + f" گزارش می‌کند{also}."
+        second = f"مشاهده‌ها {freq} است{span} و {where} را در بر می‌گیرد."
+    else:
+        first = f"برای خواندن {title}، رقم‌ها" + (f" به {unit}" if unit else "") + f" آمده‌اند{also}."
+        second = f"{source} آن‌ها را {freq} منتشر کرده است{span} و دامنه آن {where} است."
+    return f"{first} {second}"
 
 
 _DATE_IN_TITLE = re.compile(

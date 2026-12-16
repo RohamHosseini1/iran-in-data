@@ -7,7 +7,7 @@ import { getChartEvents } from "@/lib/data/events";
 import { getChartLaws } from "@/lib/data/annotations";
 import { friendlyVariantLabel, pickDefaultVariant } from "@/lib/charts/variant-labels";
 import { headingUnit, measureGroups } from "@/lib/charts/modality";
-import { sourceWords } from "@/lib/charts/source-label";
+import { pageSources, sourceWords } from "@/lib/charts/source-label";
 import { labelUnitText } from "@/lib/charts/unit-format";
 import { toPersianDigits } from "@/lib/calendar";
 import { buildChartPayload } from "@/lib/data/payload";
@@ -287,7 +287,13 @@ export default async function ChartDetailPage({ params }: PageProps) {
           >
             <h2 className="data-label">{t.seriesMeta}</h2>
             <dl className="mt-3 space-y-2 text-xs">
-              <MetaRow label={t.source} value={sourceWords(entry.primary_source || "", fa)} />
+              <MetaRow
+                label={t.source}
+                value={
+                  pageSources(rows.map((r) => r.source_dataset), fa) ||
+                  sourceWords(entry.primary_source || "", fa)
+                }
+              />
               <MetaRow label={t.years} value={yearRangeText(entry.year_range)} mono />
               <MetaRow label={t.countries} value={String(entry.countries.length)} mono />
               <MetaRow label={t.observations} value={entry.row_count.toLocaleString("en-US")} mono />
