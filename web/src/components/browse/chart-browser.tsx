@@ -4,6 +4,7 @@ import * as React from "react";
 import Link from "@/components/link";
 
 import { toPersianDigits } from "@/lib/calendar";
+import { sourceWords } from "@/lib/charts/source-label";
 import { normalizeSearchText } from "@/lib/i18n/normalize";
 import type { SearchRecord } from "@/lib/data/types";
 import type { Locale } from "@/lib/i18n/config";
@@ -164,7 +165,7 @@ export function ChartBrowser({
             <option value="">{t.all}</option>
             {sources.map(([s, n]) => (
               <option key={s} value={s}>
-                {s} ({n})
+                {sourceWords(s, fa)} ({n})
               </option>
             ))}
           </select>

@@ -52,6 +52,12 @@ export function appendRealSeries(rows: DataRow[]): DataRow[] {
     (c) => moneyKind("", c, c) === "lcu_real" || c.includes(IR_CODE)
   );
 
+  const hasSnaReal = [...codes].some(
+    (c) => /\.KD$/i.test(c) || /constant 2015 US\$/i.test(c)
+  );
+  // A World Bank constant-price series is already real GDP. Do not add a
+  // second dollar series deflated by the US consumer price index.
+  if (!hasSnaReal) {
   for (const code of seenNominalUsd) {
     const next = code + US_CODE;
     if (codes.has(next)) continue;
@@ -67,6 +73,7 @@ export function appendRealSeries(rows: DataRow[]): DataRow[] {
         unit: "constant 2015 US$ (BLS CPI-U)",
       });
     }
+  }
   }
 
   if (!hasRealLcu) {

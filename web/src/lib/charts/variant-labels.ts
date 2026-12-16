@@ -1,5 +1,6 @@
 import { pickPrimaryCode, type VariantRef } from "@/lib/charts/modality";
 import { sliceLabel } from "@/lib/charts/slice-labels";
+import { persianizeLabel } from "@/lib/charts/fa-lexicon";
 import type { Locale } from "@/lib/i18n/config";
 
 /**
@@ -133,9 +134,46 @@ const LABELS_MAP: Record<string, { fa?: string; en?: string }> =
 export function friendlyVariantLabel(
   rawLabel: string,
   locale: Locale,
-  opts?: { iranOnly?: boolean }
+  opts?: { iranOnly?: boolean; code?: string }
 ): string {
   const iranOnly = opts?.iranOnly ?? false;
+  const code = opts?.code ?? "";
+  const fa = locale === "fa";
+  if (code === "GDP_PARALLEL_USD" || /parallel market rate/i.test(rawLabel)) {
+    return fa
+      ? "تولید ناخالص داخلی به نرخ بازار آزاد، دلار جاری"
+      : "GDP at the parallel market rate, current US dollars";
+  }
+  if (/NY\.GDP\.MKTP\.KD$/i.test(code)) {
+    return fa ? "تولید ناخالص واقعی (دلار ثابت ۲۰۱۵)" : "Real GDP (constant 2015 US dollars)";
+  }
+  if (/NY\.GDP\.MKTP\.CD$/i.test(code)) {
+    return fa ? "تولید ناخالص داخلی به دلار جاری" : "GDP in current US dollars";
+  }
+  if (/NY\.GDP\.MKTP\.KN$/i.test(code)) {
+    return fa ? "تولید ناخالص واقعی به ریال" : "Real GDP in rials, constant prices";
+  }
+  if (/NY\.GDP\.MKTP\.CN$/i.test(code)) {
+    return fa ? "تولید ناخالص داخلی به ریال جاری" : "GDP in current rials";
+  }
+  // The daily free-market series is TGJU. The label has to say so. Historical
+  // Bahmani-Oskooee points share this code; the page source line names both.
+  const sourceLabel: Record<string, { en: string; fa: string }> = {
+    "Parallel/black-market rate": {
+      en: "Free-market USD (TGJU daily from 2011), rial per US dollar",
+      fa: "نرخ آزاد دلار (شبکه اطلاع‌رسانی طلا و ارز، روزانه از ۲۰۱۱)، ریال برای هر دلار",
+    },
+    "Bahar Azadi gold coin price, close": {
+      en: "Bahar Azadi close (TGJU), rial per coin",
+      fa: "سکه بهار آزادی، قیمت پایانی (شبکه اطلاع‌رسانی طلا و ارز)، ریال",
+    },
+    "Emami gold coin price, close": {
+      en: "Emami close (TGJU), rial per coin",
+      fa: "سکه امامی، قیمت پایانی (شبکه اطلاع‌رسانی طلا و ارز)، ریال",
+    },
+  };
+  const named = sourceLabel[rawLabel.trim()];
+  if (named) return named[locale];
   const sliced = sliceLabel(rawLabel, locale);
   if (sliced) return sliced;
   for (const rule of RULES) {
@@ -147,14 +185,12 @@ export function friendlyVariantLabel(
           : `constant ${year} US$ (World Bank)`;
       }
       if (/constant\s+LCU/i.test(rawLabel)) {
-        const year = rawLabel.match(/constant\s+(\d{4})/i)?.[1];
-        const base = year ? `, constant ${year}` : "";
-        if (locale === "fa") return iranOnly ? `ریال، تعدیل‌شده با تورم ایران${year ? `، ${year}` : ""}` : `پول ملی${base}`;
-        return iranOnly ? `rial, Iran CPI${base}` : `local currency${base}`;
+        if (fa) return iranOnly ? "ریال، قیمت ثابت" : "پول ملی، قیمت ثابت";
+        return iranOnly ? "Rials, constant prices" : "Local currency, constant prices";
       }
       if (/current\s+LCU/i.test(rawLabel)) {
-        if (locale === "fa") return iranOnly ? "ریال، اسمی" : "پول ملی، اسمی";
-        return iranOnly ? "rial, nominal" : "local currency, nominal";
+        if (fa) return iranOnly ? "ریال، قیمت جاری" : "پول ملی، قیمت جاری";
+        return iranOnly ? "Rials, current prices" : "Local currency, current prices";
       }
       return (
         rule[locale] + (rule.appendBaseYear ? baseYearSuffix(rawLabel, locale) : "")
@@ -168,7 +204,25 @@ export function friendlyVariantLabel(
   }
   // House style: em dashes never reach the UI, even from raw dataset labels.
   const comma = locale === "fa" ? "، " : ", ";
-  return rawLabel.replace(/\s*[—–]\s*/g, comma);
+  let text = rawLabel.replace(/\s*[—–]\s*/g, comma);
+  // A raw code is not a name. Turn NY.GDP.MKTP.KD and snake_case slugs into words.
+  const coded =
+    /[a-z]__[a-z0-9_]|[A-Z]{1,6}(?:[._][A-Z0-9]{2,})+|^[A-Z0-9._:-]{6,}$/.test(text) ||
+    /^[a-z0-9]+(?:_[a-z0-9]+)+$/i.test(text) ||
+    /^[a-z0-9]+(?:_[a-z0-9]+)+\b/i.test(text);
+  if (coded) {
+    text = text
+      .replace(/^[a-z0-9]+__/i, "")
+      .replace(/^[a-z0-9]+(?:_[a-z0-9]+)+/i, (slug) => slug.replace(/_/g, " "))
+      .replace(/[._]+/g, " ")
+      .replace(/_/g, " ")
+      .replace(/\s+/g, " ")
+      .trim();
+    if (locale === "fa") return persianizeLabel(text);
+    return text.replace(/\b[a-z]/g, (c) => c.toUpperCase());
+  }
+  if (locale === "fa") return persianizeLabel(text);
+  return text.replace(/[A-Za-z0-9]+(?:_[A-Za-z0-9]+)+/g, (slug) => slug.replace(/_/g, " "));
 }
 
 /**

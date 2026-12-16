@@ -1,3 +1,5 @@
+import { persianizeLabel } from "@/lib/charts/fa-lexicon";
+
 /**
  * Unit display: the headline number must carry its unit inline, at the same
  * visual weight ("42.1%", "2.5B USD", «۲٫۵ میلیارد دلار آمریکا») — never buried
@@ -36,8 +38,14 @@ const RULES: UnitRule[] = [
   { test: /^ha$|hectare/i, en: { text: "ha" }, fa: { text: "هکتار" } },
   { test: /barrel|BOE/i, en: { text: "bbl" }, fa: { text: "بشکه" } },
   { test: /persons?|people/i, en: { text: "people" }, fa: { text: "نفر" } },
-  // Headline readings are always Iran's series: LCU means the rial.
-  { test: /LCU|domestic currency|^SLC$/i, en: { text: "IRR" }, fa: { text: "ریال" } },
+  { test: /aircraft/i, en: { text: "aircraft" }, fa: { text: "فروند" } },
+  { test: /destination/i, en: { text: "destinations" }, fa: { text: "مقصد" } },
+  { test: /^count$|^no$/i, en: { text: "count" }, fa: { text: "شمار" } },
+  { test: /twh|terawatt/i, en: { text: "TWh" }, fa: { text: "تراوات‌ساعت" } },
+  { test: /hectare|^ha$/i, en: { text: "ha" }, fa: { text: "هکتار" } },
+  // Local currency is the rial only when the chart is Iran alone.
+  // Multi-country charts keep the words "local currency" (see unitInline).
+  { test: /LCU|domestic currency|^SLC$/i, en: { text: "local currency" }, fa: { text: "پول ملی" } },
   { test: /=\s*100|index|PMI/i, en: { text: "index" }, fa: { text: "شاخص" } },
   { test: /years?$/i, en: { text: "years" }, fa: { text: "سال" } },
 ];
@@ -45,20 +53,54 @@ const RULES: UnitRule[] = [
 /** Short inline unit for headline numbers; null when there is no unit. */
 export function unitInline(
   unit: string | undefined,
-  locale: "en" | "fa"
+  locale: "en" | "fa",
+  opts?: { iranOnly?: boolean }
 ): InlineUnit | null {
   const raw = (unit ?? "").trim();
   if (!raw) return null;
+  if (/LCU|domestic currency|^SLC$/i.test(raw)) {
+    if (opts?.iranOnly) {
+      return locale === "fa" ? { text: "ریال" } : { text: "IRR" };
+    }
+    return locale === "fa" ? { text: "ارز هر کشور" } : { text: "national currency" };
+  }
   for (const rule of RULES) {
-    if (rule.test.test(raw)) return locale === "fa" ? rule.fa : rule.en;
+    if (rule.test.test(raw) && !/LCU|domestic currency|^SLC$/i.test(rule.test.source)) {
+      return locale === "fa" ? rule.fa : rule.en;
+    }
   }
   // Fallback: the raw unit, minus pipeline parentheticals like "(computed)".
   const cleaned = raw.replace(/\((computed|estimated)\)/gi, "").trim();
-  return cleaned ? { text: cleaned } : null;
+  if (!cleaned) return null;
+  if (locale === "fa") {
+    const faText = persianizeLabel(cleaned);
+    if (faText && !/[A-Za-z]{3,}/.test(faText)) return { text: faText };
+    return null;
+  }
+  return { text: cleaned };
 }
 
 /** Trailing parenthetical of a series label — where WDI-style labels carry
     the unit when the data's unit column is empty ("Inflation … (annual %)"). */
+/** Axis name. Local currency is the rial only on an Iran-only chart. */
+export function axisUnit(
+  raw: string | undefined,
+  iranOnly: boolean,
+  fa: boolean
+): string | undefined {
+  const text = (raw ?? "").trim();
+  if (!text) return undefined;
+  if (/[a-z]__[a-z0-9_]|[A-Z]{1,6}(?:[._][A-Z0-9]{2,})+/i.test(text)) return undefined;
+  if (/LCU|domestic currency|^SLC$/i.test(text)) {
+    if (iranOnly) return fa ? "ریال" : "rials";
+    return fa ? "ارز هر کشور" : "national currency";
+  }
+  const inline = unitInline(text, fa ? "fa" : "en", { iranOnly });
+  if (!inline) return undefined;
+  if (fa && /[A-Za-z]{3,}/.test(inline.text)) return undefined;
+  return inline.text;
+}
+
 export function labelUnitText(label: string | undefined): string {
   const m = (label ?? "").match(/\(([^()]+)\)\s*$/);
   return m ? m[1].trim() : "";

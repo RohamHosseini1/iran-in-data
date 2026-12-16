@@ -3,7 +3,7 @@
   "title": "Pre-Tax Income Share, Top 1%",
   "category": "Inequality & Wealth",
   "sources": "wid-world",
-  "n_rows": 1148,
+  "n_rows": 1722,
   "year_range": [
     "1820",
     "2024"
@@ -29,7 +29,7 @@
   "category_fa": "نابرابری و ثروت",
   "title_fa": "سهم درآمد پیش از مالیات، 1 درصد برتر",
   "last_updated": "2024",
-  "data_sha256": "f3fd77b1d7bd1d65afeb0e9e19f295055893a0076f850118607186b4ed53d529",
+  "data_sha256": "e4f03e33e4627b953edbc753eca735dad0ca3cee84e53601230d2be1e8d39a42",
   "update_cadence": "annually",
   "source": "wid-world",
   "method": "Nominal figures are the source figures. Constant 2015 US$ (World Bank) is local prices converted at the 2015 exchange rate. US$ adjusted with US CPI-U, base 2015, multiplies a nominal dollar amount by (CPI-U 2015 / CPI-U of that year); CPI-U is the BLS annual average of FRED CPIAUCSL, rebased to 2015=100. Rial and toman series for Iran, when a real series is offered, use the Iranian CPI in data/processed/deflators_annual.json, base 2015. A real series is not a substitute for the nominal series.",

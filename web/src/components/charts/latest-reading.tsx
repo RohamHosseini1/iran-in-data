@@ -12,15 +12,17 @@ import { CountUp } from "@/components/delight/count-up";
 
 const STRINGS = {
   en: {
-    latestReading: "Latest_Reading",
+    latestReading: "Latest reading",
     vsPrevYear: "vs. prior year",
     vsPrev: "vs. prior reading",
-    iranSeries: "IRN",
+    vsYear: "vs.",
+    iranSeries: "Iran",
   },
   fa: {
     latestReading: "آخرین مقدار",
     vsPrevYear: "نسبت به سال قبل",
     vsPrev: "نسبت به مقدار قبلی",
+    vsYear: "نسبت به",
     iranSeries: "ایران",
   },
 };
@@ -30,7 +32,20 @@ interface Latest {
   when: string;
   value: number;
   delta: number | null;
+  /** True when the series is already a percent, so the badge is percentage points. */
+  points: boolean;
+  /** Earlier year, when the gap is not one calendar year. */
+  versus: string | null;
+  /** Compound annual growth from the first observation to the latest. */
+  cagr: number | null;
+  cagrYears: number | null;
   subYear: boolean;
+}
+
+function isRateSeries(code: string, unit: string, label: string): boolean {
+  const blob = `${unit} ${label}`.toLowerCase();
+  if (/\.ZG$|\.ZS$/i.test(code)) return true;
+  return /%|percent|share of|premium|percentage/.test(blob);
 }
 
 /**
@@ -70,13 +85,22 @@ export function LatestReading({
               break;
             }
           }
+          const rate = isRateSeries(variantCode, variant?.unit ?? "", variant?.label ?? "");
           return {
             when: payload.subYear.labels[i],
             value: sub[i]!,
             delta:
-              prev != null && prev !== 0
-                ? ((sub[i]! - prev) / Math.abs(prev)) * 100
-                : null,
+              prev == null
+                ? null
+                : rate
+                  ? sub[i]! - prev
+                  : prev !== 0
+                    ? ((sub[i]! - prev) / Math.abs(prev)) * 100
+                    : null,
+            points: rate,
+            versus: null,
+            cagr: null,
+            cagrYears: null,
             subYear: true,
           };
         }
@@ -87,19 +111,48 @@ export function LatestReading({
     for (let i = payload.years.length - 1; i >= 0; i--) {
       if (arr[i] != null) {
         let prev: number | null = null;
+        let prevIndex = -1;
         for (let j = i - 1; j >= 0; j--) {
           if (arr[j] != null) {
             prev = arr[j];
+            prevIndex = j;
             break;
+          }
+        }
+        const rate = isRateSeries(variantCode, variant?.unit ?? "", variant?.label ?? "");
+        const gap = prevIndex >= 0 ? payload.years[i] - payload.years[prevIndex] : 1;
+        let firstIndex = -1;
+        for (let k = 0; k < arr.length; k++) {
+          if (arr[k] != null) {
+            firstIndex = k;
+            break;
+          }
+        }
+        let cagr: number | null = null;
+        let cagrYears: number | null = null;
+        if (!rate && firstIndex >= 0 && firstIndex < i) {
+          const span = payload.years[i] - payload.years[firstIndex];
+          const start = arr[firstIndex]!;
+          if (span > 0 && start > 0 && arr[i]! > 0) {
+            cagr = (arr[i]! / start) ** (1 / span) - 1;
+            cagrYears = span;
           }
         }
         return {
           when: String(payload.years[i]),
           value: arr[i]!,
           delta:
-            prev != null && prev !== 0
-              ? ((arr[i]! - prev) / Math.abs(prev)) * 100
-              : null,
+            prev == null
+              ? null
+              : rate
+                ? arr[i]! - prev
+                : prev !== 0
+                  ? ((arr[i]! - prev) / Math.abs(prev)) * 100
+                  : null,
+          points: rate,
+          versus: gap === 1 || prevIndex < 0 ? null : String(payload.years[prevIndex]),
+          cagr,
+          cagrYears,
           subYear: false,
         };
       }
@@ -112,11 +165,11 @@ export function LatestReading({
   // Many series carry no unit column; the label's trailing parenthetical
   // ("… (annual %)") is the unit of record then.
   const loc = fa ? ("fa" as const) : ("en" as const);
-  const unit = unitInline(variant.unit, loc) ?? unitFromLabel(variant.label, loc);
+  const unit = unitInline(variant.unit, loc, { iranOnly: true }) ?? unitFromLabel(variant.label, loc);
   const measureLabel =
     payload.variants.length === 1 && measureFallback
       ? measureFallback
-      : friendlyVariantLabel(variant.label, locale);
+      : friendlyVariantLabel(variant.label, locale, { code: variant.code, iranOnly: true });
 
   return (
     <section className="corner-frame rise-in border border-border/60 bg-card/40 p-4">
@@ -156,12 +209,23 @@ export function LatestReading({
               dir="ltr"
             >
               {latest.delta >= 0 ? "+" : ""}
-              {latest.delta.toFixed(1)}%
+              {latest.delta.toFixed(1)}
+              {latest.points ? (fa ? " واحد درصد" : " pp") : "%"}
             </span>
             <span className="data-label">
-              {latest.subYear ? t.vsPrev : t.vsPrevYear}
+              {latest.subYear
+                ? t.vsPrev
+                : latest.versus
+                  ? `${t.vsYear} ${fa ? toPersianDigits(latest.versus) : latest.versus}`
+                  : t.vsPrevYear}
             </span>
           </>
+        ) : null}
+        {latest.cagr != null && latest.cagrYears != null && latest.cagrYears > 1 ? (
+          <span className="data-label" dir="ltr">
+            {(latest.cagr * 100).toFixed(1)}% {fa ? "سالانه" : "a year"} / {latest.cagrYears}
+            {fa ? " سال" : " years"}
+          </span>
         ) : null}
       </div>
     </section>

@@ -30,11 +30,17 @@ still use the original registry chart_id as the canonical identifier.
 No fabricated metadata: every field below is either copied verbatim from
 CHART_REGISTRY.csv / meta.json, or mechanically derived (see derive_description).
 Nothing is guessed.
+
+The registry column `notes` is internal. A curation note is never copied into
+`description`. The public description is prose about the series the page opens on.
 """
 import csv
 import json
 import os
 import re
+import sys
+
+from catalog_prose import prose_pair, strip_dates
 
 REGISTRY = "data/processed/CHART_REGISTRY.csv"
 CHARTS_DIR = "data/charts"
@@ -50,22 +56,97 @@ def slugify(chart_id):
     return chart_id.replace("/", "_")
 
 
-def derive_description(title, notes):
-    """Short, one-sentence description. Never invents content: either the
-    first sentence of the registry's own 'notes' field (when that yields a
-    reasonably-sized, real sentence), or the chart's title verbatim."""
-    notes = (notes or "").strip()
-    if not notes:
-        return title
-    # notes fields sometimes bundle multiple unrelated sub-notes separated by
-    # "||" (see docs/bookkeeping.md-adjacent convention in CHART_REGISTRY.csv);
-    # only the first sub-note is a candidate for a standalone description.
-    segment = notes.split("||")[0].strip()
-    match = _SENTENCE_RE.match(segment)
-    candidate = match.group(1).strip() if match else segment
-    if len(candidate) < 12 or len(candidate) > 320:
-        return title
-    return candidate
+# Phrases that mark a registry note rather than a public description.
+_CURATION_RE = re.compile(
+    r"quality audit|data-quality|split into|split from|commodity split|moved off|"
+    r"kept as|rather than|clean match|variant-trim|project owner|explicitly requested|"
+    r"flagship|wdi carries|wdi's|no wdi|corroborat|do not |registered as|placeholder|"
+    r"bookkeeping|this project|project's|in this database|no independent curation|"
+    r"not a numeric|worth a|companion|fundamentally different|hidden \(|this chart|"
+    r"requested by|adds |no existing|already-registered|already registered|ambiguous|"
+    r"flagged|combined into one|bundles |remaining smaller|too thin|standalone chart|"
+    r"not a snapshot|genuinely continuous|longest of the|whole project|holdings|"
+    r"real gap|honestly-disclosed|the only genuinely|different metric from|"
+    r"other datasets already|row above|chart above|caveat:|judgment call|"
+    r"reasonable match|not an exact name|same \d+-edition|cross-validation|"
+    r"deliberately excluded|not covered by|future consolidation|likely duplicat|"
+    r"chart-worthy|into one chart|do not replace|quality cull|unmerged|"
+    r"which banks stayed|not registered|complements wdi|different measure|"
+    r"different good|per-file convention|folder readme|__|daily observations|"
+    r"extends back to|genuine difference|not a search failure|compilation",
+    re.I,
+)
+
+_SOURCE_NAMES = {
+    "wdi": "World Bank, World Development Indicators",
+    "faostat": "FAOSTAT",
+    "weo": "IMF, World Economic Outlook",
+    "owid": "Our World in Data",
+    "wid": "World Inequality Database",
+    "tgju": "TGJU",
+    "sci-iran-census": "Statistical Centre of Iran, population census",
+    "cbi": "Central Bank of Iran",
+    "imf": "International Monetary Fund",
+}
+
+_COUNTRY_NAMES = {
+    "ARG": "Argentina", "ESP": "Spain", "IRN": "Iran", "IRQ": "Iraq",
+    "ITA": "Italy", "KOR": "Korea", "RUS": "Russia", "SAU": "Saudi Arabia",
+    "SUN": "the Soviet Union", "TUR": "Türkiye", "USA": "the United States",
+    "VEN": "Venezuela",
+}
+
+
+def is_curation_note(text):
+    return bool(text and _CURATION_RE.search(text))
+
+
+def units_of(dirname):
+    """Prefer the unit column. Where it is blank, the variant label carries it."""
+    path = os.path.join(CHARTS_DIR, dirname, "data.csv")
+    units, labels = [], []
+    try:
+        with open(path, newline="", encoding="utf-8", errors="replace") as f:
+            for row in csv.DictReader(f):
+                unit = (row.get("unit") or "").strip()
+                label = (row.get("variant_label") or "").strip()
+                if unit and unit not in units and len(units) < 4:
+                    units.append(unit)
+                elif not unit and label and label not in labels and len(labels) < 4:
+                    labels.append(label)
+                if len(units) >= 4:
+                    break
+    except FileNotFoundError:
+        return []
+    return units or labels
+
+
+def place_phrase(countries):
+    codes = [c for c in (countries or []) if c]
+    if not codes:
+        return ""
+    if codes == ["IRN"]:
+        return "Iran"
+    if len(codes) > 12:
+        return f"{len(codes)} countries"
+    names = [_COUNTRY_NAMES.get(c, c) for c in codes]
+    if len(names) == 1:
+        return names[0]
+    return ", ".join(names[:-1]) + ", and " + names[-1]
+
+
+
+
+def agency_description(title, source, year_range, countries, units, chart_id="", title_fa="", dirname=""):
+    en, _fa = prose_pair(chart_id, title, title_fa, source, year_range, countries, dirname)
+    return en
+
+
+def derive_description(title, notes, source=None, year_range=None, countries=None, units=None, chart_id="", title_fa="", dirname=""):
+    """Public description. Registry notes are never copied onto the page."""
+    del notes, units
+    en, _fa = prose_pair(chart_id, title, title_fa, source, year_range, countries, dirname)
+    return en
 
 
 def parse_time_range(time_range_str):
@@ -155,7 +236,10 @@ def build_entry(row, dirs):
         row_count = None
         primary_source = row["primary_source"] or None
 
-    description = derive_description(title, row.get("notes"))
+    description, description_fa = prose_pair(
+        chart_id, title, row.get("title_fa") or "", primary_source,
+        year_range, countries, dirname or "", category or "",
+    )
 
     return {
         "chart_id": chart_id,
@@ -164,6 +248,7 @@ def build_entry(row, dirs):
         "category": category,
         "category_fa": row.get("category_fa") or None,
         "description": description,
+        "description_fa": description_fa,
         "year_range": year_range,
         "countries": countries,
         "primary_source": primary_source,
@@ -176,7 +261,51 @@ def build_entry(row, dirs):
     }
 
 
+def patch_descriptions():
+    """Plain-language descriptions for every live page, in English and Persian."""
+    with open(OUT_INDEX, encoding="utf-8") as f:
+        entries = json.load(f)
+    dirs = index_chart_dirs()
+    titles = {
+        "fx__official_vs_parallel_gap_irn": (
+            "US Dollar Exchange Rate (Free Market and Official)",
+            "نرخ دلار آمریکا (بازار آزاد و رسمی)",
+        ),
+        "wdi__NY.GDP.MKTP": (
+            "Gross Domestic Product",
+            "تولید ناخالص داخلی",
+        ),
+    }
+    changed = 0
+    for entry in entries:
+        if not entry.get("materialized"):
+            continue
+        if entry.get("status") == "merged" and entry.get("merged_into"):
+            continue
+        cid = entry["chart_id"]
+        if cid in titles:
+            entry["title"], entry["title_fa"] = titles[cid]
+        else:
+            entry["title"] = strip_dates(entry.get("title") or "")
+            entry["title_fa"] = strip_dates(entry.get("title_fa") or "")
+        dirname = resolve_dir(cid, dirs) or ""
+        en, fa = prose_pair(
+            cid, entry.get("title"), entry.get("title_fa") or "",
+            entry.get("primary_source"), entry.get("year_range"),
+            entry.get("countries"), dirname, entry.get("category") or "",
+        )
+        entry["description"] = en
+        entry["description_fa"] = fa
+        changed += 1
+    with open(OUT_INDEX, "w", encoding="utf-8") as f:
+        json.dump(entries, f, indent=2, ensure_ascii=False)
+    print(f"rewrote {changed} descriptions")
+
+
 def main():
+    if "--patch-descriptions" in sys.argv:
+        patch_descriptions()
+        return
     registry_rows = load_registry()
     dirs = index_chart_dirs()
 

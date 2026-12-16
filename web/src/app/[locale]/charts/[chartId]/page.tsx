@@ -7,7 +7,8 @@ import { getChartEvents } from "@/lib/data/events";
 import { getChartLaws } from "@/lib/data/annotations";
 import { friendlyVariantLabel, pickDefaultVariant } from "@/lib/charts/variant-labels";
 import { headingUnit, measureGroups } from "@/lib/charts/modality";
-import { labelUnitText } from "@/lib/charts/unit-format";
+import { citationPublishers, citationText, pageSources, sourceWords } from "@/lib/charts/source-label";
+import { axisUnit, labelUnitText } from "@/lib/charts/unit-format";
 import { toPersianDigits } from "@/lib/calendar";
 import { buildChartPayload } from "@/lib/data/payload";
 import { buildLineOption } from "@/lib/charts/line-option";
@@ -17,7 +18,6 @@ import { isLocale, locales, type Locale } from "@/lib/i18n/config";
 import { ChartExplorer } from "@/components/charts/chart-explorer";
 import { ChartStateProvider } from "@/components/charts/chart-state";
 import { LatestReading } from "@/components/charts/latest-reading";
-import { ScrambleText } from "@/components/delight/scramble-text";
 import { Badge } from "@/components/ui/badge";
 
 export function generateStaticParams() {
@@ -50,7 +50,7 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
   const title = locale === "fa" ? entry.title_fa : entry.title;
   return {
     title,
-    description: entry.description || undefined,
+    description: (locale === "fa" ? entry.description_fa : entry.description) || entry.description || undefined,
     alternates: {
       languages: Object.fromEntries(
         locales.map((l) => [l, `/${l}/charts/${encodeURIComponent(entry.chart_id)}`])
@@ -63,10 +63,10 @@ const STRINGS = {
   en: {
     charts: "Charts",
     download: "Download CSV",
-    latestReading: "Latest_Reading",
-    seriesMeta: "Series_Meta",
+    latestReading: "Latest reading",
+    seriesMeta: "Series details",
     citations: "Citations",
-    related: "Related_Charts",
+    related: "Related charts",
     source: "Source",
     years: "Years",
     countries: "Countries",
@@ -131,8 +131,8 @@ export default async function ChartDetailPage({ params }: PageProps) {
     .slice(0, 4)
     .map((g) => {
       const v = g.variants[0];
-      const label = friendlyVariantLabel(v.label, locale, { iranOnly });
-      const unit = headingUnit(v);
+      const label = friendlyVariantLabel(v.label, locale, { iranOnly, code: v.code });
+      const unit = axisUnit(headingUnit(v), iranOnly, fa) || "";
       const svg = renderChartSvg(
         buildLineOption({
           payload,
@@ -159,10 +159,11 @@ export default async function ChartDetailPage({ params }: PageProps) {
       countries: initialCountries,
       chrome: LIGHT_CHROME,
       animate: false,
-      unit:
-        defaultVariantEntry?.unit ||
-        labelUnitText(defaultVariantEntry?.label) ||
-        undefined,
+      unit: axisUnit(
+        defaultVariantEntry?.unit || labelUnitText(defaultVariantEntry?.label),
+        iranOnly,
+        fa
+      ),
       subYear: payload.subYear,
     }),
     { width: 860, height: 430 }
@@ -196,7 +197,7 @@ export default async function ChartDetailPage({ params }: PageProps) {
     "@type": "Dataset",
     name: fa ? entry.title_fa || entry.title : entry.title,
     alternateName: fa ? entry.title : entry.title_fa || undefined,
-    description: entry.description || entry.title,
+    description: (fa ? entry.description_fa : entry.description) || entry.description || entry.title,
     dateModified,
     url: pageUrl,
     creator: [
@@ -228,7 +229,7 @@ export default async function ChartDetailPage({ params }: PageProps) {
   };
 
   return (
-    <div className="mx-auto max-w-6xl px-4 py-8 sm:px-6">
+    <div className="mx-auto min-w-0 max-w-6xl px-4 py-8 sm:px-6">
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
@@ -247,7 +248,7 @@ export default async function ChartDetailPage({ params }: PageProps) {
         <div className="min-w-0 max-w-3xl">
           <div className="flex flex-wrap items-center gap-3">
             <span className="font-data border border-border/80 px-2 py-0.5 text-[11px] text-foreground/80">
-              {entry.chart_id}
+              {title}
             </span>
             {yearRangeText(entry.year_range) ? (
               <Badge variant="outline" className="rounded-full font-data text-[10px]">
@@ -262,17 +263,12 @@ export default async function ChartDetailPage({ params }: PageProps) {
               ↓ {t.download}
             </a>
           </div>
-          <h1 className="mt-3 text-2xl font-semibold tracking-tight sm:text-3xl">
-            <ScrambleText text={title} duration={700} />
-            <span aria-hidden className="blink-cursor">
-              _
-            </span>
+          <h1 className="mt-3 break-words text-2xl font-semibold tracking-tight sm:text-3xl">
+            {title}
           </h1>
-          {/* Catalog descriptions are English-only; hidden on fa until the
-              translation pass lands. */}
-          {entry.description && !fa ? (
-            <p className="mt-3 max-w-prose text-sm leading-relaxed text-muted-foreground">
-              {entry.description}
+          {(fa ? entry.description_fa : entry.description) ? (
+            <p className="mt-3 max-w-prose break-words text-sm leading-relaxed text-muted-foreground">
+              {fa ? entry.description_fa : entry.description}
             </p>
           ) : null}
         </div>
@@ -281,17 +277,28 @@ export default async function ChartDetailPage({ params }: PageProps) {
       {/* Rail + visualizer, sharing the selected-measure state so the
           latest reading always describes what the chart is showing. */}
       <ChartStateProvider initialVariant={defaultVariant}>
-      <div className="mt-8 grid gap-6 lg:grid-cols-[272px_minmax(0,1fr)]">
+      <div className="mt-8 grid min-w-0 gap-6 lg:grid-cols-[272px_minmax(0,1fr)]">
         <aside className="flex flex-col gap-4">
           <LatestReading payload={payload} locale={locale} measureFallback={title} />
 
           <section
             className="rise-in border border-border/60 bg-card/40 p-4"
+            data-technical="metadata"
             style={{ animationDelay: "90ms" }}
           >
             <h2 className="data-label">{t.seriesMeta}</h2>
             <dl className="mt-3 space-y-2 text-xs">
-              <MetaRow label={t.source} value={entry.primary_source} mono />
+              <MetaRow
+                label={t.source}
+                value={
+                  citationPublishers(
+                    (entry.citations || []).map((c) => c.source_org),
+                    fa
+                  ) ||
+                  pageSources(rows.map((r) => r.source_dataset), fa) ||
+                  sourceWords(entry.primary_source || "", fa)
+                }
+              />
               <MetaRow label={t.years} value={yearRangeText(entry.year_range)} mono />
               <MetaRow label={t.countries} value={String(entry.countries.length)} mono />
               <MetaRow label={t.observations} value={entry.row_count.toLocaleString("en-US")} mono />
@@ -302,13 +309,14 @@ export default async function ChartDetailPage({ params }: PageProps) {
           {entry.citations?.length ? (
             <section
               className="rise-in border border-border/60 bg-card/40 p-4"
+              data-technical="metadata"
               style={{ animationDelay: "180ms" }}
             >
               <h2 className="data-label">{t.citations}</h2>
               <ul className="mt-3 space-y-3">
                 {entry.citations.map((c, i) => (
                   <li key={i} className="text-xs leading-relaxed">
-                    <span className="text-foreground/90">{c.source_org}</span>
+                    <span className="text-foreground/90">{citationText(c.source_org, fa)}</span>
                     {c.source_url ? (
                       <>
                         {", "}
@@ -334,7 +342,7 @@ export default async function ChartDetailPage({ params }: PageProps) {
           ) : null}
         </aside>
 
-        <div className="rise-in min-w-0" style={{ animationDelay: "60ms" }}>
+        <div className="rise-in min-w-0 max-w-full" style={{ animationDelay: "60ms" }}>
           <ChartExplorer
             payload={payload}
             locale={locale}
@@ -348,15 +356,13 @@ export default async function ChartDetailPage({ params }: PageProps) {
             <h2 className="data-label">{fa ? "روش" : "Method"}</h2>
             <p className="mt-2 text-sm leading-relaxed text-muted-foreground">
               {fa
-                ? "ارقام اسمی همان رقمی است که منبع منتشر کرده. دلار ثابت ۲۰۱۵ (بانک جهانی) یعنی قیمت محلی، سپس نرخ ارز سال ۲۰۱۵. دلار تعدیل‌شده با CPI-U یعنی دلار اسمی ضربدر شاخص قیمت مصرف‌کننده آمریکا در ۲۰۱۵ تقسیم بر همان شاخص در سال مشاهده. ریال تعدیل‌شده با تورم ایران از شاخص قیمت مصرف‌کننده ایران با پایه ۲۰۱۵ است. واحد هر نمودار در عنوان همان نمودار آمده است."
-                : "Nominal figures are the ones the source published. Constant 2015 US$ (World Bank) means local prices, then the 2015 exchange rate. US$ adjusted with US CPI-U, base 2015, means the nominal dollar amount times the 2015 US CPI-U divided by that year's CPI-U (BLS, annual average). Rial and toman series adjusted with Iran CPI use the Iranian consumer price index, base 2015. Each chart heading states its unit."}
-            </p>
-            <p className="mt-2 text-sm text-muted-foreground">
-              {(entry.citations ?? []).map((c) => c.source_org).filter(Boolean).join("; ")}
+                ? "ارقام اسمی همان رقمی است که منبع منتشر کرده. دلار ثابت ۲۰۱۵ بانک جهانی یعنی قیمت محلی، سپس نرخ ارز سال ۲۰۱۵. دلار تعدیل‌شده با تورم آمریکا یعنی دلار اسمی ضربدر شاخص قیمت مصرف‌کننده آمریکا در ۲۰۱۵ تقسیم بر همان شاخص در سال مشاهده. ریال تعدیل‌شده با تورم ایران از شاخص قیمت مصرف‌کننده ایران با پایه ۲۰۱۵ است. واحد هر نمودار در عنوان همان نمودار آمده است."
+                : "Nominal figures are the ones the source published. Constant 2015 US dollars (World Bank) means local prices, then the 2015 exchange rate. US dollars adjusted for US inflation means the nominal dollar amount times the 2015 US consumer price index divided by that year's index (US Bureau of Labor Statistics, annual average). Rial and toman series adjusted for Iranian inflation use the Iranian consumer price index, base 2015. Each chart heading states its unit."}
             </p>
           </section>
           {payload.variants.length > 0 ? (
-            <table className="mt-4 w-full text-sm">
+            <div className="mt-4 min-w-0 max-w-full overflow-x-auto">
+            <table className="w-full text-sm">
               <thead>
                 <tr className="data-label text-left">
                   <th className="py-1">{fa ? "سنجه" : "Measure"}</th>
@@ -378,14 +384,15 @@ export default async function ChartDetailPage({ params }: PageProps) {
                   }
                   return (
                     <tr key={v.code} className="border-t border-border/50">
-                      <td className="py-1 pr-3">{friendlyVariantLabel(v.label, locale, { iranOnly })}</td>
-                      <td className="pr-3">{v.unit}</td>
+                      <td className="py-1 pr-3">{friendlyVariantLabel(v.label, locale, { iranOnly, code: v.code })}</td>
+                      <td className="pr-3">{axisUnit(v.unit, iranOnly, fa) || ""}</td>
                       <td className="font-data">{latest}</td>
                     </tr>
                   );
                 })}
               </tbody>
             </table>
+            </div>
           ) : null}
         </div>
       </div>

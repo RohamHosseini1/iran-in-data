@@ -3,7 +3,7 @@
   "title": "Net Wealth Share, Top 10%",
   "category": "Inequality & Wealth",
   "sources": "wid-world",
-  "n_rows": 996,
+  "n_rows": 1494,
   "year_range": [
     "1820",
     "2024"
@@ -29,7 +29,7 @@
   "category_fa": "نابرابری و ثروت",
   "title_fa": "سهم خالص ثروت، 10 درصد برتر",
   "last_updated": "2024",
-  "data_sha256": "4d3c96438b3592e3287f65abbeba52249d7b90d5ab854c19fc5d9d24c550a7ca",
+  "data_sha256": "2c65a1ddefa0db50cde9c6a02f072e40278baba43bc260730ac9cfe58de395ed",
   "update_cadence": "annually",
   "source": "wid-world",
   "method": "Nominal figures are the source figures. Constant 2015 US$ (World Bank) is local prices converted at the 2015 exchange rate. US$ adjusted with US CPI-U, base 2015, multiplies a nominal dollar amount by (CPI-U 2015 / CPI-U of that year); CPI-U is the BLS annual average of FRED CPIAUCSL, rebased to 2015=100. Rial and toman series for Iran, when a real series is offered, use the Iranian CPI in data/processed/deflators_annual.json, base 2015. A real series is not a substitute for the nominal series.",

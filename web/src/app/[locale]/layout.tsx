@@ -49,7 +49,7 @@ export default async function LocaleLayout({
       className={`${yekanBakh.variable} ${switzer.variable} ${redditMono.variable} h-full antialiased`}
       suppressHydrationWarning
     >
-      <body className="min-h-full flex flex-col bg-background text-foreground">
+      <body className="flex min-h-full min-w-0 max-w-full flex-col bg-background text-foreground">
         <ThemeProvider
           attribute="class"
           defaultTheme="light"
@@ -57,7 +57,7 @@ export default async function LocaleLayout({
           disableTransitionOnChange
         >
           <SiteHeader locale={locale as Locale} />
-          <main className="flex-1">{children}</main>
+          <main className="min-w-0 max-w-full flex-1">{children}</main>
           <SiteFooter locale={locale as Locale} />
         </ThemeProvider>
       </body>

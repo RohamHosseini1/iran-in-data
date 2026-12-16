@@ -19,7 +19,9 @@ jobs:
     steps:
       - uses: actions/checkout@v6
         with:
-          ref: main
+          # A scheduled run is on main. A manual run uses the branch it was
+          # dispatched on, so the branch can be tested without publishing.
+          ref: ${{ github.ref_name }}
           fetch-depth: 0
           token: ${{ secrets.GITHUB_TOKEN }}
 
@@ -50,6 +52,11 @@ jobs:
             exit 0
           fi
           git commit -m "Refresh daily FX and gold"
+          if [ "${GITHUB_REF}" != "refs/heads/main" ]; then
+            echo "Ref is ${GITHUB_REF}. Validated. Not pushing, and not deploying."
+            echo "has_changes=false" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
           git push origin HEAD:main
           echo "has_changes=true" >> "$GITHUB_OUTPUT"
           echo "sha=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
@@ -64,3 +71,4 @@ jobs:
     secrets: inherit
     with:
       ref: ${{ needs.refresh.outputs.sha }}
+      pages_branch: main

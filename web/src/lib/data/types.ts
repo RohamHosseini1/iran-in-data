@@ -13,6 +13,8 @@ export interface ChartIndexEntry {
   category: string;
   category_fa: string;
   description: string;
+  /** Persian blurb. The FA page uses this and does not fall back to English. */
+  description_fa?: string;
   year_range: [string, string];
   countries: string[];
   primary_source: string;
