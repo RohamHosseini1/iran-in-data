@@ -3,7 +3,7 @@
   "title": "Real effective exchange rate index (2010 = 100)",
   "category": "Price Indices",
   "sources": "wdi",
-  "n_rows": 332,
+  "n_rows": 347,
   "year_range": [
     "1979",
     "2025"
@@ -29,7 +29,7 @@
   "category_fa": "شاخص‌های قیمت",
   "title_fa": "شاخص نرخ ارز مؤثر واقعی (100=2010)",
   "last_updated": "2025",
-  "data_sha256": "67c6a4949e87f7ea0569b6741498d7310cd2449baa46d71f8e1678ec38a85470",
+  "data_sha256": "c2e477ed68d695e3f65a31b22e6f82c752591d7049724dd9f384418126e79795",
   "update_cadence": "quarterly",
   "source": "wdi",
   "method": "Nominal figures are the source figures. Constant 2015 US$ (World Bank) is local prices converted at the 2015 exchange rate. US$ adjusted with US CPI-U, base 2015, multiplies a nominal dollar amount by (CPI-U 2015 / CPI-U of that year); CPI-U is the BLS annual average of FRED CPIAUCSL, rebased to 2015=100. Rial and toman series for Iran, when a real series is offered, use the Iranian CPI in data/processed/deflators_annual.json, base 2015. A real series is not a substitute for the nominal series.",

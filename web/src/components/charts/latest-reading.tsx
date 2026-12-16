@@ -35,6 +35,9 @@ interface Latest {
   points: boolean;
   /** Earlier year, when the gap is not one calendar year. */
   versus: string | null;
+  /** Compound annual growth from the first observation to the latest. */
+  cagr: number | null;
+  cagrYears: number | null;
   subYear: boolean;
 }
 
@@ -95,6 +98,8 @@ export function LatestReading({
                     : null,
             points: rate,
             versus: null,
+            cagr: null,
+            cagrYears: null,
             subYear: true,
           };
         }
@@ -115,6 +120,23 @@ export function LatestReading({
         }
         const rate = isRateSeries(variantCode, variant?.unit ?? "", variant?.label ?? "");
         const gap = prevIndex >= 0 ? payload.years[i] - payload.years[prevIndex] : 1;
+        let firstIndex = -1;
+        for (let k = 0; k < arr.length; k++) {
+          if (arr[k] != null) {
+            firstIndex = k;
+            break;
+          }
+        }
+        let cagr: number | null = null;
+        let cagrYears: number | null = null;
+        if (!rate && firstIndex >= 0 && firstIndex < i) {
+          const span = payload.years[i] - payload.years[firstIndex];
+          const start = arr[firstIndex]!;
+          if (span > 0 && start > 0 && arr[i]! > 0) {
+            cagr = (arr[i]! / start) ** (1 / span) - 1;
+            cagrYears = span;
+          }
+        }
         return {
           when: String(payload.years[i]),
           value: arr[i]!,
@@ -128,6 +150,8 @@ export function LatestReading({
                   : null,
           points: rate,
           versus: gap === 1 || prevIndex < 0 ? null : String(payload.years[prevIndex]),
+          cagr,
+          cagrYears,
           subYear: false,
         };
       }
@@ -195,6 +219,12 @@ export function LatestReading({
                   : t.vsPrevYear}
             </span>
           </>
+        ) : null}
+        {latest.cagr != null && latest.cagrYears != null && latest.cagrYears > 1 ? (
+          <span className="data-label" dir="ltr">
+            {(latest.cagr * 100).toFixed(1)}% {fa ? "سالانه" : "a year"} / {latest.cagrYears}
+            {fa ? " سال" : " years"}
+          </span>
         ) : null}
       </div>
     </section>

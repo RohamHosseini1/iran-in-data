@@ -5,7 +5,7 @@
   "category": "Government Finance",
   "category_fa": "",
   "sources": "iran-plan-budget-org",
-  "n_rows": 128,
+  "n_rows": 160,
   "year_range": [
     "1992",
     "2022"
@@ -23,7 +23,7 @@
     }
   ],
   "last_updated": "2022",
-  "data_sha256": "e3a1019eb065d9d337f4f7171b3ec294206cedeb9e864173f8c30c1a20ca8617",
+  "data_sha256": "9f2c73bd69fa7dd6bb4b88d0dea6a9cddc3d265863d7a08829df63d2f9e0eae3",
   "update_cadence": "as published",
   "source": "iran-plan-budget-org",
   "method": "Nominal figures are the source figures. Constant 2015 US$ (World Bank) is local prices converted at the 2015 exchange rate. US$ adjusted with US CPI-U, base 2015, multiplies a nominal dollar amount by (CPI-U 2015 / CPI-U of that year); CPI-U is the BLS annual average of FRED CPIAUCSL, rebased to 2015=100. Rial and toman series for Iran, when a real series is offered, use the Iranian CPI in data/processed/deflators_annual.json, base 2015. A real series is not a substitute for the nominal series.",

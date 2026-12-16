@@ -5,7 +5,7 @@
   "category": "Government Finance",
   "category_fa": "",
   "sources": "cbi-iran",
-  "n_rows": 56,
+  "n_rows": 102,
   "year_range": [
     "2001",
     "2023"
@@ -23,7 +23,7 @@
     }
   ],
   "last_updated": "2023",
-  "data_sha256": "d0add0aeb9b82a5fb0680cb6e8de083b6bc7fb264e9e1a27ff5003d682a637a5",
+  "data_sha256": "5abde596cd9510b08435058561b2a1d10dad3414cc99ba86fd771fb74e1c8dbc",
   "update_cadence": "as published",
   "source": "cbi-iran",
   "method": "Nominal figures are the source figures. Constant 2015 US$ (World Bank) is local prices converted at the 2015 exchange rate. US$ adjusted with US CPI-U, base 2015, multiplies a nominal dollar amount by (CPI-U 2015 / CPI-U of that year); CPI-U is the BLS annual average of FRED CPIAUCSL, rebased to 2015=100. Rial and toman series for Iran, when a real series is offered, use the Iranian CPI in data/processed/deflators_annual.json, base 2015. A real series is not a substitute for the nominal series.",

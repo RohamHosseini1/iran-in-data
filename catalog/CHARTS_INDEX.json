@@ -38445,7 +38445,7 @@
       }
     ],
     "data_path": "data/charts/fx__official_vs_parallel_gap_irn/data.csv",
-    "row_count": 7023,
+    "row_count": 7100,
     "status": "new",
     "merged_into": null,
     "materialized": true,
@@ -41782,7 +41782,7 @@
       }
     ],
     "data_path": "data/charts/iran_monetary__liquidity_m2_monetary_base_2000_2023/data.csv",
-    "row_count": 56,
+    "row_count": 102,
     "status": "new",
     "merged_into": null,
     "materialized": true,
@@ -43571,7 +43571,7 @@
       }
     ],
     "data_path": "data/charts/iranplanbudgetorg__annual_budget_law_totals/data.csv",
-    "row_count": 128,
+    "row_count": 160,
     "status": "new",
     "merged_into": null,
     "materialized": true,
@@ -44253,11 +44253,11 @@
   },
   {
     "chart_id": "owid__oil_production_volume",
-    "title": "Oil Production (physical volume)",
-    "title_fa": "تولید نفت (حجم فیزیکی)",
+    "title": "Oil production, energy content",
+    "title_fa": "تولید نفت، محتوای انرژی",
     "category": "Energy",
     "category_fa": "انرژی",
-    "description": "Oil Production (physical volume). Annual figures for Argentina, Spain, Iran, Iraq, Italy, Korea, Russia, Saudi Arabia, Türkiye, the United States, and Venezuela, 1900 to 2024, from the World Inequality Database.",
+    "description": "Oil production measured as energy content, in terawatt-hours. This is not a crude-oil series in barrels. Annual figures, from Our World in Data.",
     "year_range": [
       "1900",
       "2024"
@@ -44285,11 +44285,11 @@
       }
     ],
     "data_path": "data/charts/owid__oil_production_volume/data.csv",
-    "row_count": 1186,
+    "row_count": 1215,
     "status": "new",
     "merged_into": null,
     "materialized": true,
-    "description_fa": "تولید نفت (حجم فیزیکی). ارقام سالانه برای آرژانتین، اسپانیا، ایران، عراق، ایتالیا، کره، روسیه، عربستان سعودی، ترکیه، ایالات متحده و ونزوئلا، از 1900 تا 2024، پایگاه نابرابری جهان."
+    "description_fa": "تولید نفت به محتوای انرژی، تراوات‌ساعت. این سری نفت خام به بشکه نیست. ارقام سالانه، دنیای ما در داده."
   },
   {
     "chart_id": "pahlavi__aioc_profits_taxes_royalties_1910_51",
@@ -66838,7 +66838,7 @@
       }
     ],
     "data_path": "data/charts/wdi__NY.GDP.MKTP/data.csv",
-    "row_count": 2790,
+    "row_count": 2805,
     "status": "new",
     "merged_into": null,
     "materialized": true,
@@ -68112,7 +68112,7 @@
       }
     ],
     "data_path": "data/charts/wdi__PX.REX/data.csv",
-    "row_count": 332,
+    "row_count": 347,
     "status": "new",
     "merged_into": null,
     "materialized": true,
@@ -90271,7 +90271,7 @@
       }
     ],
     "data_path": "data/charts/wid__income_share_top1/data.csv",
-    "row_count": 1148,
+    "row_count": 1722,
     "status": "new",
     "merged_into": null,
     "materialized": true,
@@ -90308,7 +90308,7 @@
       }
     ],
     "data_path": "data/charts/wid__income_share_top10/data.csv",
-    "row_count": 1148,
+    "row_count": 1722,
     "status": "new",
     "merged_into": null,
     "materialized": true,
@@ -90345,7 +90345,7 @@
       }
     ],
     "data_path": "data/charts/wid__wealth_share_top1/data.csv",
-    "row_count": 996,
+    "row_count": 1494,
     "status": "new",
     "merged_into": null,
     "materialized": true,
@@ -90382,7 +90382,7 @@
       }
     ],
     "data_path": "data/charts/wid__wealth_share_top10/data.csv",
-    "row_count": 996,
+    "row_count": 1494,
     "status": "new",
     "merged_into": null,
     "materialized": true,
